@@ -1,0 +1,954 @@
+{
+  "date": "2026-11-30",
+  "builders": [
+    {
+      "name": "Swyx",
+      "handle": "swyx",
+      "kind": "opinion",
+      "headline_zh": "华尔街对AI偏悲观，预测仍得靠算账",
+      "headline_en": "Wall Street may be too bearish on AI, but forecasts still need the math",
+      "points": [
+        {
+          "zh": "即使华尔街低估了AI前景，也应该用财务分析检验预测。把历史趋势直接往未来延伸，说服力有限。",
+          "en": "Even if Wall Street is too bearish on AI, forecasts should be grounded in financial analysis. Simply extending a historical trend is weak evidence.",
+          "tweet_id": "2127281826184265814",
+          "url": "https://x.com/swyx/status/2127281826184265814"
+        }
+      ],
+      "summary_en": "Wall Street may be too bearish on AI, but forecasts still need the math",
+      "summary_zh": "华尔街对AI偏悲观，预测仍得靠算账",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "bearish",
+          "ipa": "/ˈberɪʃ/",
+          "definition_zh": "指对某项资产、行业或技术的前景持看空态度。",
+          "example_zh": "他觉得华尔街对 AI 的前景过于悲观，同时强调分析师有责任拿出扎实的测算。"
+        },
+        {
+          "phrase": "the street",
+          "ipa": "",
+          "definition_zh": "在美国财经语境中，常指华尔街的投资机构和分析师。",
+          "example_zh": "他用「the street」指对 AI 前景作出判断的华尔街人士，并批评仅凭历史趋势图就预测未来的做法。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127227032551792874",
+          "text": "tweeting this chart on thanksgiving week is wild. https://t.co/FNMlFX0EHm https://t.co/YXKLUHp5bG",
+          "url": "https://x.com/swyx/status/2127227032551792874",
+          "likes": 87,
+          "summary_en": null
+        },
+        {
+          "id": "2127263202841182681",
+          "text": "wild https://t.co/mEjHOajZVp",
+          "url": "https://x.com/swyx/status/2127263202841182681",
+          "likes": 2,
+          "summary_en": null
+        },
+        {
+          "id": "2127281826184265814",
+          "text": "ii dont have to establish my pro ai credentials here, AND i know “the street” is too bearish, but it is their job to do the math. “past predicts future” charts are childish,  ignorant and you can do/deserve better \n\nhttps://t.co/coTMYoGoKo\n\ntalk to a finance guy for 2 seconds",
+          "url": "https://x.com/swyx/status/2127281826184265814",
+          "likes": 1,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "kind": "opinion",
+      "headline_zh": "新闻可交给AI读，真诚的个人文章更想亲自读",
+      "headline_en": "Let AI read the news and save personal essays for yourself",
+      "points": [
+        {
+          "zh": "新闻和技巧可以交给AI助手整理，有疑问再追问。能触动读者的个人文章更值得亲自读，也最容易给他的通讯带来邮件回复。",
+          "en": "An AI assistant can digest news and tips and answer follow-up questions. He prefers to read emotionally candid essays himself, and those essays tend to draw the most replies to his newsletter.",
+          "tweet_id": "2127235086038995064",
+          "url": "https://x.com/petergyang/status/2127235086038995064"
+        },
+        {
+          "zh": "他支持特朗普儿童投资账户和富豪给儿童捐款，认为给账户换个名字可能会让计划更受欢迎。",
+          "en": "He supports Trump Accounts, the children's investment accounts, and billionaire donations to children, but thinks the program would be more popular under a different name.",
+          "tweet_id": "2127103998767579172",
+          "url": "https://x.com/petergyang/status/2127103998767579172"
+        }
+      ],
+      "summary_en": "Let AI read the news and save personal essays for yourself",
+      "summary_zh": "新闻可交给AI读，真诚的个人文章更想亲自读",
+      "slang": [
+        {
+          "term": "agent",
+          "definition_en": "An AI assistant that can carry out delegated tasks.",
+          "definition_zh": "能受托完成任务的AI助手。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "agent",
+          "ipa": "/ˈeɪdʒənt/",
+          "definition_zh": "在 AI 语境中，指能代用户执行任务的软件助手。",
+          "example_zh": "他想让 AI 智能体代读新闻和建议，自己有疑问时再追问细节。"
+        },
+        {
+          "phrase": "vulnerable essays",
+          "ipa": "",
+          "definition_zh": "指作者愿意袒露自身脆弱、挣扎或不安的随笔。",
+          "example_zh": "他愿意亲自读这种坦诚的个人文章，因为它们能触动他。他也发现，自己发这类文章时往往收到最多邮件回复。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127103998767579172",
+          "text": "Honestly I love the Trump accounts (and billionaires giving free money to kids) but I bet they will be alot more popular if they weren't called Trump accounts",
+          "url": "https://x.com/petergyang/status/2127103998767579172",
+          "likes": 375,
+          "summary_en": null
+        },
+        {
+          "id": "2127235086038995064",
+          "text": "I think the type of newsletter posts I want to read (vs get my agent to read) are really personal and vulnerable essays that create some emotional response in me.\n\nIf it's pure news/advice/tips, I rather get my agent to read it and then I can question the AI to get more details. \n\nI rarely write personal essays, but I notice that they tend to get the most email replies. Maybe I should do more.",
+          "url": "https://x.com/petergyang/status/2127235086038995064",
+          "likes": 15,
+          "summary_en": null
+        },
+        {
+          "id": "2127129272435548259",
+          "text": "Great advice https://t.co/kJlswTfR3v",
+          "url": "https://x.com/petergyang/status/2127129272435548259",
+          "likes": 13,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Nan Yu",
+      "handle": "thenanyu",
+      "kind": "chatter",
+      "headline_zh": "单独开个Gmail账号能降低谷歌封号的影响吗？",
+      "headline_en": "Could a dedicated Gmail account limit the impact of a Google ban?",
+      "points": [
+        {
+          "zh": "他问，单独注册一个Gmail账号，能否减轻谷歌封号带来的影响。",
+          "en": "He asks whether setting up a dedicated Gmail account could reduce the impact of a Google account ban.",
+          "tweet_id": "2127097685966819830",
+          "url": "https://x.com/thenanyu/status/2127097685966819830"
+        }
+      ],
+      "summary_en": "Could a dedicated Gmail account limit the impact of a Google ban?",
+      "summary_zh": "单独开个Gmail账号能降低谷歌封号的影响吗？",
+      "slang": [
+        {
+          "term": "banhammer",
+          "definition_en": "Internet slang for a platform's power to ban accounts or its use of that power.",
+          "definition_zh": "网络俚语，指平台封禁账号的权力或封号行动。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "banhammer",
+          "ipa": "/ˈbænˌhæmər/",
+          "definition_zh": "网络俚语，指平台动用封禁权限封停账号。",
+          "example_zh": "他问，单独开一个专用 Gmail 账号，能否缩小谷歌封号造成的影响。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127097685966819830",
+          "text": "Is the google banhammer problem mitigated by creating a dedicated Gmail act?",
+          "url": "https://x.com/thenanyu/status/2127097685966819830",
+          "likes": 20,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Thariq",
+      "handle": "trq212",
+      "kind": "chatter",
+      "headline_zh": "想看用视频讲懂老代码库",
+      "headline_en": "A call for video explainers for legacy codebases",
+      "points": [
+        {
+          "zh": "希望有人用讲解视频帮开发者读懂老项目的代码。",
+          "en": "He wants video explainers that help developers understand older codebases.",
+          "tweet_id": "2127117052590891357",
+          "url": "https://x.com/trq212/status/2127117052590891357"
+        }
+      ],
+      "summary_en": "A call for video explainers for legacy codebases",
+      "summary_zh": "想看用视频讲懂老代码库",
+      "slang": [
+        {
+          "term": "legacy codebase",
+          "definition_en": "An older body of code that people still use or maintain.",
+          "definition_zh": "仍在使用或维护的旧项目代码。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "legacy codebase",
+          "ipa": "",
+          "definition_zh": "指长期沿用、仍需理解或维护的既有代码库。",
+          "example_zh": "他希望有人借鉴链接中的视频形式，把一套老代码库讲清楚。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127117052590891357",
+          "text": "videos like this but for explaining a legacy codebase https://t.co/vVXq5nWbBb",
+          "url": "https://x.com/trq212/status/2127117052590891357",
+          "likes": 5851,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "kind": "opinion",
+      "headline_zh": "AI能加速科研，也可能削弱科学家的原创发现能力",
+      "headline_en": "AI could accelerate science while eroding the capacity for fundamental discovery",
+      "points": [
+        {
+          "zh": "大语言模型擅长把不同学科的已有知识拼起来，有望加快科研，但质疑基本假设的能力仍缺乏证据。如果容易做出的发现被AI抢先做完，人类做基础突破的能力反而可能退化。",
+          "en": "Large language models could speed up science by recombining knowledge across disciplines, but he sees little evidence that they can challenge basic assumptions. If AI exhausts the easiest discoveries, he worries that human capacity for fundamental breakthroughs could erode.",
+          "tweet_id": "2127126504438214988",
+          "url": "https://x.com/amasad/status/2127126504438214988"
+        }
+      ],
+      "summary_en": "AI could accelerate science while eroding the capacity for fundamental discovery",
+      "summary_zh": "AI能加速科研，也可能削弱科学家的原创发现能力",
+      "slang": [
+        {
+          "term": "frontier AI",
+          "definition_en": "AI models at the leading edge of current capabilities.",
+          "definition_zh": "能力处于当前最前沿的AI模型。"
+        },
+        {
+          "term": "LLM",
+          "definition_en": "A large language model trained to understand and generate language.",
+          "definition_zh": "大语言模型，经过训练以理解和生成语言。"
+        },
+        {
+          "term": "local optimum",
+          "definition_en": "A solution that beats nearby alternatives but can leave better possibilities unexplored.",
+          "definition_zh": "局部最优，在当前范围内表现最好，但可能错过更好的方向。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "frontier AI",
+          "ipa": "",
+          "definition_zh": "指处于当前能力前沿的 AI 模型或系统。",
+          "example_zh": "在他的理解里，前沿 AI 擅长检索并重组人类已有的知识，有时能把不同学科的想法拼成新解法。"
+        },
+        {
+          "phrase": "siloed",
+          "ipa": "/ˈsaɪloʊd/",
+          "definition_zh": "形容不同团队或领域彼此隔绝，信息难以流通。",
+          "example_zh": "他用这个词形容学界的学科壁垒，并认为这些壁垒让人类更难发现跨领域的解法。"
+        },
+        {
+          "phrase": "conceptual space",
+          "ipa": "",
+          "definition_zh": "指在某套概念和假设下可以探索的想法范围。",
+          "example_zh": "他区分了两种科学能力，一种是在既有概念框架中寻找解法，另一种是扩展这个框架。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127126504438214988",
+          "text": "The Paradox of AI-Accelerated Science\n\nMy current mental model for frontier AI is that these models are incredibly good at searching and recombining existing human knowledge. They can combine ideas across seemingly unrelated fields to arrive at solutions that would be exceedingly hard for humans to discover (especially given how siloed academia is today).\n\nThere’s likely tons of valuable, undiscovered knowledge latent in our collective literature. AI could be a massive accelerant for science.\n\nBut searching a conceptual space is qualitatively different from expanding it—or questioning its basic premises.\n\nI haven’t seen much evidence that LLMs are particularly good at the latter. This is the kind of discovery that often looks like divine inspiration.\n\nThere’s a potentially deleterious effect on science, however. If machines get so good at combining existing ideas that they pick all the low-hanging fruit, it might become increasingly difficult for human scientists to compete. And in the process, our capacity for fundamental discovery might slowly atrophy.\n\nIt would be ironic if an unprecedented acceleration in scientific output ends up trapping civilization in a local optimum.",
+          "url": "https://x.com/amasad/status/2127126504438214988",
+          "likes": 846,
+          "summary_en": "AI could accelerate science by connecting ideas across siloed fields, but there is little evidence that LLMs can challenge foundational assumptions. If AI harvests the easiest discoveries, it could weaken human capacity for fundamental breakthroughs even as scientific output rises."
+        },
+        {
+          "id": "2127190298052968806",
+          "text": "This is the one issue that censorship, cancellation, and AI/algorithmic manipulation remains acceptable. \n\nWoke 2.0: https://t.co/gmK7LacAbp",
+          "url": "https://x.com/amasad/status/2127190298052968806",
+          "likes": 449,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "kind": "opinion",
+      "headline_zh": "AI让逻辑解题越来越便宜，优势转向算力分配和分发",
+      "headline_en": "As AI makes puzzle-solving cheaper, the edge shifts to allocating and distributing its output",
+      "points": [
+        {
+          "zh": "他认为，AI智能体正在降低逻辑解题的成本，理工人才靠这项能力建立的优势会缩小。新的优势在于把模型用量投到最有价值的任务上，再把成果送到需要的人手里。",
+          "en": "He argues that AI agents are making logical problem-solving cheaper, eroding a traditional advantage in science and engineering. He sees the new edge in spending model tokens well and getting the resulting work to the people who can use it.",
+          "tweet_id": "2127185069630713936",
+          "url": "https://x.com/rauchg/status/2127185069630713936"
+        }
+      ],
+      "summary_en": "As AI makes puzzle-solving cheaper, the edge shifts to allocating and distributing its output",
+      "summary_zh": "AI让逻辑解题越来越便宜，优势转向算力分配和分发",
+      "slang": [
+        {
+          "term": "agentic superintelligence",
+          "definition_en": "The author's term for AI he views as surpassing humans at reasoning and able to act through agents.",
+          "definition_zh": "作者用来描述他认为在推理上超越人类、又能通过智能体执行任务的AI。"
+        },
+        {
+          "term": "tokens",
+          "definition_en": "Units of text a language model processes, commonly used to meter model usage.",
+          "definition_zh": "语言模型处理的文本单位，常用于计量模型用量。"
+        },
+        {
+          "term": "commoditizing",
+          "definition_en": "Becoming cheap and widely available, reducing its value as a differentiator.",
+          "definition_zh": "一种能力因成本下降、普及度提高而不再稀缺。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "agentic superintelligence",
+          "ipa": "",
+          "definition_zh": "指兼具自主规划与行动能力、且认知能力超越人类的 AI。",
+          "example_zh": "他用这个词描述自己认为已经占据优势的 AI，并说一些他认识的高智商人士仍不愿承认或充分利用这种能力。"
+        },
+        {
+          "phrase": "commoditizing",
+          "ipa": "/kəˈmɑːdəˌtaɪzɪŋ/",
+          "definition_zh": "指原本稀缺、能带来溢价的能力或产品正变得普遍易得。",
+          "example_zh": "他认为，随着 AI 降低复杂逻辑推理的成本，这种曾让科研和工程人才获得溢价的能力正在变得容易获得。"
+        },
+        {
+          "phrase": "leverage",
+          "ipa": "/ˈlevərɪdʒ/",
+          "definition_zh": "作名词时指放大投入效果的优势，作动词时指借助某种资源放大效果。",
+          "example_zh": "他先用这个词说要充分利用 AI 的能力，随后用它指取得更大成果的优势，并判断这种优势已经转移到别处。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127185069630713936",
+          "text": "Fascinating to watch verifiably-high-IQ people I know refuse to ① acknowledge and ② maximally leverage the supremacy of agentic superintelligence.\n\nNot that I ever put IQ on a pedestal, but it’s a reminder that many built up a self-image based on having a great “classical computer” on their shoulders.\n\nIt’s clear now that the puzzle-solving, logic-labyrinth-navigating part of the human brain which once conferred a significant premium in science & engineering skill is now commoditizing.\n\nThe leverage is elsewhere now, it hasn’t ceased to exist. If I had to summarize the metric I’d be optimizing for now, it’s one’s ability to correctly allocate tokens (capital) and to successfully distribute the value they create. To scale intelligence.",
+          "url": "https://x.com/rauchg/status/2127185069630713936",
+          "likes": 1372,
+          "summary_en": "As AI agents make analytical problem-solving more widely available, the advantage shifts to deciding where to spend tokens and getting the resulting value to people who can use it."
+        },
+        {
+          "id": "2127116788391616847",
+          "text": "The emergent creativity resulting from @uisdk has greatly surpassed my expectations. Great work by @kostyniuk00: https://t.co/SbppgWDg8y  https://t.co/HWL45yx8WB",
+          "url": "https://x.com/rauchg/status/2127116788391616847",
+          "likes": 972,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "kind": "opinion",
+      "headline_zh": "AI智能体越能接手复杂业务，企业越需要现场工程师",
+      "headline_en": "More capable AI agents will increase demand for forward-deployed engineers",
+      "points": [
+        {
+          "zh": "把长期运行的AI智能体接入贷款审批或保险理赔，企业得逐项决定哪些环节交给模型、哪些按固定规则执行、何时由人工接手，还要接数据、做评测和管理升级。Levie预计，模型越能处理复杂业务，帮客户落地的工程师就越吃香。",
+          "en": "Deploying long-running AI agents in lending or insurance claims means deciding where to use AI, where to keep fixed rules, and when people should step in, alongside data integration, evaluation, and upgrades. Levie expects more capable models to increase demand for engineers who implement them with customers.",
+          "tweet_id": "2127123010494865813",
+          "url": "https://x.com/levie/status/2127123010494865813"
+        }
+      ],
+      "summary_en": "More capable AI agents will increase demand for forward-deployed engineers",
+      "summary_zh": "AI智能体越能接手复杂业务，企业越需要现场工程师",
+      "slang": [
+        {
+          "term": "evals",
+          "definition_en": "Tests that measure how well a model or AI system performs on specific tasks.",
+          "definition_zh": "针对具体任务衡量模型或AI系统表现的测试。"
+        },
+        {
+          "term": "context rot",
+          "definition_en": "Degradation in model performance as its working context grows long or cluttered.",
+          "definition_zh": "上下文变长或变杂后，模型表现下降。"
+        },
+        {
+          "term": "human in the loop",
+          "definition_en": "A workflow in which people review outputs or make decisions at designated steps.",
+          "definition_zh": "在指定环节由人工复核或决策的流程。"
+        },
+        {
+          "term": "bitter lesson",
+          "definition_en": "The observation that general methods that scale with more computation tend to outperform hand-crafted approaches over time.",
+          "definition_zh": "AI研究中的一个经验判断，能随算力扩展的通用方法长期往往胜过人工设定的专用方法。"
+        },
+        {
+          "term": "agent swarms",
+          "definition_en": "Groups of AI agents that divide or coordinate work.",
+          "definition_zh": "分工或协作完成任务的一组AI智能体。"
+        },
+        {
+          "term": "background agents",
+          "definition_en": "AI agents that run tasks asynchronously without continual user interaction.",
+          "definition_zh": "无需用户持续操作、可在后台异步处理任务的AI智能体。"
+        },
+        {
+          "term": "FDE",
+          "definition_en": "Forward-deployed engineer, an engineer who works directly with customers to integrate and deploy a product.",
+          "definition_zh": "现场部署工程师，直接与客户合作完成产品集成和落地。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "evals",
+          "ipa": "/ɪˈvælz/",
+          "definition_zh": "是 evaluations 的简称，指对 AI 系统表现进行的系统化评测。",
+          "example_zh": "他把评测列为部署长时间运行的 AI 智能体时需要处理的问题，并指出不同用例往往需要各自设计评测。"
+        },
+        {
+          "phrase": "context rot",
+          "ipa": "",
+          "definition_zh": "指上下文越积越多或混入无关信息后，模型利用关键信息的能力下降。",
+          "example_zh": "他把「上下文退化」列为智能体长期运行时需要针对具体用例处理的问题。"
+        },
+        {
+          "phrase": "bitter lesson",
+          "ipa": "",
+          "definition_zh": "指 AI 研究中一项反复出现的经验，即长期来看，能随算力扩展的通用方法往往胜过大量手工注入领域知识的方法。",
+          "example_zh": "他预计，随着模型能力提升，部署智能体的部分难题会缓解，同时认为有些难题源于系统输出的不确定性。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127123010494865813",
+          "text": "This post captures the applied AI opportunity quite well. Long-running agents beyond coding have a range of issues that make it very hard to just set and forget them in a general purpose way.\n\nIntegrations, upgrades, evals, context rot, human in the loop decisions, and so on all become challenges that need to be thoughtfully figured out almost every time for each use-case you have with AI. Some degree of this will be solved by the bitter lesson as AI models get better, but other parts are just endemic to non-deterministic systems.\n\nPlatforms will emerge for solving agent swarms and background agents in almost every domain of work. There will certainly be overlap architecturally between these systems, but there is a ton of domain depth and custom implementation required for each vertical. \n\nWhen it was just a basic chat system getting implemented, the change management was trivial. When it comes to reengineering a loan process or insurance claims, you have to figure out what should be agentic vs. deterministic, wiring up a variety of data platforms, evaling the models for each use-case, upgrading the system reliably as model improvements arrive, deciding the human-in-the-loop moments, and so on.\n\nThis is also why we’re going to see a ton of FDE work in the years ahead. The more complex the work is that agents can solve, the more implementation work and change management is required. Lots and lots of opportunity here even as the models get better.",
+          "url": "https://x.com/levie/status/2127123010494865813",
+          "likes": 435,
+          "summary_en": "Long-running AI agents in areas like lending and insurance need domain-specific integrations, evaluations, and decisions about where to use fixed rules or human judgment. Even as models improve, that implementation and change-management work creates demand for specialized platforms and forward-deployed engineers."
+        }
+      ]
+    },
+    {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "kind": "opinion",
+      "headline_zh": "业余研究者也能找行星",
+      "headline_en": "Planet hunting is within reach of amateur researchers",
+      "points": [
+        {
+          "zh": "他认为，寻找行星的门槛已经低到业余研究者也能参与。",
+          "en": "He argues that planet hunting has become accessible enough for independent amateurs to take part.",
+          "tweet_id": "2127035767616876652",
+          "url": "https://x.com/garrytan/status/2127035767616876652"
+        },
+        {
+          "zh": "把一组协作运行的AI智能体切到Neon后，他用企业版密钥也触发了请求限速。",
+          "en": "After moving a group of cooperating AI agents to Neon, he hit request limits even with an enterprise key.",
+          "tweet_id": "2127257333114036375",
+          "url": "https://x.com/garrytan/status/2127257333114036375"
+        }
+      ],
+      "summary_en": "Planet hunting is within reach of amateur researchers",
+      "summary_zh": "业余研究者也能找行星",
+      "slang": [
+        {
+          "term": "agent swarm",
+          "definition_en": "A group of AI agents that work in parallel or coordinate on tasks.",
+          "definition_zh": "并行处理或协作完成任务的一组AI智能体。"
+        },
+        {
+          "term": "rate limit",
+          "definition_en": "A cap on how many requests a service accepts in a given period.",
+          "definition_zh": "服务在一定时间内允许的请求量上限。"
+        },
+        {
+          "term": "enterprise key",
+          "definition_en": "An API credential issued under an enterprise account or plan.",
+          "definition_zh": "企业账户或企业套餐下发放的API访问凭证。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "gentleman scientist",
+          "ipa": "",
+          "definition_zh": "是一个带有历史色彩的称呼，指凭个人兴趣和资源独立开展研究的人。",
+          "example_zh": "他用这个称呼感叹，如今业余研究者也有机会参与搜寻行星。"
+        },
+        {
+          "phrase": "agent swarm",
+          "ipa": "",
+          "definition_zh": "指一组并行行动或协作完成任务的 AI 智能体。",
+          "example_zh": "他说自己把这组智能体切换到了 Neon，随后遇到了调用频率限制。"
+        },
+        {
+          "phrase": "rate limits",
+          "ipa": "",
+          "definition_zh": "指系统对单位时间内的请求次数或资源消耗设定的上限。",
+          "example_zh": "他抱怨切换到 Neon 后，连企业级密钥也触发了限流。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127035767616876652",
+          "text": "You can just find planets now\n\nThe era of the gentleman scientist is here\n\nhttps://t.co/4IH34YuEqV https://t.co/5iYYA9N8RP",
+          "url": "https://x.com/garrytan/status/2127035767616876652",
+          "likes": 374,
+          "summary_en": null
+        },
+        {
+          "id": "2127257333114036375",
+          "text": "Switched my agent swarm to Neon but hitting rate limits even on our enterprise key *sigh* https://t.co/8SrygnVCuY",
+          "url": "https://x.com/garrytan/status/2127257333114036375",
+          "likes": 422,
+          "summary_en": null
+        },
+        {
+          "id": "2127259402340389114",
+          "text": "Hats off to the Gemini model training team to be sure\n\nNeon is special",
+          "url": "https://x.com/garrytan/status/2127259402340389114",
+          "likes": 62,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "kind": "chatter",
+      "headline_zh": "口播视频迟迟不开拍，是怕上镜还是怕设备不够？",
+      "headline_en": "What keeps people from filming talking-head videos?",
+      "points": [
+        {
+          "zh": "她问，想拍口播却迟迟不开拍的人，有多少是担心自己不上镜、场地或灯光不好，或者觉得得先买专业设备。",
+          "en": "She asks how many would-be creators put off filming because they worry about how they look, their lighting or surroundings, or needing professional equipment.",
+          "tweet_id": "2127090614806393265",
+          "url": "https://x.com/zarazhangrui/status/2127090614806393265"
+        }
+      ],
+      "summary_en": "What keeps people from filming talking-head videos?",
+      "summary_zh": "口播视频迟迟不开拍，是怕上镜还是怕设备不够？",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "self-conscious",
+          "ipa": "/ˌselfˈkɑːnʃəs/",
+          "definition_zh": "指因过分在意自己在别人眼中的样子而感到不自在。",
+          "example_zh": "她问，有多少人因为在意自己上镜时的样子，一直拖着没拍口播视频。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127090614806393265",
+          "text": "Curious: how many people want to make talking videos but have procrastinated forever because \n\n- you’re self-conscious about how you look on camera \n- you’re worried about not having a great environment/lighting to film in\n- you think it requires professional equipment that you don’t have",
+          "url": "https://x.com/zarazhangrui/status/2127090614806393265",
+          "likes": 274,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "kind": "chatter",
+      "headline_zh": "Stripe的Jeff Weinstein将在旧金山聊AI支付",
+      "headline_en": "Stripe's Jeff Weinstein will discuss AI payments in San Francisco",
+      "points": [
+        {
+          "zh": "12月2日中午，Stripe的Jeff Weinstein将在旧金山参加一场60分钟的线下对谈，聊AI智能体支付、电商、公司注册和税务，开放15个听众席位。",
+          "en": "Stripe's Jeff Weinstein will join a 60-minute in-person conversation in San Francisco at noon on December 2, covering AI agent payments, commerce, incorporation, and taxes. There are 15 audience spots.",
+          "tweet_id": "2127051541094002935",
+          "url": "https://x.com/nikunj/status/2127051541094002935"
+        }
+      ],
+      "summary_en": "Stripe's Jeff Weinstein will discuss AI payments in San Francisco",
+      "summary_zh": "Stripe的Jeff Weinstein将在旧金山聊AI支付",
+      "slang": [
+        {
+          "term": "agent payments",
+          "definition_en": "Payments initiated or handled by AI agents on behalf of users or businesses.",
+          "definition_zh": "由AI智能体代表个人或企业发起或处理的支付。"
+        },
+        {
+          "term": "venture",
+          "definition_en": "Venture capital, or investment in startups with high growth potential.",
+          "definition_zh": "风险投资，指对有高增长潜力的初创公司进行投资。"
+        },
+        {
+          "term": "side project",
+          "definition_en": "A project pursued alongside someone's main job or primary work.",
+          "definition_zh": "本职工作或主项目之外做的个人项目。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "agent payments",
+          "ipa": "",
+          "definition_zh": "指由 AI 智能体发起或代表用户执行的支付。",
+          "example_zh": "他把智能体支付列为与 Stripe 的 Jeff Weinstein 将讨论的话题之一。"
+        },
+        {
+          "phrase": "off the record",
+          "ipa": "",
+          "definition_zh": "指谈话内容仅供私下交流，未经许可不得公开报道或引用。",
+          "example_zh": "他用这句话说明活动的发言安排，让报名者事先了解对外引用的限制。"
+        },
+        {
+          "phrase": "chatham house rules",
+          "ipa": "",
+          "definition_zh": "指与会者可以使用会上获得的信息，但不得披露发言者或其他参与者的身份及所属机构。",
+          "example_zh": "他用这个说法提示来宾，转述讨论时要保护参与者的身份。原帖也把活动描述为「off the record」。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127051541094002935",
+          "text": "Excited to have @jeff_weinstein, product extraordinaire at @stripe this Wednesday, Dec 2nd at noon for our next event! \n\nFor this session, we'll be chatting about all money.. agent payments, commerce, company formation, taxes and more. \n\nSame format as always:\n> 60 minute sessions (IRL only) in SF\n> For the first 45 mins, I get to ask the guest spicy questions about their expertise\n> For the last 15 mins, they get to ask me anything they want to learn about venture\n> All off the record, chatham house rules\n> Open to 15 guests who listen in and can ask some of their own questions\n\nRegister here if you want to join, and subscribe to the Luma for future guests: https://t.co/OHfESFHkBh sew",
+          "url": "https://x.com/nikunj/status/2127051541094002935",
+          "likes": 36,
+          "summary_en": "A December 2 in-person event in San Francisco with Stripe’s Jeff Weinstein will cover AI agent payments, commerce, company formation, and taxes. The off-the-record session is open to 15 guests."
+        },
+        {
+          "id": "2127261837637148904",
+          "text": "Played with a LOT of products this past week.. but none wilder than this one. \n\nThis will be the next @reatools - will spark a million side projects 👏 https://t.co/wXiVdEPl9P",
+          "url": "https://x.com/nikunj/status/2127261837637148904",
+          "likes": 19,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Aditya Agarwal",
+      "handle": "adityaag",
+      "kind": "opinion",
+      "headline_zh": "宇宙何必遵循简单定律？人类能理解复杂才难得",
+      "headline_en": "The universe owes us no simple laws, and understanding its complexity is the achievement",
+      "points": [
+        {
+          "zh": "他认为，期待宇宙遵循简单定律，只是人类的一厢情愿。真正了不起的是，人类能造仪器、建模型，理解如此复杂的世界。",
+          "en": "He argues that expecting the universe to obey simple laws reflects a human preference. The impressive part is that people can build instruments and abstractions to make sense of its complexity.",
+          "tweet_id": "2127254094570029210",
+          "url": "https://x.com/adityaag/status/2127254094570029210"
+        }
+      ],
+      "summary_en": "The universe owes us no simple laws, and understanding its complexity is the achievement",
+      "summary_zh": "宇宙何必遵循简单定律？人类能理解复杂才难得",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "cope",
+          "ipa": "/koʊp/",
+          "definition_zh": "作网络俚语名词时，指为缓解不适而找的安慰性解释或自我说服。",
+          "example_zh": "他把「宇宙理应遵循简单规律」的想法称作人类的自我安慰，认为真正值得欣赏的是人类竟能理解如此复杂的宇宙。"
+        },
+        {
+          "phrase": "abstractions",
+          "ipa": "/æbˈstrækʃənz/",
+          "definition_zh": "指提取关键结构、略去次要细节后形成的概念或模型。",
+          "example_zh": "他把抽象模型与机器和工具并列，视为人类用来理解复杂宇宙的手段。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127254094570029210",
+          "text": "The universe does not owe us anything. This root thought that the universe should be governed by simple laws/interactions is just human cope.\n\nI think the real beauty is in our ability to construct machines/tools/abstractions to actually understand something of such complexity",
+          "url": "https://x.com/adityaag/status/2127254094570029210",
+          "likes": 27,
+          "summary_en": null
+        }
+      ]
+    }
+  ],
+  "podcasts": [
+    {
+      "name": "No Priors",
+      "title": "Superintelligence Needs the Physical World with CEO and Co-Founder of Arda Bob McGrew",
+      "url": "https://www.youtube.com/watch?v=_wLzJINt9iQ",
+      "summary_en": "AI needs to move beyond digital tasks and tackle problems in the physical world. A Waymo ride can feel remarkable at first, but once driverless travel feels routine, passengers still notice the traffic.",
+      "summary_zh": "AI该走出数字世界，解决现实里的问题。第一次坐Waymo无人车会觉得新鲜，坐到第三次，还是会嫌堵车。"
+    }
+  ],
+  "blogs": [],
+  "vocab": [
+    {
+      "word": "bearish",
+      "ipa": "/ˈberɪʃ/",
+      "pos": "adj",
+      "definition_en": "Expecting prices, markets, or business prospects to decline.",
+      "definition_zh": "看跌的；对市场或商业前景持悲观态度的。",
+      "synonyms": [
+        "pessimistic",
+        "downbeat"
+      ],
+      "example_en": "Analysts turned bearish on the company after its sales slowed.",
+      "example_zh": "公司销售放缓后，分析师开始看跌其股价。"
+    },
+    {
+      "word": "vulnerable",
+      "ipa": "/ˈvʌlnərəbəl/",
+      "pos": "adj",
+      "definition_en": "In personal writing or conversation, openly revealing feelings or experiences that could expose you to judgment or hurt.",
+      "definition_zh": "在写作或谈话中袒露内心的，即使这样做可能招致评判或让自己受伤。",
+      "synonyms": [
+        "emotionally open",
+        "unguarded"
+      ],
+      "example_en": "Her most vulnerable essay was the one about feeling lonely after moving abroad.",
+      "example_zh": "她最袒露内心的一篇文章，写的是移居国外后感到的孤独。"
+    },
+    {
+      "word": "mitigate",
+      "ipa": "/ˈmɪtɪɡeɪt/",
+      "pos": "verb",
+      "definition_en": "To reduce the severity, likelihood, or impact of something harmful.",
+      "definition_zh": "缓解；减轻危害，或降低风险发生的可能性。",
+      "synonyms": [
+        "lessen",
+        "reduce",
+        "alleviate"
+      ],
+      "example_en": "Regular backups can mitigate the impact of an accidental deletion.",
+      "example_zh": "定期备份可以减轻误删带来的影响。"
+    },
+    {
+      "word": "siloed",
+      "ipa": "/ˈsaɪloʊd/",
+      "pos": "adj",
+      "definition_en": "Separated into groups that share little information or collaborate infrequently.",
+      "definition_zh": "彼此隔绝的；各团队或领域之间缺少信息共享和合作的。",
+      "synonyms": [
+        "isolated",
+        "compartmentalized"
+      ],
+      "example_en": "The research teams were so siloed that they ran almost identical experiments.",
+      "example_zh": "研究团队之间太缺乏交流，以至于各自做了几乎一样的实验。"
+    },
+    {
+      "word": "latent",
+      "ipa": "/ˈleɪtənt/",
+      "pos": "adj",
+      "definition_en": "Already present but not yet visible, recognized, or active.",
+      "definition_zh": "潜在的；已经存在，但尚未显现、被发现或发挥作用的。",
+      "synonyms": [
+        "hidden",
+        "underlying",
+        "dormant"
+      ],
+      "example_en": "The two datasets contained a latent pattern that became clear only when they were combined.",
+      "example_zh": "这两组数据中隐藏着一个规律，直到把它们合在一起才看得出来。"
+    },
+    {
+      "word": "accelerant",
+      "ipa": "/əkˈselərənt/",
+      "pos": "noun",
+      "definition_en": "Something that speeds up a process. Literally, a substance that helps a fire start or spread.",
+      "definition_zh": "促使某个过程加快的因素；本义指助燃剂。",
+      "synonyms": [
+        "accelerator",
+        "catalyst"
+      ],
+      "example_en": "Open datasets can be an accelerant for scientific discovery.",
+      "example_zh": "开放数据集可以加速科学发现。"
+    },
+    {
+      "word": "premise",
+      "ipa": "/ˈpremɪs/",
+      "pos": "noun",
+      "definition_en": "An idea or assumption on which an argument or line of reasoning is based.",
+      "definition_zh": "前提；论证或推理所依据的观点或假设。",
+      "synonyms": [
+        "assumption",
+        "starting point"
+      ],
+      "example_en": "The team questioned the premise that past sales could reliably predict future demand.",
+      "example_zh": "团队质疑了这样一个前提：过去的销量可以可靠地预测未来的需求。"
+    },
+    {
+      "word": "deleterious",
+      "ipa": "/ˌdeləˈtɪriəs/",
+      "pos": "adj",
+      "definition_en": "Causing harm or damage. Often used in formal writing, especially in the phrase deleterious effect.",
+      "definition_zh": "有害的；造成损害的。常见于正式写作，尤其是「deleterious effect」这一搭配。",
+      "synonyms": [
+        "harmful",
+        "damaging",
+        "detrimental"
+      ],
+      "example_en": "Constant pressure to publish can have a deleterious effect on research quality.",
+      "example_zh": "持续的发表压力可能损害研究质量。"
+    }
+  ],
+  "quote": {
+    "text_en": "A faster search can reveal a hidden answer. A better question can open a field no one thought to search.",
+    "text_zh": "更快的搜索能找出隐藏的答案。一个更好的问题，能打开一片从未有人想到要探索的领域。",
+    "author": "Original"
+  },
+  "slang_glossary": [
+    {
+      "term": "wild",
+      "definition_en": "Informal reaction to something surprisingly bold, strange, or unreasonable.",
+      "definition_zh": "口语，表示某事大胆、离谱或出人意料，可译为「太离谱了」或「真敢啊」。"
+    },
+    {
+      "term": "pro-AI credentials",
+      "definition_en": "A track record or past statements that show someone supports AI.",
+      "definition_zh": "能证明自己一向支持 AI 的经历、成就或公开表态。"
+    },
+    {
+      "term": "the Street",
+      "definition_en": "Short for Wall Street. In this context, it refers broadly to financial analysts, investors, and their prevailing views.",
+      "definition_zh": "华尔街的简称。这里泛指金融分析师和投资者，也可指市场主流观点。"
+    },
+    {
+      "term": "bearish",
+      "definition_en": "Finance jargon for expecting prices to fall or taking a pessimistic view of an asset or market.",
+      "definition_zh": "金融术语，指预期价格下跌，或不看好某项资产或市场。"
+    },
+    {
+      "term": "do the math",
+      "definition_en": "To calculate what the numbers imply. In everyday speech, it can also mean to work out an obvious conclusion.",
+      "definition_zh": "算一算数据意味着什么；口语里也可指「自己想想就知道了」。"
+    },
+    {
+      "term": "Trump accounts",
+      "definition_en": "The name of a U.S. investment account program for children.",
+      "definition_zh": "美国一项面向儿童的投资账户计划的名称，意为「特朗普账户」。"
+    },
+    {
+      "term": "agent",
+      "definition_en": "An AI system that can take actions toward a goal, such as reading sources, using tools, or carrying out a multistep task.",
+      "definition_zh": "AI 智能体，能围绕目标执行操作，例如阅读资料、调用工具或完成多步骤任务。"
+    },
+    {
+      "term": "banhammer",
+      "definition_en": "A joking term for bans or account suspensions imposed by a platform or moderator.",
+      "definition_zh": "戏称平台或管理员的封禁措施，相当于「封号大锤」。"
+    },
+    {
+      "term": "act",
+      "definition_en": "In the phrase Gmail act, apparently a typo or shorthand for account.",
+      "definition_zh": "在「Gmail act」里，很可能是「account」的误写或随手缩写，指 Gmail 账号。"
+    },
+    {
+      "term": "legacy codebase",
+      "definition_en": "An existing body of older code that a system still depends on and that can be difficult to update or replace.",
+      "definition_zh": "遗留代码库，指系统仍依赖的一套旧代码，更新或替换起来可能比较困难。"
+    },
+    {
+      "term": "AI-accelerated science",
+      "definition_en": "Scientific research sped up by AI, for example through faster analysis or a broader search for promising ideas.",
+      "definition_zh": "AI 加速的科研，例如利用 AI 加快分析，或扩大搜索有潜力的研究思路的范围。"
+    },
+    {
+      "term": "mental model",
+      "definition_en": "A simplified internal explanation of how something works, used to make predictions or decisions.",
+      "definition_zh": "心智模型，对事物运作方式的简化理解，用来做预测或判断。"
+    },
+    {
+      "term": "frontier AI",
+      "definition_en": "AI systems at or near the leading edge of current capabilities.",
+      "definition_zh": "前沿 AI，指能力处于或接近当前技术前沿的人工智能系统。"
+    },
+    {
+      "term": "siloed academia",
+      "definition_en": "A way of describing academic fields or research groups that share too little knowledge across disciplinary boundaries.",
+      "definition_zh": "指学术界存在学科壁垒，不同领域或研究团队之间的知识交流不足。"
+    },
+    {
+      "term": "conceptual space",
+      "definition_en": "The range of ideas, categories, and possible explanations available within a way of thinking.",
+      "definition_zh": "概念空间，指在某种思考框架下可以考虑的想法、类别和解释的范围。"
+    },
+    {
+      "term": "LLM",
+      "definition_en": "Large language model, an AI model trained on large amounts of data to process and generate language.",
+      "definition_zh": "大语言模型，指通过大量数据训练、能够处理和生成语言的 AI 模型。"
+    },
+    {
+      "term": "local optimum",
+      "definition_en": "A solution that is best among nearby alternatives but may be worse than a solution elsewhere.",
+      "definition_zh": "局部最优解，在邻近方案中最好，但在更大的范围内可能还有更好的解。"
+    },
+    {
+      "term": "agentic superintelligence",
+      "definition_en": "A hypothetical AI with intellectual abilities far beyond humans that can independently plan and act toward goals.",
+      "definition_zh": "具备自主行动能力的超级智能，指一种假想的 AI，智力远超人类，并能自主规划和执行任务。"
+    },
+    {
+      "term": "tokens",
+      "definition_en": "Units an AI model uses to process text, such as whole words, word fragments, or punctuation.",
+      "definition_zh": "词元，模型处理文本时使用的单位，可以是完整单词、单词片段或标点。"
+    },
+    {
+      "term": "commoditizing",
+      "definition_en": "Making a product or capability widely available and increasingly interchangeable with alternatives.",
+      "definition_zh": "商品化或同质化，指某项产品或能力越来越普及，不同供应商之间的差异也越来越小。"
+    },
+    {
+      "term": "evals",
+      "definition_en": "Short for evaluations. Tests or procedures used to measure how a model or AI system behaves.",
+      "definition_zh": "「evaluations」的简称，指衡量模型或 AI 系统表现的测试或评估流程。"
+    },
+    {
+      "term": "context rot",
+      "definition_en": "Informal AI jargon for declining model performance as the context grows longer or accumulates stale, conflicting, or irrelevant material.",
+      "definition_zh": "AI 圈的非正式说法，指上下文越来越长，或积累了过时、冲突和无关的信息后，模型表现下降。"
+    },
+    {
+      "term": "human in the loop",
+      "definition_en": "A workflow in which a person reviews, approves, corrects, or intervenes at points in an automated process.",
+      "definition_zh": "人在回路中，指在自动化流程的某些环节由人审核、批准、纠正或介入。"
+    },
+    {
+      "term": "bitter lesson",
+      "definition_en": "The observation associated with Rich Sutton that general AI methods able to make use of more computing power have often outperformed methods built around hand-coded human knowledge over time.",
+      "definition_zh": "「苦涩的教训」，指 Rich Sutton 提出的观察：长期来看，能够利用更多算力的通用 AI 方法，往往比依赖人工编码知识的方法表现更好。"
+    },
+    {
+      "term": "agent swarm",
+      "definition_en": "A group of AI agents that coordinate or work in parallel to handle parts of a larger task.",
+      "definition_zh": "智能体群，指多个 AI 智能体协同或并行完成一项大任务的不同部分。"
+    },
+    {
+      "term": "background agents",
+      "definition_en": "AI agents that keep working asynchronously while the user does something else and can report back when they have results.",
+      "definition_zh": "后台智能体，指在用户做其他事情时异步运行、得到结果后再反馈的 AI 智能体。"
+    },
+    {
+      "term": "FDE",
+      "definition_en": "Forward deployed engineer, an engineer who works directly with customers to adapt and implement a product in their environment.",
+      "definition_zh": "前线部署工程师，指直接与客户合作，根据客户的环境和需求调整并落地产品的工程师。"
+    },
+    {
+      "term": "rate limit",
+      "definition_en": "A cap on how many requests, tokens, or other units of usage a service allows in a given time.",
+      "definition_zh": "速率限制或限流，指服务在一定时间内允许的请求数、词元数或其他用量的上限。"
+    },
+    {
+      "term": "enterprise key",
+      "definition_en": "Typically, an API credential issued under an organization's enterprise account.",
+      "definition_zh": "通常指企业账户下签发的 API 密钥，用于验证调用服务的身份。"
+    },
+    {
+      "term": "agent payments",
+      "definition_en": "Payment arrangements that let AI agents initiate transactions or pay for tools and services on a user's behalf.",
+      "definition_zh": "智能体支付，指允许 AI 智能体代用户发起交易，或为工具和服务付款的机制。"
+    },
+    {
+      "term": "venture",
+      "definition_en": "A business undertaking with uncertain prospects. In startup finance, it can be shorthand for venture capital or the venture capital industry.",
+      "definition_zh": "指有一定风险的商业项目；在创业融资语境中，也可简称风险投资或风投行业。"
+    },
+    {
+      "term": "side project",
+      "definition_en": "A project pursued alongside one's main job, studies, or primary work.",
+      "definition_zh": "业余项目，指在本职工作、学业或主要项目之外做的项目。"
+    }
+  ],
+  "stats": {
+    "builders": 11,
+    "podcasts": 1,
+    "blogs": 0,
+    "totalTweets": 20,
+    "feedGeneratedAt": "2026-11-30T06:40:33.384Z"
+  }
+}
