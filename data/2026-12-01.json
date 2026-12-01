@@ -1,0 +1,956 @@
+{
+  "date": "2026-12-01",
+  "builders": [
+    {
+      "name": "Swyx",
+      "handle": "swyx",
+      "kind": "chatter",
+      "headline_zh": "ChatGPT 发布四周年，swyx 调侃当年的低调亮相",
+      "headline_en": "ChatGPT turns four, and swyx jokes about its understated debut",
+      "points": [
+        {
+          "zh": "swyx 还记得 ChatGPT 发布当天自己在哪、穿了什么，借此调侃当初被称为低调研究预览的发布。",
+          "en": "Swyx remembers where he was and what he wore when ChatGPT launched, poking fun at how modestly the debut was billed.",
+          "tweet_id": "2127626224759714115",
+          "url": "https://x.com/swyx/status/2127626224759714115"
+        }
+      ],
+      "summary_en": "ChatGPT turns four, and swyx jokes about its understated debut",
+      "summary_zh": "ChatGPT 发布四周年，swyx 调侃当年的低调亮相",
+      "slang": [
+        {
+          "term": "research preview",
+          "definition_en": "Early access to an AI system so users can try it and provide feedback.",
+          "definition_zh": "研究预览，指提前开放 AI 系统供用户试用和反馈。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "low key",
+          "ipa": "",
+          "definition_zh": "指低调、不张扬或声势不大的。",
+          "example_zh": "他回顾 ChatGPT 的发布，调侃当初把它说成一次低调的研究预览，和它后来产生的影响很不相称。"
+        },
+        {
+          "phrase": "research preview",
+          "ipa": "",
+          "definition_zh": "指为了收集反馈、了解实际表现而提前开放体验的研究版本。",
+          "example_zh": "他引用这一说法来回顾 ChatGPT 最初的发布定位。"
+        },
+        {
+          "phrase": "my ass",
+          "ipa": "",
+          "definition_zh": "这是表示强烈不信或不屑的粗俗口语，近似于「才怪」。",
+          "example_zh": "他把这句接在「low key research preview」后面，讽刺当年的描述太轻描淡写。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127626224759714115",
+          "text": "4 years of chatgpt. i remember exactly where i was and what i was wearing.\n\n“low key research preview” my ass https://t.co/VxGw0wV8gc",
+          "url": "https://x.com/swyx/status/2127626224759714115",
+          "likes": 60,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "kind": "opinion",
+      "headline_zh": "Codex Cloud 被看好在 2027 年提升团队开发效率",
+      "headline_en": "thsottiaux bets on Codex Cloud to boost developer productivity in 2027",
+      "points": [
+        {
+          "zh": "thsottiaux 认为 2027 年会是 Codex Cloud（云端 AI 编程工具）走红的一年。据他观察，花约 5 分钟完成配置的团队，似乎比在本地开发的团队效率更高。",
+          "en": "thsottiaux predicts a breakout year for Codex Cloud, a cloud-based AI coding tool. He says teams that spend about five minutes setting it up seem more productive than teams that develop locally.",
+          "tweet_id": "2127630384460668973",
+          "url": "https://x.com/thsottiaux/status/2127630384460668973"
+        },
+        {
+          "zh": "thsottiaux 预告 12 月 2 日下午 4 点左右（太平洋标准时间）将进行一次全局重置。",
+          "en": "thsottiaux says a global reset is scheduled for around 4 p.m. PST on December 2.",
+          "tweet_id": "2127647342405054646",
+          "url": "https://x.com/thsottiaux/status/2127647342405054646"
+        }
+      ],
+      "summary_en": "thsottiaux bets on Codex Cloud to boost developer productivity in 2027",
+      "summary_zh": "Codex Cloud 被看好在 2027 年提升团队开发效率",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "developing locally",
+          "ipa": "",
+          "definition_zh": "指在自己的计算机上进行软件开发，而开发环境主要运行在本机。",
+          "example_zh": "他把在本机开发的团队作为对照，称花几分钟配置 Codex Cloud 的团队似乎效率更高。"
+        },
+        {
+          "phrase": "We're so back",
+          "ipa": "",
+          "definition_zh": "这是带有夸张语气的网络用语，表示「我们又回到好状态了」。",
+          "example_zh": "他在预告全局重置的时间后用这句话，兴奋地表示自己看好重置后的局面。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127632122823549130",
+          "text": "Should we rebrand Codex to Cursor",
+          "url": "https://x.com/thsottiaux/status/2127632122823549130",
+          "likes": 4939,
+          "summary_en": null
+        },
+        {
+          "id": "2127647342405054646",
+          "text": "Global reset tomorrow around 4pm PST. We're so back",
+          "url": "https://x.com/thsottiaux/status/2127647342405054646",
+          "likes": 2622,
+          "summary_en": null
+        },
+        {
+          "id": "2127630384460668973",
+          "text": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing locally. https://t.co/KF8x3YcLoc",
+          "url": "https://x.com/thsottiaux/status/2127630384460668973",
+          "likes": 1763,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "kind": "opinion",
+      "headline_zh": "电子通讯作者也得为 AI 智能体写作",
+      "headline_en": "Newsletter writers need to write for AI agents too",
+      "points": [
+        {
+          "zh": "petergyang 预计，未来 AI 智能体（能代人阅读和处理信息的软件）消费的内容会超过人类。电子通讯作者得同时考虑这两类读者。",
+          "en": "petergyang expects AI agents to consume more content than people and argues that newsletter writers need to serve both audiences.",
+          "tweet_id": "2127542229313196080",
+          "url": "https://x.com/petergyang/status/2127542229313196080"
+        },
+        {
+          "zh": "他举例说，人通常想先看摘要，除非是为了获得情感体验。AI 智能体可以逐页处理上百页内容，对情绪表达的需求也更低。",
+          "en": "His example is that people often prefer a quick summary unless they are reading for the emotional experience. Agents can work through 100-plus pages and place less weight on emotional appeal.",
+          "tweet_id": "2127543291755610555",
+          "url": "https://x.com/petergyang/status/2127543291755610555"
+        }
+      ],
+      "summary_en": "Newsletter writers need to write for AI agents too",
+      "summary_zh": "电子通讯作者也得为 AI 智能体写作",
+      "slang": [
+        {
+          "term": "AI agent",
+          "definition_en": "Software that uses AI to carry out tasks such as reading and processing information on a user's behalf.",
+          "definition_zh": "AI 智能体，指能代用户执行阅读、信息处理等任务的软件。"
+        },
+        {
+          "term": "TL;DR",
+          "definition_en": "A short summary for someone who wants the gist without reading the full text.",
+          "definition_zh": "长文速览，帮读者快速抓住重点的简短摘要。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "agents",
+          "ipa": "/ˈeɪdʒənts/",
+          "definition_zh": "在 AI 语境中，指能够为完成任务自行采取行动的智能体。",
+          "example_zh": "他预计 AI 智能体将读取大量内容，因此电子通讯作者要同时考虑人类读者和智能体的需求。"
+        },
+        {
+          "phrase": "vague post",
+          "ipa": "",
+          "definition_zh": "指发一条说得含糊、缺少具体细节的帖子。",
+          "example_zh": "他说自己不想只丢出一个抽象观点，于是举例说明人类偏好短摘要，而智能体可以处理上百页内容。"
+        },
+        {
+          "phrase": "tl:dr",
+          "ipa": "",
+          "definition_zh": "这是网络缩写，原意是「太长，没读」，也常用来指简短摘要。",
+          "example_zh": "他说，人类读者通常想看简短摘要，除非阅读本身能带来某种情感体验。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127542229313196080",
+          "text": "Most of the takes I see on how to adjust for newsletters \"dying\" are \"just write better content people want to read.\"\n\nI think that's certainly true but there's also a fundamental shift going on where we'll soon see agents consume more content vs. people.\n\nMaking your content good for agents is fundamentally different from making it good for humans. \n\nAgents already read most code and websites - it's not going to be different for newsletters.\n\nAs a writer, you have to think about both types of customers.",
+          "url": "https://x.com/petergyang/status/2127542229313196080",
+          "likes": 29,
+          "summary_en": "AI agents may soon consume more content than people do. Newsletter writers should serve both audiences, since agents and humans need different things from the same content."
+        },
+        {
+          "id": "2127543291755610555",
+          "text": "And just to not vague post here's one example:\n\nHumans fundamentally are lazy and don't want to read too much. They want the tl:dr version unless it's something they're reading to get some emotion out of the content.\n\nAgents are the opposite - they'll happily read 100+ pages and parse everything and (as far as I know) they don't give a crap about emotions or feelings.",
+          "url": "https://x.com/petergyang/status/2127543291755610555",
+          "likes": 7,
+          "summary_en": null
+        },
+        {
+          "id": "2127608222068695370",
+          "text": "Why is @theinformation still running this dumb ad? https://t.co/yM1GdIME6u",
+          "url": "https://x.com/petergyang/status/2127608222068695370",
+          "likes": 4,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "kind": "research",
+      "headline_zh": "测试显示新方法难以威胁常用加密方案",
+      "headline_en": "Tests find the method poses no practical threat to widely used cryptography",
+      "points": [
+        {
+          "zh": "levie 转引的测试显示，在实际使用的密钥长度下，这种方法仍明显慢于现有方法，对已广泛部署的加密方案未构成实际威胁。",
+          "en": "Tests cited by levie found that the method remains far slower than existing approaches at real-world key sizes and poses no practical threat to widely deployed cryptographic schemes.",
+          "tweet_id": "2127539948891050155",
+          "url": "https://x.com/levie/status/2127539948891050155"
+        }
+      ],
+      "summary_en": "Tests find the method poses no practical threat to widely used cryptography",
+      "summary_zh": "测试显示新方法难以威胁常用加密方案",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "key sizes",
+          "ipa": "",
+          "definition_zh": "指密码学密钥的长度，通常以比特为单位。",
+          "example_zh": "他引用测试结论，指出在实际系统采用的密钥长度下，这种方法仍比已有方法慢得多。"
+        },
+        {
+          "phrase": "pose a practical threat",
+          "ipa": "",
+          "definition_zh": "指构成在现实条件下可行的威胁。",
+          "example_zh": "引文说，测试评估了这种方法能否威胁广泛部署的加密方案，结果显示它达不到实际可行的程度。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127539948891050155",
+          "text": "“For real-world key sizes, the method is still dramatically slower than the methods that already exist. We tested whether it could be extended to pose a practical threat to widely-deployed security schemes—it could not.”\n\nThe Internet survives another day. https://t.co/NglagGun0i",
+          "url": "https://x.com/levie/status/2127539948891050155",
+          "likes": 315,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "kind": "chatter",
+      "headline_zh": "GBrain 可自行部署，也有托管版",
+      "headline_en": "GBrain offers self-hosted and managed options",
+      "points": [
+        {
+          "zh": "GBrain 是开源软件，可以自己部署。garrytan 说，用现成的托管版能最快上手。",
+          "en": "GBrain is open source and can run on your own infrastructure. Garry Tan says the managed version is the quickest way to get started.",
+          "tweet_id": "2127642910153900324",
+          "url": "https://x.com/garrytan/status/2127642910153900324"
+        }
+      ],
+      "summary_en": "GBrain offers self-hosted and managed options",
+      "summary_zh": "GBrain 可自行部署，也有托管版",
+      "slang": [
+        {
+          "term": "self-host",
+          "definition_en": "Run software on infrastructure you control.",
+          "definition_zh": "自行部署，把软件运行在自己管理的服务器或云环境上。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "self host",
+          "ipa": "",
+          "definition_zh": "指在自己管理的设备或服务器上部署并运行软件。",
+          "example_zh": "他说 GBrain 支持自行部署，用户可以在自己管理的环境里运行它。"
+        },
+        {
+          "phrase": "hosted GBrain",
+          "ipa": "",
+          "definition_zh": "指由服务方部署和运行的 GBrain 托管版本。",
+          "example_zh": "他把托管版称为让 GBrain 尽快运行起来的方式，并附上了入口链接。"
+        },
+        {
+          "phrase": "open source",
+          "ipa": "",
+          "definition_zh": "指源代码开放，允许他人按照许可证使用、修改和分发。",
+          "example_zh": "他介绍 GBrain 时先说明它是开源软件，接着指出用户可以自行部署。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127642910153900324",
+          "text": "GBrain is open source and you can self host\n\nThe fastest to having it work is hosted GBrain at https://t.co/8Rhn51BZGP https://t.co/NJDiCViskJ",
+          "url": "https://x.com/garrytan/status/2127642910153900324",
+          "likes": 53,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Matt Turck",
+      "handle": "mattturck",
+      "kind": "opinion",
+      "headline_zh": "AI 或能修补发现的漏洞，短期安全形势仍吃紧",
+      "headline_en": "AI could help patch the flaws it finds, but cybersecurity faces a rough stretch",
+      "points": [
+        {
+          "zh": "mattturck 认为，AI 带来的网络安全挑战可能远超预期。他希望 AI 能修复自己发现的漏洞，但预计短期内仍会有一段动荡期。",
+          "en": "Matt Turck thinks the scale of the cybersecurity challenge is hard to grasp. He hopes AI can fix the flaws it finds and expects a turbulent period in the meantime.",
+          "tweet_id": "2127493223421460805",
+          "url": "https://x.com/mattturck/status/2127493223421460805"
+        }
+      ],
+      "summary_en": "AI could help patch the flaws it finds, but cybersecurity faces a rough stretch",
+      "summary_zh": "AI 或能修补发现的漏洞，短期安全形势仍吃紧",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "cyber",
+          "ipa": "/ˈsaɪbər/",
+          "definition_zh": "在科技行业语境中常指与网络安全有关的。",
+          "example_zh": "他说的「cyber issue」指眼前的网络安全问题，并表示希望 AI 能修复它发现的漏洞。"
+        },
+        {
+          "phrase": "the ride is going to be bumpy",
+          "ipa": "",
+          "definition_zh": "这是比喻，指接下来一段过程会有波折。",
+          "example_zh": "他用这句话形容近期的网络安全形势，认为即使 AI 有望帮助修复漏洞，接下来一段时间也会有波折。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127493223421460805",
+          "text": "The depth of the cyber issue ahead of us is hard to fathom (from Dario).  AI will hopefully fix the issues it identifies, but the ride is going to be bumpy for a while. https://t.co/j29lBVXO1c",
+          "url": "https://x.com/mattturck/status/2127493223421460805",
+          "likes": 19,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "kind": "chatter",
+      "headline_zh": "Zoom 上换了张工作会议背景",
+      "headline_en": "Nikunj shares a new Zoom background for work",
+      "points": [],
+      "summary_en": "Nikunj shares a new Zoom background for work",
+      "summary_zh": "Zoom 上换了张工作会议背景",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "just dropped",
+          "ipa": "",
+          "definition_zh": "这是网络口语，表示某样东西刚刚发布或亮相。",
+          "example_zh": "他借用发布新品时的口吻，轻松地宣布自己的新工作用 Zoom 背景亮相了。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127562833680544097",
+          "text": "New Zoom background just dropped for work.. (cc @lolawajs &amp; @mhdempsey) https://t.co/NHZUK75Q7c",
+          "url": "https://x.com/nikunj/status/2127562833680544097",
+          "likes": 31,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Peter Steinberger",
+      "handle": "steipete",
+      "kind": "opinion",
+      "headline_zh": "Grok Build 的品牌形象恐难赢得企业客户信任",
+      "headline_en": "steipete questions Grok Build’s appeal to enterprise customers",
+      "points": [
+        {
+          "zh": "steipete 质疑给 AI 编程工具 Cursor 换上 Grok Build 这个名字的做法。他认为，Grok 给人的印象是内容限制宽松、营销尺度大，会削弱产品在企业客户眼中的可信度。",
+          "en": "steipete questions the idea of putting the Grok Build name on Cursor, an AI coding tool. He argues that Grok's association with loose content safeguards and provocative marketing could hurt its credibility with enterprise buyers.",
+          "tweet_id": "2127518604203864384",
+          "url": "https://x.com/steipete/status/2127518604203864384"
+        },
+        {
+          "zh": "做了 18 个月后，steipete 发现许多人都在做类似的东西，而当下费时费力的任务，过段时间往往就会变得又快又简单。",
+          "en": "After 18 months, steipete concluded that many builders were working on similar things and that tasks that are hard and slow today tend to get easier and faster over time.",
+          "tweet_id": "2127601591977164996",
+          "url": "https://x.com/steipete/status/2127601591977164996"
+        }
+      ],
+      "summary_en": "steipete questions Grok Build’s appeal to enterprise customers",
+      "summary_zh": "Grok Build 的品牌形象恐难赢得企业客户信任",
+      "slang": [
+        {
+          "term": "guardrails",
+          "definition_en": "Safeguards that constrain what an AI system can do or generate.",
+          "definition_zh": "安全护栏，指约束 AI 行为或输出内容的机制。"
+        },
+        {
+          "term": "NSFW",
+          "definition_en": "Not safe for work, a label for adult or otherwise sensitive content.",
+          "definition_zh": "不宜在工作场合观看，常用来标记成人或其他敏感内容。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "low-guardrails",
+          "ipa": "",
+          "definition_zh": "在 AI 语境中，指产品对模型行为或输出施加的限制较少。",
+          "example_zh": "他用这个词描述自己对 Grok 品牌的印象，并据此质疑改名后的产品能否吸引企业客户。"
+        },
+        {
+          "phrase": "unhinged",
+          "ipa": "/ʌnˈhɪndʒd/",
+          "definition_zh": "在网络口语中，形容言行出格、狂放或看起来失控。",
+          "example_zh": "他用这个词调侃 Grok 的动漫角色 Annie，借此表达自己对该品牌企业定位的疑虑。"
+        },
+        {
+          "phrase": "enterprise product",
+          "ipa": "",
+          "definition_zh": "指面向企业客户设计和销售的产品。",
+          "example_zh": "他认为 Grok 现有的品牌形象很难让他联想到一款严肃的企业级产品。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127518604203864384",
+          "text": "Cursor-&gt; Grok Build rename is a puzzling move. Grok brand to me is low-guardrails, unhinged NSFW anime Annie, not a serious enterprise product.",
+          "url": "https://x.com/steipete/status/2127518604203864384",
+          "likes": 5631,
+          "summary_en": null
+        },
+        {
+          "id": "2127601591977164996",
+          "text": "I did this for 18 months.\n\nEventually realized ~everyone’s building the same thing and whatever’s hard/slow now will be easy/fast in n+1 time.\n\nBeen fun tho. https://t.co/wHWWmXuw57",
+          "url": "https://x.com/steipete/status/2127601591977164996",
+          "likes": 2371,
+          "summary_en": null
+        },
+        {
+          "id": "2127619116639162653",
+          "text": "The most impressive part if this story is that it all was done with GPT Instant. https://t.co/N7EjC3pa7M",
+          "url": "https://x.com/steipete/status/2127619116639162653",
+          "likes": 70,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "kind": "research",
+      "headline_zh": "Claude 与 GPT 接受整本书改编 3D 游戏的测试",
+      "headline_en": "Claude and GPT are tested on adapting a whole book into a 3D game",
+      "points": [
+        {
+          "zh": "danshipper 让 Claude 和 GPT 把一本完整的书改编成带剧情的 3D 游戏，并用图对比两类模型把时间花在了哪些环节。",
+          "en": "Dan Shipper asks Claude and GPT to turn a full-length book into a 3D game with a story, then compares visually how the two model families spend their time.",
+          "tweet_id": "2127563872374796323",
+          "url": "https://x.com/danshipper/status/2127563872374796323"
+        },
+        {
+          "zh": "danshipper 认为，最先进的 AI 模型近来已能产出专业作者用得上的稿件。Laura Entis 汇总了 Every 等媒体作者的实操经验。",
+          "en": "Dan Shipper argues that leading AI models have recently reached a level professional writers can use. Laura Entis compiled practical techniques from writers at Every and elsewhere.",
+          "tweet_id": "2127477880775164332",
+          "url": "https://x.com/danshipper/status/2127477880775164332"
+        }
+      ],
+      "summary_en": "Claude and GPT are tested on adapting a whole book into a 3D game",
+      "summary_zh": "Claude 与 GPT 接受整本书改编 3D 游戏的测试",
+      "slang": [
+        {
+          "term": "frontier AI",
+          "definition_en": "AI systems at the leading edge of current capabilities.",
+          "definition_zh": "前沿 AI，指当前能力处于领先水平的 AI 系统。"
+        },
+        {
+          "term": "benchmark",
+          "definition_en": "A common task or test used to compare model performance.",
+          "definition_zh": "基准测试，用同一项任务或测试比较不同模型的表现。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "benchmark task",
+          "ipa": "",
+          "definition_zh": "指用来衡量和比较不同模型表现的基准测试任务。",
+          "example_zh": "他让 Claude 和 GPT 把一本完整的书改编成带剧情的 3D 世界，再对比两者把时间花在了哪里。"
+        },
+        {
+          "phrase": "frontier AI",
+          "ipa": "",
+          "definition_zh": "指处于当前能力前沿的人工智能系统。",
+          "example_zh": "他认为，前沿 AI 生成的文字近期已达到专业写作者可以在工作中采用的水平。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127477880775164332",
+          "text": "frontier AI writing output has passed a critical point recently: it's actually good enough to use as a professional writer\n\n@lauraentis compiled all of the best practices from top internet writers @every and elsewhere to help you get started:\nhttps://t.co/sVyHieKkkM https://t.co/lczylfgkdG",
+          "url": "https://x.com/danshipper/status/2127477880775164332",
+          "likes": 367,
+          "summary_en": null
+        },
+        {
+          "id": "2127563872374796323",
+          "text": "i have a benchmark task where i ask models to turn a full-length book into a 3D world + story\n\nsort of the equivalent of a sparknotes, but as a 3d game\n\nhere's a visual comparison of where Claude vs. GPT models spent time\n\nSO telling: https://t.co/TPxVGNMm7B",
+          "url": "https://x.com/danshipper/status/2127563872374796323",
+          "likes": 81,
+          "summary_en": null
+        },
+        {
+          "id": "2127586565237150117",
+          "text": "disturbing lack of annie dillard on here https://t.co/vd7pp86YpI",
+          "url": "https://x.com/danshipper/status/2127586565237150117",
+          "likes": 21,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Sam Altman",
+      "handle": "sama",
+      "kind": "opinion",
+      "headline_zh": "为保住人类控制权，奥特曼主张限制超级智能",
+      "headline_en": "Sam Altman proposes limits on superintelligence to keep humans in control",
+      "points": [
+        {
+          "zh": "奥特曼主张限制超级智能（能力远超人类的 AI）可以领先人类多少，待安全措施更可信、人类能力提升后再提高上限。短期内，研发速度取决于人能否监测 AI 行为，以及 AI 能否遵循人类意图。",
+          "en": "Altman proposes capping how far superintelligent AI can exceed human capabilities and raising that cap as confidence in safeguards and human capabilities grow. In the near term, he expects progress to depend on whether people can monitor AI systems and keep them aligned with human intentions.",
+          "tweet_id": "2127475421830852976",
+          "url": "https://x.com/sama/status/2127475421830852976"
+        },
+        {
+          "zh": "ChatGPT 发布四周年之际，奥特曼回顾了 AI 从早期预览版以来的飞跃，并表示对接下来四年抱有更多保留。",
+          "en": "Marking four years since ChatGPT launched, Altman reflects on how far AI has come from that early preview and expresses more reservations about the next four years.",
+          "tweet_id": "2127481816756216165",
+          "url": "https://x.com/sama/status/2127481816756216165"
+        }
+      ],
+      "summary_en": "Sam Altman proposes limits on superintelligence to keep humans in control",
+      "summary_zh": "为保住人类控制权，奥特曼主张限制超级智能",
+      "slang": [
+        {
+          "term": "superintelligence",
+          "definition_en": "AI with cognitive abilities far beyond those of humans.",
+          "definition_zh": "超级智能，指认知能力远超人类的 AI。"
+        },
+        {
+          "term": "monitorability",
+          "definition_en": "How readily people can observe and assess what an AI system is doing.",
+          "definition_zh": "可监测性，指人能多容易地观察和评估 AI 的行为。"
+        },
+        {
+          "term": "alignment",
+          "definition_en": "Getting AI systems to act in line with human intentions and goals.",
+          "definition_zh": "对齐，指让 AI 的行为符合人类意图和目标。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "superintelligence",
+          "ipa": "/ˌsuːpərɪnˈtelɪdʒəns/",
+          "definition_zh": "指在广泛认知任务上远超人类的智能。",
+          "example_zh": "他主张限制超级智能可以超越人类的程度，并提出随着安全信心增强、人类能力提高，可以逐步放宽上限。"
+        },
+        {
+          "phrase": "monitorability",
+          "ipa": "/ˌmɑːnɪtərəˈbɪləti/",
+          "definition_zh": "指一个系统的行为能够被观察、跟踪和检查的程度。",
+          "example_zh": "他认为，短期内能否有效监测 AI 系统的行为，会制约 AI 能力可以推进到什么程度。"
+        },
+        {
+          "phrase": "alignment",
+          "ipa": "/əˈlaɪnmənt/",
+          "definition_zh": "在 AI 语境中，指让系统的行为与人类意图和价值保持一致。",
+          "example_zh": "他把对齐与可监测性并列，认为这两项能力会制约 AI 的短期进展。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127481816756216165",
+          "text": "ChatGPT launched 4 years ago today.\n\nAI has progressed astonishingly far from this bumbling preview. Society has something genuinely great.\n\nI'm excited for the next 4 years too, but with more reservations. We must proceed with some limits that ensure people remain in control. https://t.co/F0uWRIdNmi",
+          "url": "https://x.com/sama/status/2127481816756216165",
+          "likes": 20103,
+          "summary_en": null
+        },
+        {
+          "id": "2127482054468386835",
+          "text": "(For example, I don't really know how to make a prediction like this for the next 4 years.) https://t.co/Ud9pvTR4tZ",
+          "url": "https://x.com/sama/status/2127482054468386835",
+          "likes": 15523,
+          "summary_en": null
+        },
+        {
+          "id": "2127475421830852976",
+          "text": "We need limits on how smart superintelligence can get relative to people; these limits can increase over time as confidence in safety measures increases and as human capabilities grow.\n\nWe need this because we must ensure that people remain in control of the future.\n\nAI systems vastly beyond our understanding may also be beyond our control. In the immediate term, the limiters on progress will be around monitorability and alignment, but soon society will have to decide how much smarter than people we are comfortable with AI becoming, and this is a very deep question.\n\nThis is a high-level idea, and the details will matter a lot, but it seems quite important.  It is not a natural position for me to be excited about, but I am. I love technology, and I love technological acceleration, but I love people more.\n\nhttps://t.co/DrJH4BF1jE",
+          "url": "https://x.com/sama/status/2127475421830852976",
+          "likes": 10254,
+          "summary_en": "To keep people in control, society should limit how far AI intelligence can exceed human capabilities and raise those limits as safeguards earn trust and human capabilities grow. In the near term, progress should depend on how well AI systems can be monitored and aligned with human goals."
+        }
+      ]
+    },
+    {
+      "name": "Claude",
+      "handle": "claudeai",
+      "kind": "launch",
+      "headline_zh": "Claude Projects 开启团队与企业版测试，可并行处理大任务",
+      "headline_en": "Claude Projects enters beta for Team and Enterprise with parallel task execution",
+      "points": [
+        {
+          "zh": "Claude Projects（大型任务协作功能）向 Team 和 Enterprise 用户开放测试。Claude 能把回复招标文件或迁移代码等任务拆成多个子任务，并行处理。",
+          "en": "Claude Projects is in beta for Team and Enterprise. Claude can split large jobs such as responding to a request for proposals or migrating code into subtasks and run them in parallel.",
+          "tweet_id": "2127510153205608636",
+          "url": "https://x.com/claudeai/status/2127510153205608636"
+        },
+        {
+          "zh": "组织管理员可以决定是否启用 Projects。",
+          "en": "Organization admins decide whether to enable Projects.",
+          "tweet_id": "2127510156435169708",
+          "url": "https://x.com/claudeai/status/2127510156435169708"
+        }
+      ],
+      "summary_en": "Claude Projects enters beta for Team and Enterprise with parallel task execution",
+      "summary_zh": "Claude Projects 开启团队与企业版测试，可并行处理大任务",
+      "slang": [
+        {
+          "term": "beta",
+          "definition_en": "A version available for users to try before general release.",
+          "definition_zh": "测试版，指在正式发布前开放给用户试用的版本。"
+        },
+        {
+          "term": "RFP",
+          "definition_en": "Request for proposals, a formal invitation for vendors to submit bids or plans.",
+          "definition_zh": "招标文件，用于正式征集供应商的报价或方案。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "in beta",
+          "ipa": "",
+          "definition_zh": "指产品或功能处于正式发布前的测试阶段。",
+          "example_zh": "Claude 宣布 Projects 已进入测试阶段，Team 和 Enterprise 套餐的管理员可以决定是否开启。"
+        },
+        {
+          "phrase": "RFP",
+          "ipa": "",
+          "definition_zh": "指征求方案书，即采购方邀请供应商提交正式方案的文件。",
+          "example_zh": "推文把撰写 RFP 的回复作为一项可以交给 Claude 拆分处理的大任务。"
+        },
+        {
+          "phrase": "runs them in parallel",
+          "ipa": "",
+          "definition_zh": "指让多项任务同时执行。",
+          "example_zh": "Claude 会把回复 RFP 或迁移代码之类的大任务拆成多条工作线，并让它们同时推进。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127510153205608636",
+          "text": "Projects are now in beta on Team and Enterprise plans.\n\nGive Claude a large job, like answering an RFP or a code migration, and it splits the work into threads and runs them in parallel. https://t.co/KrYDjPeH9Z",
+          "url": "https://x.com/claudeai/status/2127510153205608636",
+          "likes": 6725,
+          "summary_en": null
+        },
+        {
+          "id": "2127510156435169708",
+          "text": "Admins decide whether it's on for their organization.\n\nRead more: https://t.co/m4s3KQ2Oiw",
+          "url": "https://x.com/claudeai/status/2127510156435169708",
+          "likes": 184,
+          "summary_en": null
+        }
+      ]
+    }
+  ],
+  "podcasts": [
+    {
+      "name": "Latent Space",
+      "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+      "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0",
+      "summary_en": "A speaker uses rare recoveries after severe hypothermia to ask what preserves personal identity when detectable brain activity temporarily stops.",
+      "summary_zh": "一个人为何能在脑电活动短暂停止后依然保有原来的自我？节目借极度低温后成功复苏的罕见案例，探讨大脑如何维持个人身份的连续性。"
+    }
+  ],
+  "blogs": [],
+  "vocab": [
+    {
+      "word": "rebrand",
+      "ipa": "/ˌriːˈbrænd/",
+      "pos": "verb",
+      "definition_en": "To change the name, image, or public identity of a product or organization.",
+      "definition_zh": "更改产品或机构的名称、形象或品牌定位。",
+      "synonyms": [
+        "rename",
+        "reposition"
+      ],
+      "example_en": "The team decided to rebrand the tool after expanding it beyond code review.",
+      "example_zh": "这款工具的功能扩展到代码审查之外后，团队决定重塑其品牌。"
+    },
+    {
+      "word": "take",
+      "ipa": "/teɪk/",
+      "pos": "noun",
+      "definition_en": "A person's opinion about or interpretation of a subject.",
+      "definition_zh": "对某个话题的看法或解读，常见于口语和网络讨论。",
+      "synonyms": [
+        "view",
+        "perspective",
+        "interpretation"
+      ],
+      "example_en": "What's your take on writing newsletters for both people and AI agents?",
+      "example_zh": "你怎么看电子简报同时面向人类读者和 AI 智能体这件事？"
+    },
+    {
+      "word": "fundamental",
+      "ipa": "/ˌfʌndəˈmentəl/",
+      "pos": "adj",
+      "definition_en": "Relating to the basic nature or structure of something.",
+      "definition_zh": "根本性的，涉及事物的基本性质或结构。",
+      "synonyms": [
+        "underlying",
+        "foundational"
+      ],
+      "example_en": "The author predicts a fundamental shift in who reads online content.",
+      "example_zh": "作者预测，网络内容的读者构成将发生根本性变化。"
+    },
+    {
+      "word": "consume",
+      "ipa": "/kənˈsuːm/",
+      "pos": "verb",
+      "definition_en": "To read, watch, listen to, or otherwise take in content or information.",
+      "definition_zh": "阅读、观看、收听或以其他方式接收内容或信息。",
+      "synonyms": [
+        "take in",
+        "engage with"
+      ],
+      "example_en": "Some subscribers consume the newsletter through its audio edition.",
+      "example_zh": "有些订阅者通过收听音频版来获取简报内容。"
+    },
+    {
+      "word": "parse",
+      "ipa": "/pɑːrs/",
+      "pos": "verb",
+      "definition_en": "To analyze text or data by breaking it into parts and identifying its structure.",
+      "definition_zh": "解析，将文本或数据拆分成各个部分，以识别其结构。",
+      "synonyms": [
+        "analyze",
+        "break down"
+      ],
+      "example_en": "The script parses the newsletter and extracts the links.",
+      "example_zh": "脚本会解析简报内容并提取其中的链接。"
+    },
+    {
+      "word": "pose",
+      "ipa": "/poʊz/",
+      "pos": "verb",
+      "definition_en": "To present or create a threat, risk, difficulty, or question.",
+      "definition_zh": "构成威胁、带来风险或困难，也可指提出问题。",
+      "synonyms": [
+        "present",
+        "create"
+      ],
+      "example_en": "A result that works on tiny examples may pose little threat to real systems.",
+      "example_zh": "一种在极小样例上有效的方法，对实际系统的威胁可能很小。"
+    },
+    {
+      "word": "deploy",
+      "ipa": "/dɪˈplɔɪ/",
+      "pos": "verb",
+      "definition_en": "To put software or a technical system into operation so that people can use it.",
+      "definition_zh": "部署，将软件或技术系统投入运行，供人使用。",
+      "synonyms": [
+        "roll out",
+        "put into operation"
+      ],
+      "example_en": "The company deployed the update to a small group of users first.",
+      "example_zh": "公司先向一小部分用户部署了这次更新。"
+    },
+    {
+      "word": "fathom",
+      "ipa": "/ˈfæðəm/",
+      "pos": "verb",
+      "definition_en": "To fully understand something difficult, surprising, or hard to imagine.",
+      "definition_zh": "彻底理解或想象某件复杂、出人意料或难以理解的事。",
+      "synonyms": [
+        "grasp",
+        "comprehend",
+        "make sense of"
+      ],
+      "example_en": "It's hard to fathom how quickly a familiar workflow can change.",
+      "example_zh": "很难想象，一套熟悉的工作流程竟能变化得这么快。"
+    }
+  ],
+  "quote": {
+    "text_en": "The best way to learn what a new tool changes is to try it on work you already know well.",
+    "text_zh": "想知道新工具改变了什么，就用它做一件自己早已熟悉的工作。",
+    "author": "Original"
+  },
+  "slang_glossary": [
+    {
+      "term": "low-key",
+      "definition_en": "Understated or deliberately given little publicity.",
+      "definition_zh": "低调的，不刻意引人注意或大张旗鼓宣传的。"
+    },
+    {
+      "term": "research preview",
+      "definition_en": "An early release intended to let people try a system and help its developers learn how it behaves in practice.",
+      "definition_zh": "研究预览版，让用户提前试用，帮助开发团队了解系统在实际使用中的表现。"
+    },
+    {
+      "term": "my ass",
+      "definition_en": "A vulgar expression placed after a statement to mock it or reject it as untrue.",
+      "definition_zh": "粗俗的反驳语，接在某种说法后面表示不信或嘲讽，类似「才怪」或「扯淡」。"
+    },
+    {
+      "term": "global reset",
+      "definition_en": "A reset that applies across an entire service or user base. The post does not specify what is being reset.",
+      "definition_zh": "覆盖整个服务或全体用户的重置。原帖没有说明具体重置什么。"
+    },
+    {
+      "term": "PST",
+      "definition_en": "Pacific Standard Time, the North American time zone abbreviation for UTC−8.",
+      "definition_zh": "北美太平洋标准时间，采用 UTC−8。"
+    },
+    {
+      "term": "we're so back",
+      "definition_en": "An enthusiastic, often joking way to say that things are going well again after a setback.",
+      "definition_zh": "常带玩笑意味的网络用语，表示经历低谷后又恢复了好势头，类似「我们又行了」。"
+    },
+    {
+      "term": "cloud development",
+      "definition_en": "Software development in which tools or tasks run on remote infrastructure accessed over a network.",
+      "definition_zh": "云端开发，通过网络使用远程基础设施来运行开发工具或执行开发任务。"
+    },
+    {
+      "term": "local development",
+      "definition_en": "Software development in which the tools and code run on the developer's own machine.",
+      "definition_zh": "本地开发，在开发者自己的设备上运行工具和代码。"
+    },
+    {
+      "term": "take",
+      "definition_en": "An informal term for someone's opinion or interpretation.",
+      "definition_zh": "口语中指个人的看法或解读。"
+    },
+    {
+      "term": "AI agent",
+      "definition_en": "An AI system that can take steps toward a goal, often using tools or external information.",
+      "definition_zh": "AI 智能体，能够为达成目标采取行动，通常可以调用工具或使用外部信息。"
+    },
+    {
+      "term": "vaguepost",
+      "definition_en": "To post an intentionally indirect comment online without spelling out the situation, target, or point.",
+      "definition_zh": "在网上故意含糊发帖，暗示某件事、某个人或某个观点，却不明说。原文写作「vague post」。"
+    },
+    {
+      "term": "TL;DR",
+      "definition_en": "Short for “too long; didn't read.” It commonly labels a brief summary of a longer text.",
+      "definition_zh": "「太长，没读」的缩写，也常用来标记长文的简短摘要。原文写作「tl:dr」。"
+    },
+    {
+      "term": "don't give a crap",
+      "definition_en": "An informal, mildly rude way to say that someone does not care at all.",
+      "definition_zh": "略带粗鲁的口语，表示「一点儿也不在乎」。"
+    },
+    {
+      "term": "parse",
+      "definition_en": "To analyze text or data into structured parts that a program can work with.",
+      "definition_zh": "解析，把文本或数据拆解成程序可处理的结构化部分。"
+    },
+    {
+      "term": "key size",
+      "definition_en": "The length of a cryptographic key, usually measured in bits.",
+      "definition_zh": "密钥长度，通常以比特为单位。"
+    },
+    {
+      "term": "security scheme",
+      "definition_en": "A designed method or set of rules for protecting information or communications.",
+      "definition_zh": "安全方案，在此指用于保护信息或通信的一套方法或规则。"
+    },
+    {
+      "term": "open source",
+      "definition_en": "Software whose source code is available under a license that allows people to use, modify, and redistribute it.",
+      "definition_zh": "开源，指软件源代码按允许使用、修改和再分发的许可公开。"
+    },
+    {
+      "term": "self-host",
+      "definition_en": "To run software on infrastructure that you manage.",
+      "definition_zh": "自行托管，在自己管理的服务器或云环境中运行软件。"
+    },
+    {
+      "term": "hosted",
+      "definition_en": "Run on infrastructure managed by a provider, so users can access the software as a service.",
+      "definition_zh": "由服务商托管，用户可直接访问服务。"
+    },
+    {
+      "term": "cyber",
+      "definition_en": "Connected with computers and networks. In this context, it refers to cybersecurity.",
+      "definition_zh": "与计算机或网络有关的。在此处指网络安全。"
+    },
+    {
+      "term": "the ride is going to be bumpy",
+      "definition_en": "A figurative way to say that the period ahead is likely to involve difficulties and setbacks.",
+      "definition_zh": "比喻接下来会遇到困难和波折，类似「接下来这段路不好走」。"
+    },
+    {
+      "term": "Zoom background",
+      "definition_en": "A virtual image or video shown behind a person during a Zoom call.",
+      "definition_zh": "Zoom 视频会议中显示在参会者身后的虚拟背景。"
+    },
+    {
+      "term": "just dropped",
+      "definition_en": "An informal way to say that something has just been released or posted.",
+      "definition_zh": "口语或网络用语，表示某样东西「刚发布」或「刚上线」。"
+    },
+    {
+      "term": "guardrails",
+      "definition_en": "Rules, checks, or controls intended to keep a system's behavior within acceptable limits.",
+      "definition_zh": "约束机制，通过规则、检查或控制把系统行为限制在可接受的范围内。"
+    },
+    {
+      "term": "NSFW",
+      "definition_en": "Short for “not safe for work,” a label for material that may be inappropriate to view in a workplace or public setting.",
+      "definition_zh": "「不宜在工作场合查看」的缩写，也用于提醒内容可能不适合在公共场合打开。"
+    },
+    {
+      "term": "frontier AI",
+      "definition_en": "AI systems at or near the leading edge of current capabilities.",
+      "definition_zh": "前沿 AI，指能力达到或接近当前最先进水平的 AI 系统。"
+    },
+    {
+      "term": "benchmark",
+      "definition_en": "A standard test, dataset, or reference used to measure and compare performance.",
+      "definition_zh": "基准测试或评测基准，用于衡量和比较表现的标准测试、数据集或参照。"
+    },
+    {
+      "term": "superintelligence",
+      "definition_en": "A hypothetical form of intelligence that greatly exceeds human abilities across a wide range of tasks.",
+      "definition_zh": "超级智能，一种假设中的智能形态，在广泛任务上的能力远超人类。"
+    },
+    {
+      "term": "monitorability",
+      "definition_en": "The extent to which a system's behavior can be observed and evaluated as it operates.",
+      "definition_zh": "可监测性，指系统运行时，其行为能在多大程度上被观察和评估。"
+    },
+    {
+      "term": "alignment",
+      "definition_en": "In AI, the degree to which a system's behavior follows intended goals, constraints, or human values.",
+      "definition_zh": "AI 对齐，指系统行为与预期目标、约束或人类价值观的一致程度。"
+    },
+    {
+      "term": "beta",
+      "definition_en": "A prerelease version made available for testing and feedback before general release.",
+      "definition_zh": "测试版，在正式发布前开放试用，用于发现问题和收集反馈。"
+    },
+    {
+      "term": "RFP",
+      "definition_en": "Short for “request for proposals,” a formal invitation for suppliers to submit plans and pricing for a project.",
+      "definition_zh": "征求建议书，是邀请供应商就某个项目提交方案和报价的正式文件。"
+    }
+  ],
+  "stats": {
+    "builders": 11,
+    "podcasts": 1,
+    "blogs": 0,
+    "totalTweets": 22,
+    "feedGeneratedAt": "2026-12-01T06:40:55.876Z"
+  }
+}
