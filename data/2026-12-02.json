@@ -1,0 +1,1287 @@
+{
+  "date": "2026-12-02",
+  "builders": [
+    {
+      "name": "Swyx",
+      "handle": "swyx",
+      "kind": "opinion",
+      "headline_zh": "Gemini Neon 用两条指令就能排查并修复性能问题",
+      "headline_en": "Gemini Neon found and fixed performance issues in two prompts",
+      "points": [
+        {
+          "zh": "swyx 先让 Gemini Neon 找出应用慢在哪里，再让它改善实际速度和用户感受到的响应速度。他称赞这款模型排查快、覆盖广，但操作电脑的能力仍逊于 Codex。",
+          "en": "Swyx asked Gemini Neon to find bottlenecks, then improve both actual speed and how responsive the app felt. He praised its speed and coverage but still preferred Codex for operating a computer.",
+          "tweet_id": "2127851987467444559",
+          "url": "https://x.com/swyx/status/2127851987467444559"
+        },
+        {
+          "zh": "连 4–10 KB 的小弹窗都等到点击才加载，会让用户盯着转圈；视频每次拖动都重新验权、查库，也会放大延迟。建议小组件随应用加载，固定不变的媒体文件允许浏览器私有缓存。",
+          "en": "Loading a 4–10 KB dialog only after a click makes users wait. Rechecking permissions and querying the database on every video seek adds more delay. Swyx recommends bundling small controls upfront and letting browsers privately cache immutable media.",
+          "tweet_id": "2127886875285463080",
+          "url": "https://x.com/swyx/status/2127886875285463080"
+        }
+      ],
+      "summary_en": "Gemini Neon found and fixed performance issues in two prompts",
+      "summary_zh": "Gemini Neon 用两条指令就能排查并修复性能问题",
+      "slang": [
+        {
+          "term": "perf / perceived perf",
+          "definition_en": "Measured performance and how fast an interaction feels to the user.",
+          "definition_zh": "实际测得的性能，以及用户操作时感受到的响应速度。"
+        },
+        {
+          "term": "CUA",
+          "definition_en": "Computer-using agent, an AI system that operates software through its interface.",
+          "definition_zh": "能通过软件界面点击、输入并完成操作的 AI 智能体。"
+        },
+        {
+          "term": "click-time waterfall",
+          "definition_en": "A chain of dependent network requests that starts only after a user clicks.",
+          "definition_zh": "用户点击后才开始、必须前后依次完成的一串网络请求。"
+        },
+        {
+          "term": "posttraining",
+          "definition_en": "Training after pretraining to shape a model’s skills and behavior.",
+          "definition_zh": "模型完成预训练后，为改善能力和行为而进行的后续训练。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "perceived perf",
+          "ipa": "",
+          "definition_zh": "指用户实际感受到的响应速度，其中「perf」是「performance」的工程师简写。",
+          "example_zh": "第二条提示要求 Gemini 同时优化实测性能和体感速度。例如，一个标签页即使只需加载几 KB，点击后还得看着转圈，用户也会觉得慢。"
+        },
+        {
+          "phrase": "code splitting",
+          "ipa": "",
+          "definition_zh": "指把应用代码拆成多个可独立加载的包，让浏览器按需下载。",
+          "example_zh": "推文指出，连很小的弹窗都拆成单独的包，可能导致浏览器等到用户点击才开始下载。"
+        },
+        {
+          "phrase": "click-time waterfalls",
+          "ipa": "",
+          "definition_zh": "指用户点击后才触发的一连串有先后依赖的加载步骤。",
+          "example_zh": "打开弹窗时，浏览器先请求代码包，发现它依赖 CSS，又要等样式加载后才能执行脚本。这里的「waterfalls」形容这些逐级展开的等待。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127851987467444559",
+          "text": "ok i know im kind of late to the bandwagon but holy shit gemini neon is the best performance engineer i've ever seen. fast, knowledgeable, comprehensive.\n\n2 prompts:\n- \"find speed issues\"\n- \"fix for perf and perceived perf\"\n\nand its basically unlimited for $200/mo lol.\n\nonly gripe i have is CUA is still kinda ass compared to Codex",
+          "url": "https://x.com/swyx/status/2127851987467444559",
+          "likes": 374,
+          "summary_en": null
+        },
+        {
+          "id": "2127886875285463080",
+          "text": "reasons why your app is slow\n\nAcross full-stack AI/media apps (especially edge/serverless ones like this), performance issues almost always fall into **8 recurring patterns**:\n\n### 1. Over-eager code splitting (\"click-time waterfalls\")\n- **Symptom:** Tiny dialogs or tabs (`4–10 KB`) wrapped in `React.lazy` with no preloading show a spinner on click. Worse, if the chunk imports CSS, the bundler gates JS evaluation on CSS load — turning a click into a multi-step network waterfall.\n- **Rule of thumb:** Only lazy-load genuinely heavy routes/libraries (editors, charts, PDF/canvas engines), and preload them on hover/focus. Bundle small interactive dialogs statically.\n\n### 2. Auth & DB middleware taxing every byte\n- **Symptom:** Putting Worker auth (`run_worker_first`), crypto JWT verification, and a DB lookup in front of every JS chunk, image, and MP4 `206 Range` scrub chunk multiplies latency 50× on media-heavy screens.\n- **Rule of thumb:** Cache verified JWT claims briefly in-isolate (clamped to `exp`), cache immutable `id → storageKey` lookups in an in-isolate LRU, and push static hashed assets to immutable browser caching.\n\n### 3. Treating immutable media as mutable\n- **Symptom:** Defaulting to `private, no-cache` out of security caution forces `304` revalidations on every reload, scroll, and video seek.\n- **Rule of thumb:** Separate *privacy* (`private`, `Vary: Cookie` — never shared-CDN cached) from *freshness* (`max-age=..., immutable` on completed outputs and `?v=<rev>` versioned URLs).\n\n### 4. Startup fan-out & accidental reactive polling loops\n- **Symptom:** Mounting a page fires 6–10 independent `useEffect` calls; active-item polling re-fetches entire list endpoints instead of just the active ID; derived hooks (like a badge count keyed on `items.length`) accidentally re-fire on every background page load.\n- **Rule of thumb:** Collapse initial boot into one batched `/api/bootstrap` call, poll only active IDs at higher frequency, and keep pagination state decoupled from live-delta watchers.\n\n### 5. Background traffic starving foreground interactions\n- **Symptom:** Eager full-history pagination, unbounded `for` loops of `fetch()`, or `<video preload=\"metadata\">` inside thumbnail strips saturate the same origin's connection pool and main thread right when the user clicks something.\n- **Rule of thumb:** Pause or throttle background sync while active jobs or modals are open, cap concurrency (e.g. 3–4) + batch state updates, never mount `<video>` for thumbnails, and use `content-visibility: auto` + `decoding=\"async\"` on long grids.\n\n### 6. Serial I/O & cold starts inside AI/inference pipelines\n- **Symptom:** Uploading inputs in a sequential `for` loop, awaiting DB writes on every stream progress tick, paying durable Workflow checkpoint overhead for no-op steps, and waiting until *Submit* to boot a cold browser/sandbox/model container.\n- **Rule of thumb:** Parallelize independent prep reads/uploads, batch DB writes, throttle non-critical progress writes, fold idempotent steps, and **pre-warm heavy infrastructure on user intent** (e.g. focusing the composer).\n\n### 7. Re-paying multimodal/extraction costs on the hot path\n- **Symptom:** Reading megabytes from object storage, base64-encoding, and sending full images to a vision model on every generation instead of once.\n- **Rule of thumb:** Extract structured text descriptors asynchronously on upload/import (`waitUntil`), so generation-time inference runs on a fast text-only path.\n\n### 8. Missing perceived-performance scaffolding\n- **Symptom:** Even a 300ms API feels slow if every reload shows a blank spinner, every toggle freezes until the server responds, images pop in with layout shift, and long AI jobs hide intermediate output until 100%.\n- **Rule of thumb:**\n  - **Stale-while-revalidate caches** (`localStorage` for boot, module memory for dialogs) → 0 ms repeat opens.\n  - **Optimistic UI** with rollback on toggles, deletes, and submits.\n  - **Progressive output** (surface 50% previews / streamed tokens immediately).\n  - **Known dimensions + skeletons + ±2 prefetching** in galleries, lightboxes, and swipe stacks.",
+          "url": "https://x.com/swyx/status/2127886875285463080",
+          "likes": 6,
+          "summary_en": "AI and media apps often feel slow because small interactions trigger extra network requests, asset loads repeat authentication and database checks, and browsers keep revalidating unchanged media. Bundle small UI elements up front, preload heavy components, and let browsers cache versioned private media."
+        },
+        {
+          "id": "2127866793515688334",
+          "text": "anyway here's GDM on Gemini 4 posttraining https://t.co/PV7iSd6u4K\n\npodcast plug!",
+          "url": "https://x.com/swyx/status/2127866793515688334",
+          "likes": 5,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "kind": "chatter",
+      "headline_zh": "本轮重置已全部生效，下一轮预计明天结束前完成",
+      "headline_en": "The reset has taken effect, with another due by the end of tomorrow",
+      "points": [],
+      "summary_en": "The reset has taken effect, with another due by the end of tomorrow",
+      "summary_zh": "本轮重置已全部生效，下一轮预计明天结束前完成",
+      "slang": [
+        {
+          "term": "EOD",
+          "definition_en": "End of day.",
+          "definition_zh": "当天结束前。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "propagate",
+          "ipa": "/ˈprɑːpəɡeɪt/",
+          "definition_zh": "在系统运维中，指一项变更逐步传遍系统并在各处生效。",
+          "example_zh": "他说这次重置花了比预期更长的时间才全面生效，现在已经完成。"
+        },
+        {
+          "phrase": "by EOD",
+          "ipa": "",
+          "definition_zh": "是「by end of day」的简写，表示最迟在当天结束前。",
+          "example_zh": "下一句的时间承接前面的「Tomorrow」，所以这里给出的期限是明天结束前，具体几点则留有余地。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127987172976529572",
+          "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility. https://t.co/YlY499vyGJ",
+          "url": "https://x.com/thsottiaux/status/2127987172976529572",
+          "likes": 4184,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "kind": "opinion",
+      "headline_zh": "OpenAI 的优势仍是替用户操作浏览器和电脑",
+      "headline_en": "OpenAI still has the edge in browser and computer use, Peter Yang argues",
+      "points": [
+        {
+          "zh": "筹备日本行时，AI 助手 Codex 帮忙预订酒店和餐厅。Yang 认为，替用户在老网站上填表、跑流程，是 OpenAI 模型优势最容易派上用场的地方。",
+          "en": "Codex helped Yang book hotels and restaurants for a Japan trip. He sees forms and tedious workflows on older websites as everyday tasks where OpenAI’s computer-use skills pay off.",
+          "tweet_id": "2127991805526634948",
+          "url": "https://x.com/petergyang/status/2127991805526634948"
+        },
+        {
+          "zh": "几个月前还被看衰的是 Gemini。Yang 认为，外界对哪家 AI 实验室落后的判断变得很快，OpenAI 还有机会为免费用户做好广告推荐和购物服务。",
+          "en": "Gemini was the supposed laggard just months ago. Yang thinks perceptions of which lab is behind shift quickly, and sees room for OpenAI to build relevant ads and shopping tools for free users.",
+          "tweet_id": "2127875894249480476",
+          "url": "https://x.com/petergyang/status/2127875894249480476"
+        },
+        {
+          "zh": "Yang 最喜欢《GTA 6》第一章和第三章的结尾，尤其欣赏游戏城市各处人工设计的细节。",
+          "en": "Yang singled out the endings of chapters one and three in GTA 6 and praised the care evident in the city’s handcrafted details.",
+          "tweet_id": "2127889697485750625",
+          "url": "https://x.com/petergyang/status/2127889697485750625"
+        }
+      ],
+      "summary_en": "OpenAI still has the edge in browser and computer use, Peter Yang argues",
+      "summary_zh": "OpenAI 的优势仍是替用户操作浏览器和电脑",
+      "slang": [
+        {
+          "term": "slop",
+          "definition_en": "Derogatory shorthand for low-quality, mass-produced AI content.",
+          "definition_zh": "对批量生成、质量粗糙的 AI 内容的贬称。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "browser/computer use",
+          "ipa": "",
+          "definition_zh": "在 AI 语境中，指模型通过操作浏览器或电脑界面来完成任务的能力。",
+          "example_zh": "Peter 认为这是 OpenAI 模型仍然领先的能力，并以自己用 Codex 处理日本旅行预订为例。"
+        },
+        {
+          "phrase": "slop city",
+          "ipa": "",
+          "definition_zh": "是一种戏谑的夸张说法，形容粗制滥造的内容多到泛滥。",
+          "example_zh": "他用这个说法调侃用 AI 批量生成低质内容的做法，借此称赞《GTA 6》里的细节处处可见制作者的用心。"
+        },
+        {
+          "phrase": "Hot take",
+          "ipa": "",
+          "definition_zh": "是抛出可能引发争议或挑战主流看法的观点时常用的开场白。",
+          "example_zh": "他用这句话开头，提出大家眼中处境最差的 AI 实验室隔几周或几个月就会换一家。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127875894249480476",
+          "text": "Hot take: Whatever lab is in the worst spot in AI rotates every few months or weeks.\n\nI still remember just a few months ago people were saying Gemini was over.\n\nOpenAI's 6.2 models aren't my favorite but they still have the best browser/computer use and a big opportunity to figure out relevant ads and shopping products for free users.",
+          "url": "https://x.com/petergyang/status/2127875894249480476",
+          "likes": 193,
+          "summary_en": null
+        },
+        {
+          "id": "2127889697485750625",
+          "text": "This is very true you can tell every corner of GTA 6 was handcrafted by someone who cares. \n\nKind of the opposite of using AI to generate slop city. \n\nTwo favorite moments so far are endings of chapter 1 and 3. https://t.co/Ag8XeonD7r",
+          "url": "https://x.com/petergyang/status/2127889697485750625",
+          "likes": 27,
+          "summary_en": null
+        },
+        {
+          "id": "2127991805526634948",
+          "text": "I think @OpenAI's  models are still the best at browser / computer use and if you think about all the random online forms, busywork, and BS we have to deal with when interacting with legacy websites it's a very important use case for 99% of the population.\n\nTrying to book some hotels and restaurants for an upcoming Japan trip and Codex has been a lifesaver.\n\nI'll be really curious to understand how they made browser use so good or how do you train a model to become good at this.",
+          "url": "https://x.com/petergyang/status/2127991805526634948",
+          "likes": 18,
+          "summary_en": "Codex’s help with hotel and restaurant bookings for a Japan trip makes a case for OpenAI’s edge in browser use. Handling cumbersome forms on legacy websites could make AI useful to almost anyone."
+        }
+      ]
+    },
+    {
+      "name": "Thariq",
+      "handle": "trq212",
+      "kind": "opinion",
+      "headline_zh": "把产品取舍写进 Agents.MD，让 AI 有依据地做设计",
+      "headline_en": "Put product principles in Agents.MD so coding agents can make design decisions",
+      "points": [
+        {
+          "zh": "给编程智能体看的项目说明文件 Agents.MD，如今主要记录产品想解决什么问题、遵循哪些原则。遇到指令没覆盖的设计选择，智能体也有判断依据。",
+          "en": "Trq212 now uses Agents.MD, the project guidance file for coding agents, to explain the product’s goals and principles. That gives the agent a basis for design choices the instructions don’t anticipate.",
+          "tweet_id": "2127804892097994848",
+          "url": "https://x.com/trq212/status/2127804892097994848"
+        },
+        {
+          "zh": "一个想法往往要到动手做时才变清楚：不同用户想要什么、哪些需求彼此冲突，都要在开发中逐一拆开。",
+          "en": "Building exposes tensions an initial idea can hide, especially where different audiences want incompatible things.",
+          "tweet_id": "2127804889002566007",
+          "url": "https://x.com/trq212/status/2127804889002566007"
+        },
+        {
+          "zh": "开发者对产品的理解一直在变，智能体也得跟上。否则，即使每个功能单看都合理，拼起来也会互相矛盾。",
+          "en": "As the builder’s thinking evolves, the agent needs the updated reasoning. Otherwise, individually sensible features can add up to a contradictory product.",
+          "tweet_id": "2127804890743193701",
+          "url": "https://x.com/trq212/status/2127804890743193701"
+        }
+      ],
+      "summary_en": "Put product principles in Agents.MD so coding agents can make design decisions",
+      "summary_zh": "把产品取舍写进 Agents.MD，让 AI 有依据地做设计",
+      "slang": [
+        {
+          "term": "agent",
+          "definition_en": "An AI system that can take actions and make intermediate decisions toward a goal.",
+          "definition_zh": "能围绕目标执行操作，并在过程中自行做部分决定的 AI 系统。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "Agents.MD",
+          "ipa": "",
+          "definition_zh": "这里指项目中写给编码智能体阅读的 Markdown 指南文件。",
+          "example_zh": "作者把产品理念和核心目标写进文件，让智能体遇到作者没有预先规定的设计选择时，也有取舍依据。"
+        },
+        {
+          "phrase": "tease it apart",
+          "ipa": "",
+          "definition_zh": "指把一个复杂想法仔细拆开，理清其中纠缠在一起的问题。",
+          "example_zh": "这里的「it」指产品构想，拆开思考意味着弄清不同受众各自想要什么，以及哪些需求彼此冲突。"
+        },
+        {
+          "phrase": "aligned with",
+          "ipa": "",
+          "definition_zh": "指在目标、判断或方向上与某人或某事保持一致。",
+          "example_zh": "作者的产品想法会不断变化，智能体也得跟上，否则先后做出的功能可能体现互相冲突的设计理念。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127804889002566007",
+          "text": "I think a similar dynamic applies to building/coding. \n\nYou can have an idea, but until you sit down to actually tease it apart and understand the tensions in that idea and how different audiences want different things, you don't really understand what you're making. https://t.co/VQp1ucgjyP",
+          "url": "https://x.com/trq212/status/2127804889002566007",
+          "likes": 2141,
+          "summary_en": null
+        },
+        {
+          "id": "2127804892097994848",
+          "text": "This is why what I put in my Agents.MD now is not like specific instructions anymore, but the philosophy and core ideas of what I'm building, so that when agents do need to make design decisions on my behalf, they understand the goal.",
+          "url": "https://x.com/trq212/status/2127804892097994848",
+          "likes": 433,
+          "summary_en": null
+        },
+        {
+          "id": "2127804890743193701",
+          "text": "This is also what makes building with AI hard. You need to  make sure the agent is also aligned with your continually evolving thinking, or you will end up with a product with a bunch of conflicting ideas in it.\n\n(though this is also what made building products with a team hard)",
+          "url": "https://x.com/trq212/status/2127804890743193701",
+          "likes": 351,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "kind": "opinion",
+      "headline_zh": "Amazon 做开放权重模型，符合靠基础设施赚钱的生意逻辑",
+      "headline_en": "Open-weight models fit Amazon’s infrastructure business, Amjad Masad argues",
+      "points": [
+        {
+          "zh": "Masad 认为，Amazon 和中国科技公司的相似之处，是看重普及规模、持续压低成本。让更多人拿到模型权重并自行部署，与 Amazon 靠基础设施赚钱的模式吻合。",
+          "en": "Masad compares Amazon’s emphasis on broad adoption and cost cutting to Chinese tech firms. Distributing model weights widely fits a company that earns money from the infrastructure used to run them.",
+          "tweet_id": "2127942418897191188",
+          "url": "https://x.com/amasad/status/2127942418897191188"
+        }
+      ],
+      "summary_en": "Open-weight models fit Amazon’s infrastructure business, Amjad Masad argues",
+      "summary_zh": "Amazon 做开放权重模型，符合靠基础设施赚钱的生意逻辑",
+      "slang": [
+        {
+          "term": "open-weight",
+          "definition_en": "Describes a model whose trained parameters are available for others to download and run, subject to its license.",
+          "definition_zh": "指公开训练好的模型参数，供他人按许可下载和运行。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "open-weight model",
+          "ipa": "",
+          "definition_zh": "指已训练的权重参数可供外部获取的模型，具体使用权限取决于许可证。",
+          "example_zh": "Amjad 认为亚马逊进入开放权重模型领域符合其商业逻辑，因为模型被更广泛地采用，也可能带来更多基础设施需求。"
+        },
+        {
+          "phrase": "China-coded",
+          "ipa": "",
+          "definition_zh": "借用网络用法「X-coded」，形容某事物带有说话者眼中与中国相关的鲜明特征。",
+          "example_zh": "他用这个词形容亚马逊，具体指它看重技术普及、持续压低成本，并通过基础设施赚钱。"
+        },
+        {
+          "phrase": "Diffusion",
+          "ipa": "/dɪˈfjuːʒən/",
+          "definition_zh": "在技术和商业策略语境中，指一项技术逐步传播并得到广泛采用。",
+          "example_zh": "结合后面的开放权重和基础设施业务，这里的「Diffusion above all else」表达的是优先让技术得到普及。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127913287253942485",
+          "text": "United at last https://t.co/sHOZlwIibQ",
+          "url": "https://x.com/amasad/status/2127913287253942485",
+          "likes": 1953,
+          "summary_en": null
+        },
+        {
+          "id": "2127942418897191188",
+          "text": "Amazon is the most China-coded US tech company. Diffusion above all else, relentless cost optimization, and monetization through infrastructure.\n\nGetting into the open-weight model game makes perfect sense. https://t.co/Qyg3pmSOsK",
+          "url": "https://x.com/amasad/status/2127942418897191188",
+          "likes": 1724,
+          "summary_en": null
+        },
+        {
+          "id": "2127843137121128519",
+          "text": "Replit for government-related research! https://t.co/HAbdn2pssq",
+          "url": "https://x.com/amasad/status/2127843137121128519",
+          "likes": 47,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "kind": "chatter",
+      "headline_zh": "建议团队给自己的代码库做一次安全检查",
+      "headline_en": "Rauch urges teams to run a security check on their own codebases",
+      "points": [],
+      "summary_en": "Rauch urges teams to run a security check on their own codebases",
+      "summary_zh": "建议团队给自己的代码库做一次安全检查",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "PSA",
+          "ipa": "/ˌpiː es ˈeɪ/",
+          "definition_zh": "是「public service announcement」的缩写，社交媒体上常用来引出面向大家的提醒。",
+          "example_zh": "Rauch 用它开头，提醒开发者在自家代码库里运行链接所指的检查，并认为结果可能改变公司对安全工作的优先级。"
+        },
+        {
+          "phrase": "code bases",
+          "ipa": "",
+          "definition_zh": "指开发团队为软件项目维护的源代码集合。",
+          "example_zh": "这里的「your code bases」点明了检查对象，他希望读者直接查看自己团队维护的代码里会暴露出什么问题。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127907745345229302",
+          "text": "https://t.co/iqlDKI94CM",
+          "url": "https://x.com/rauchg/status/2127907745345229302",
+          "likes": 442,
+          "summary_en": null
+        },
+        {
+          "id": "2127953419788865985",
+          "text": "PSA: You should run this in your code bases. You will most likely be shocked about what it reveals, and you will immediately make security the top priority for your company https://t.co/z1RoSVqoNk",
+          "url": "https://x.com/rauchg/status/2127953419788865985",
+          "likes": 307,
+          "summary_en": null
+        },
+        {
+          "id": "2127882907654172787",
+          "text": "3,000*",
+          "url": "https://x.com/rauchg/status/2127882907654172787",
+          "likes": 18,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "kind": "research",
+      "headline_zh": "Box 第三季度营收 3.33 亿美元，全年预计 13 亿美元",
+      "headline_en": "Box reports $333 million in quarterly revenue and guides to $1.3 billion for the year",
+      "points": [
+        {
+          "zh": "Box 第三季度营收 3.33 亿美元，已签约、待履约的合同金额达 17 亿美元，全年营收预计为 13 亿美元。Levie 预计，企业会让 AI 智能体在后台持续审阅文档和数据。",
+          "en": "Box reported $333 million in Q3 revenue, $1.7 billion in remaining performance obligations and full-year revenue guidance of $1.3 billion. Levie expects enterprises to deploy AI agents to review documents and data in the background.",
+          "tweet_id": "2127974157589860732",
+          "url": "https://x.com/levie/status/2127974157589860732"
+        }
+      ],
+      "summary_en": "Box reports $333 million in quarterly revenue and guides to $1.3 billion for the year",
+      "summary_zh": "Box 第三季度营收 3.33 亿美元，全年预计 13 亿美元",
+      "slang": [
+        {
+          "term": "RPO",
+          "definition_en": "Remaining performance obligations, or contracted revenue a company expects to recognize as it delivers the promised goods or services.",
+          "definition_zh": "剩余履约义务，即已签合同中预计随履约确认的收入。"
+        },
+        {
+          "term": "agent swarms",
+          "definition_en": "Groups of AI agents working together on a shared objective.",
+          "definition_zh": "围绕同一目标分工协作的一组 AI 智能体。"
+        },
+        {
+          "term": "recursive self-improvement",
+          "definition_en": "A feedback loop in which improvements to an AI system help it make further improvements.",
+          "definition_zh": "AI 系统利用已提升的能力继续改进自身的循环过程。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "guiding to",
+          "ipa": "",
+          "definition_zh": "在财报语境中，指管理层对外给出某项未来业绩指标的预期值。",
+          "example_zh": "Box 本季已实现 3.33 亿美元营收，而「guiding to」引出的 13 亿美元是管理层对全年营收的预期。"
+        },
+        {
+          "phrase": "RPO",
+          "ipa": "/ˌɑr piː ˈoʊ/",
+          "definition_zh": "是「remaining performance obligations」的缩写，指已签合同中分配给尚未履行义务的交易金额。",
+          "example_zh": "Box 披露的 17 亿美元 RPO 对应未来履约时才会确认的收入，与本季度已确认的营收口径不同。"
+        },
+        {
+          "phrase": "on the fly",
+          "ipa": "",
+          "definition_zh": "指在任务进行中根据当下需要即时完成某件事。",
+          "example_zh": "Levie 用它描述 AI 智能体在解决问题的过程中临场生成所需代码。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127974157589860732",
+          "text": "We just announced our Q3 earnings at Box, coming in at $333 million in revenue for the quarter, reaching $1.7 billion in RPO, and guiding to $1.3 billion in revenue for the year. Huge thanks to all our customers, partners, and Boxers for these results!\n\nWhat’s clear is that AI is going to transform the majority of work in the future across every industry, including legal, finance, manufacturing, life sciences, and more.\n\nDue to the model progress that we have seen over the past year, AI agents today are far better at reasoning, using computers, generating code on the fly to solve problems, and have been trained on a greater array of vertical domain expertise. And the rate of improvement is only accelerating as we've seen recent examples of recursive self-improvement showing up in AI labs, all but guaranteeing that this progress sustains. \n\nThis means that we increasingly can deploy AI agents at harder and harder problems inside of enterprises. We're moving from an era where we just chat back and forth with AI assistants to get a quick answer, to now, an era where we can deploy agents at any kind of problem in an organization.\n\nWe’ll have agent swarms targeting complex goals, and agents deployed in the background of almost every business process in an enterprise, reviewing every piece of data, conversation, document, and code to help inform better decisions, advance research, drive insights, reduce risks, or automate processes.\n\nFor agents to be effective, they need secure access to the information inside of an enterprise. A company's unique product roadmap, financial decisions that were made in a planning process, contractual terms that they signed with clients, research breakthroughs that are happening somewhere in the organization, and all of the other elements that are living inside of our enterprise data. Critically, a large portion of that information lives inside of our unstructured data, which represents 90% of the corporate data.\n\nAt Box, we're building the platform to help enterprises manage, secure, govern, and work with all of their content, connected to all their agents. And we’ve been aggressively building out the next generation of capabilities to extract insights from content, automate content-centric workflows with agents, connect content to any external AI agent, and protect data in a world where this information is accessed by vastly more agents than people.\n\nIn the early days of Box, we believed that enterprise content would be some of the most valuable data in organizations, and that we needed all new ways to work with it. It’s the core way we build products, close deals, make movies, launch marketing campaigns, onboard customers, drive supply chains, and more. But our ability to get value out of this data was always limited by a person’s ability to create, edit, and consume this information.\n\nAgents change this forever. Now, we can finally process and work through this information at machine speed, and it's clear agents will process and create 100X more data than people ever did. We’re incredibly excited about building for this future, and enabling enterprises to tap into all of this unstructured data in new ways.",
+          "url": "https://x.com/levie/status/2127974157589860732",
+          "likes": 130,
+          "summary_en": "Box reported $333 million in Q3 revenue and $1.7 billion in remaining performance obligations, and forecast $1.3 billion in annual revenue. Box expects advances in reasoning, coding, and computer use to let agents tackle complex business processes in the background, provided they have secure access to company information."
+        }
+      ]
+    },
+    {
+      "name": "Ryo Lu",
+      "handle": "ryolu_",
+      "kind": "opinion",
+      "headline_zh": "软件会被替换，好用的交互方式却能活过原产品",
+      "headline_en": "A good interaction can outlive the software that introduced it",
+      "points": [
+        {
+          "zh": "一种整理信息的方法、一个用顺手的手势，都可能在原产品消失后继续流传。Ryo Lu 说，过去介意作品被模仿，如今更想看别人把同一个点子用到自己没想到的地方。",
+          "en": "A way of organizing information or a familiar gesture can survive the original product. Ryo Lu says he used to resent imitation and now enjoys seeing others take an idea somewhere he hadn’t imagined.",
+          "tweet_id": "2127942629627404612",
+          "url": "https://x.com/ryolu_/status/2127942629627404612"
+        }
+      ],
+      "summary_en": "A good interaction can outlive the software that introduced it",
+      "summary_zh": "软件会被替换，好用的交互方式却能活过原产品",
+      "slang": [
+        {
+          "term": "ship",
+          "definition_en": "Release a product or feature to users.",
+          "definition_zh": "把产品或功能正式交付给用户。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "second nature",
+          "ipa": "",
+          "definition_zh": "指一种熟练到几乎无需思考就能做出的行为或反应。",
+          "example_zh": "用户一旦习惯了某种交互手势，即使最初引入它的软件已被替换，使用其他产品时仍会下意识地做出这个手势。"
+        },
+        {
+          "phrase": "software as a medium",
+          "ipa": "",
+          "definition_zh": "指把软件视为承载和传递思想的媒介。",
+          "example_zh": "作者用这句话开篇，强调软件可以把一种组织信息或操作电脑的方式教给用户，让这种想法比产品本身活得更久。"
+        },
+        {
+          "phrase": "mind virus",
+          "ipa": "",
+          "definition_zh": "是一种比喻，指会在人群中传播并影响人们思维方式的观念。",
+          "example_zh": "作者把软件比作「mind virus」，因为随代码传播的交互观念会进入用户的日常习惯，改变他们对下一款产品的期待。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127942629627404612",
+          "text": "software as a medium\n\nevery feature we ship becomes obsolete. versions get replaced in days. rewrites happen in weeks. even the name on the icon eventually changes.\n\nbut the ideas stay.\n\na way of organizing information. a gesture that becomes second nature. a new relationship between a person and a computer. these things outlive the software that introduced them. they become part of how we think, what we expect, and what we can imagine making next.\n\nsoftware is a kind of mind virus. a bundle of concepts stitched together, compiled into code, and distributed to the world. the code gets it onto your computer. using it gets it into your mind.\n\ni used to hate when people copied my work. it felt like someone was stealing something in my mind. now it feels good to see an idea somewhere else, especially when someone has taken it somewhere i never would have. the original product can disappear, but something of it is still alive.\n\nsoftware evolves through this kind of inheritance. borrowing, mutation, recombination. an idea finds a new context, meets another idea, becomes something neither creator anticipated.\n\npushing the boundaries of software takes more than reproducing what already exists. it takes exploration. but that doesn't mean the old ideas were wrong. often they need fresh blood, new skin, a different relationship with the world we live in now. something that was impossible, inaccessible, or simply overlooked can suddenly have a place.\n\nthe work is knowing what to carry forward and having the imagination to discover what it could become.\n\nthis is why i think software belongs as much to the humanities as to engineering. science helps us understand what is possible. engineering helps us make it work. neither alone tells us what is worth making, or what kind of life it invites us to live.\n\ni want to approach software like writing a play or composing a score that plays on forever. something people can inhabit, interpret, and carry forward. something that leaves room for performances its author will never see.\n\nthe version we ship is temporary. the medium is how an idea keeps finding new life in other people's hands.",
+          "url": "https://x.com/ryolu_/status/2127942629627404612",
+          "likes": 395,
+          "summary_en": "A product can disappear while its gestures and ways of organizing information become second nature to users. Software evolves when designers borrow those ideas and adapt them to contexts their creators never imagined."
+        },
+        {
+          "id": "2127930953708585082",
+          "text": "life in taipei has been great 😌 https://t.co/vyrrRkH33s",
+          "url": "https://x.com/ryolu_/status/2127930953708585082",
+          "likes": 347,
+          "summary_en": null
+        },
+        {
+          "id": "2127942659813900297",
+          "text": "https://t.co/90A80t2Kcy",
+          "url": "https://x.com/ryolu_/status/2127942659813900297",
+          "likes": 11,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "kind": "opinion",
+      "headline_zh": "初创公司需要公平使用前沿模型，也要有机会被 AI 推荐",
+      "headline_en": "Startups need fair access to leading models and a fair shot at AI recommendations",
+      "points": [
+        {
+          "zh": "Garry Tan 说，自己在 2022 年提出 Little Tech 来指科技初创公司。要让新公司有机会竞争，除了能用上最先进的模型，还要能通过应用商店、广告、搜索和智能体推荐触达用户。",
+          "en": "Tan says he coined Little Tech in 2022. He argues that startups need access to leading models and fair routes to customers through app stores, ad networks, search engines and AI agent recommendations.",
+          "tweet_id": "2127922763222622336",
+          "url": "https://x.com/garrytan/status/2127922763222622336"
+        }
+      ],
+      "summary_en": "Startups need fair access to leading models and a fair shot at AI recommendations",
+      "summary_zh": "初创公司需要公平使用前沿模型，也要有机会被 AI 推荐",
+      "slang": [
+        {
+          "term": "Little Tech",
+          "definition_en": "A term for technology startups and their shared interests in debates about competition and access.",
+          "definition_zh": "对科技初创公司这一群体的称呼，常用于讨论竞争和市场准入。"
+        },
+        {
+          "term": "frontier models",
+          "definition_en": "AI models at or near the leading edge of current capabilities.",
+          "definition_zh": "能力处于当前最前沿的一批 AI 模型。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "Little Tech",
+          "ipa": "",
+          "definition_zh": "是用来统称科技初创公司及其利益诉求的说法，与「Big Tech」相呼应。",
+          "example_zh": "Garry 用这个词指他希望为之争取公平机会的创业公司，尤其关注它们能否获得模型和产品分发渠道。"
+        },
+        {
+          "phrase": "frontier models",
+          "ipa": "",
+          "definition_zh": "指能力处于当前技术前沿的 AI 模型。",
+          "example_zh": "他把获得前沿模型的公平机会列在首位，认为初创公司也应能利用这些模型开发产品。"
+        },
+        {
+          "phrase": "agent recommendations",
+          "ipa": "",
+          "definition_zh": "这里指 AI 智能体向用户推荐产品或服务所形成的曝光渠道。",
+          "example_zh": "Garry 把它与应用商店和搜索引擎并列，主张初创公司的产品也应有公平的机会被智能体推荐给用户。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127914838685061517",
+          "text": "Gemini Neon is A+++ https://t.co/r5hfNijdg4",
+          "url": "https://x.com/garrytan/status/2127914838685061517",
+          "likes": 2111,
+          "summary_en": null
+        },
+        {
+          "id": "2127914981224312908",
+          "text": "People are talking about @AsideAI https://t.co/BTGQ3mJ3MH",
+          "url": "https://x.com/garrytan/status/2127914981224312908",
+          "likes": 96,
+          "summary_en": null
+        },
+        {
+          "id": "2127922763222622336",
+          "text": "I coined the term Little Tech in 2022 and it's more important now than ever that we keep innovation and new startups *possible* \n\nHow? Fair access to: \nfrontier models\napp stores\nad networks\nsearch engines\nagent recommendations https://t.co/h4CW3zdewo",
+          "url": "https://x.com/garrytan/status/2127922763222622336",
+          "likes": 81,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Matt Turck",
+      "handle": "mattturck",
+      "kind": "chatter",
+      "headline_zh": "拿给创始人的建议自嘲：迭代快一点，发帖多一点",
+      "headline_en": "Turck pokes fun at his own advice to founders",
+      "points": [
+        {
+          "zh": "Turck 调侃自己给技术创始人提供的「增值服务」，说来说去就是加快迭代、多发帖。",
+          "en": "Turck jokes that his contribution as an investor boils down to urging technical founders to iterate faster and post more often.",
+          "tweet_id": "2127806358716092765",
+          "url": "https://x.com/mattturck/status/2127806358716092765"
+        }
+      ],
+      "summary_en": "Turck pokes fun at his own advice to founders",
+      "summary_zh": "拿给创始人的建议自嘲：迭代快一点，发帖多一点",
+      "slang": [
+        {
+          "term": "hill climb",
+          "definition_en": "Improve an existing approach through successive small changes.",
+          "definition_zh": "从现有方案出发，反复做小改动，逐步改善结果。"
+        },
+        {
+          "term": "value add",
+          "definition_en": "Help an investor offers founders beyond the money invested.",
+          "definition_zh": "投资人除资金外给创始人提供的实际帮助。"
+        },
+        {
+          "term": "lead investor",
+          "definition_en": "The investor that takes the lead in a funding round, often negotiating its terms.",
+          "definition_zh": "在一轮融资中牵头投资、通常也负责谈判条款的投资方。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "value add",
+          "ipa": "",
+          "definition_zh": "在投资圈中，指投资人除资金以外还能给创业者带来的实际帮助。",
+          "example_zh": "Matt 说自己给技术型创始人带来了「real value add」，随后列出的建议却是加快迭代、多发推文，带有明显的自嘲。"
+        },
+        {
+          "phrase": "hill climb faster",
+          "ipa": "",
+          "definition_zh": "借用爬山算法的比喻，指加快局部试错，每次朝效果更好的方向改一点。",
+          "example_zh": "他把这句带有技术腔的建议与「tweet more」并列，笑点在于他催创始人加快优化，却没说具体该改什么。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127927515377455187",
+          "text": "How is Quiet Capital not the lead in investor in this https://t.co/bzCJXSI85R",
+          "url": "https://x.com/mattturck/status/2127927515377455187",
+          "likes": 96,
+          "summary_en": null
+        },
+        {
+          "id": "2127806352030634392",
+          "text": "this is me being as cheesy in private meetings as I am online 🤣 https://t.co/XXrToKNikU",
+          "url": "https://x.com/mattturck/status/2127806352030634392",
+          "likes": 8,
+          "summary_en": null
+        },
+        {
+          "id": "2127806358716092765",
+          "text": "And providing real value add to my technical founders lol \n\nLike “hill climb faster” and “tweet more” https://t.co/NhiGeuPaqO",
+          "url": "https://x.com/mattturck/status/2127806358716092765",
+          "likes": 2,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "kind": "chatter",
+      "headline_zh": "征集旧金山咖啡馆，想在周末包场办约 30 人的活动",
+      "headline_en": "Looking for a San Francisco café to host about 30 people on a weekend",
+      "points": [],
+      "summary_en": "Looking for a San Francisco café to host about 30 people on a weekend",
+      "summary_zh": "征集旧金山咖啡馆，想在周末包场办约 30 人的活动",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "book out",
+          "ipa": "",
+          "definition_zh": "在场地预订语境中，指包下整个场所或某个时段供专场使用。",
+          "example_zh": "她在找周末可以包场的旧金山咖啡馆，用来接待约 30 位活动参加者。"
+        },
+        {
+          "phrase": "popup event",
+          "ipa": "",
+          "definition_zh": "指在某个场地短时间举办的快闪活动。",
+          "example_zh": "她打算借用咖啡馆办一场周末活动，因此特别问到场地能否预订以及能否容纳约 30 人。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2128000475371102678",
+          "text": "Any suggestions for cafes in SF that I can book out for a popup event (~30 ppl) on a weekend?? 🙏🏻",
+          "url": "https://x.com/zarazhangrui/status/2128000475371102678",
+          "likes": 13,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "kind": "opinion",
+      "headline_zh": "X 上不少大号靠好内容涨粉，后来却发起了满屏广告",
+      "headline_en": "Too many big X accounts trade the insights that won followers for paid promotion",
+      "points": [
+        {
+          "zh": "Nikunj 说，一些曾因内容有料而关注的大号，如今因频繁发推广进了自己的静音或屏蔽名单。他用 X 的 AI 助手 Grok 查找带付费合作标签的账号，也提醒自己别走上同一条路。",
+          "en": "Nikunj says he now mutes or blocks some large accounts he once followed for insight because they post so many promotions. He uses X’s Grok assistant to find paid-partnership labels and sees the pattern as a warning for his own account.",
+          "tweet_id": "2127810835884208490",
+          "url": "https://x.com/nikunj/status/2127810835884208490"
+        }
+      ],
+      "summary_en": "Too many big X accounts trade the insights that won followers for paid promotion",
+      "summary_zh": "X 上不少大号靠好内容涨粉，后来却发起了满屏广告",
+      "slang": [
+        {
+          "term": "engagement farming",
+          "definition_en": "Posting primarily to generate clicks, replies or other interactions.",
+          "definition_zh": "主要为赚取点击、回复等互动而发帖。"
+        },
+        {
+          "term": "reply bots",
+          "definition_en": "Automated accounts that post replies.",
+          "definition_zh": "自动在帖子下留言的账号。"
+        },
+        {
+          "term": "signal / noise",
+          "definition_en": "Useful information versus content that makes it harder to find.",
+          "definition_zh": "值得关注的信息，以及妨碍读者找到它的低价值内容。"
+        },
+        {
+          "term": "subtweet",
+          "definition_en": "A post that alludes to someone without naming them.",
+          "definition_zh": "不点名、但暗指特定对象的帖子。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "engagement farming",
+          "ipa": "",
+          "definition_zh": "指为了拉高点赞、评论或转发等互动指标而刻意设计内容或行为。",
+          "example_zh": "Nikunj 用它概括自己观察到的平台趋势：账号原先靠有价值的见解吸引关注，后来越来越受追逐互动量的动机驱使。"
+        },
+        {
+          "phrase": "signal",
+          "ipa": "/ˈsɪɡnəl/",
+          "definition_zh": "在信息筛选语境中，指值得关注、能帮助人形成判断的有效信息。",
+          "example_zh": "他用「signal」形容大号起初靠什么吸引粉丝，再用「noise」形容它们转向付费推广后充斥时间线的低价值内容。"
+        },
+        {
+          "phrase": "reply bots",
+          "ipa": "",
+          "definition_zh": "指自动在社交平台上回复帖子的机器人账号。",
+          "example_zh": "他说自己的静音和屏蔽名单里，除了让他失望的大号，还有一批刚注册就自动发回复的账号。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127810835884208490",
+          "text": "It’s kind of sad that most X accounts with a large following* end up becoming a paid promoter in the long run.. what initially got them the following was signal and eventually now they are all mostly noise. \n\nIt’s gotten so bad that my mute / block list are these very large accounts or brand new accounrs that are simply reply bots. \n\nI guess this is the natural arc of any platform - X used to be anti fragile till they pushed more and more videos, and it’s still the best one, but alas engagement farming comes for us all. \n\nPS: Grok bot and its in built unlimited X API has been great at finding them via the paid partnership tags. \n\n* this a subtweet/ reminder to self to not become one as I get more followers. And I have nothing against making money for creators. I get it, you gotta eat. For a lot of them this is their livelihood. But it’s just sad to see them just post promoted content vs. the high signal they used to have before.",
+          "url": "https://x.com/nikunj/status/2127810835884208490",
+          "likes": 65,
+          "summary_en": "Many large X accounts trade the posts that earned their following for paid promotions and engagement farming. Grok can flag disclosed sponsorships through paid-partnership tags, and the trend serves as a personal reminder to resist the same incentives."
+        },
+        {
+          "id": "2127908909394616538",
+          "text": "https://t.co/vUnefjz6Qm",
+          "url": "https://x.com/nikunj/status/2127908909394616538",
+          "likes": 62,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Peter Steinberger",
+      "handle": "steipete",
+      "kind": "opinion",
+      "headline_zh": "转引倡议，呼吁三大 AI 实验室联合发声推动监管",
+      "headline_en": "Shares a call for Anthropic, OpenAI and Google to advocate jointly for regulation",
+      "points": [
+        {
+          "zh": "转引的观点认为，Anthropic、OpenAI 和 Google 若能共同呼吁监管，比各自发文争夺舆论更有说服力；继续隔空交锋还可能损害彼此关系。",
+          "en": "The passage argues that a joint call for regulation from Anthropic, OpenAI and Google would carry more weight, and that sparring through essays risks further damaging relations.",
+          "tweet_id": "2127986497282580686",
+          "url": "https://x.com/steipete/status/2127986497282580686"
+        },
+        {
+          "zh": "另一段引文质疑，软件厂商是否该有权一票否决第三方开发的兼容工具。这关系到独立开发者能否让不同软件协同工作。",
+          "en": "A separate passage questions giving vendors an unrestricted veto over third-party compatibility tools, which independent developers build to make software work together.",
+          "tweet_id": "2127983650272919662",
+          "url": "https://x.com/steipete/status/2127983650272919662"
+        }
+      ],
+      "summary_en": "Shares a call for Anthropic, OpenAI and Google to advocate jointly for regulation",
+      "summary_zh": "转引倡议，呼吁三大 AI 实验室联合发声推动监管",
+      "slang": [
+        {
+          "term": "memetic jiu-jitsu",
+          "definition_en": "A playful metaphor for trying to outmaneuver rivals by reframing their arguments in public.",
+          "definition_zh": "比喻通过重新包装对手的论点，在舆论交锋中占上风。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "memetic jiu-jitsu",
+          "ipa": "",
+          "definition_zh": "把舆论交锋比作柔术，形容各方借用、反转或重新包装彼此的说法来争夺话语权。",
+          "example_zh": "他转引的文字用这个比喻批评各家实验室通过公开文章相互过招，并呼吁它们共同发声推动监管。"
+        },
+        {
+          "phrase": "independent compatibility software",
+          "ipa": "",
+          "definition_zh": "指由独立第三方开发、用于让不同软件或系统能够协同工作的软件。",
+          "example_zh": "另一段引文提出一个假设：如果每家软件厂商都能否决第三方开发的兼容工具，计算机行业会变成什么样？"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2127976238937784585",
+          "text": "I love how codex still talks about \"handwritten code\" 😅",
+          "url": "https://x.com/steipete/status/2127976238937784585",
+          "likes": 245,
+          "summary_en": null
+        },
+        {
+          "id": "2127983650272919662",
+          "text": "\"Imagine what computing would look like if every software manufacturer possessed an unrestricted veto over independent compatibility software.\" https://t.co/z0coumfZHl",
+          "url": "https://x.com/steipete/status/2127983650272919662",
+          "likes": 145,
+          "summary_en": null
+        },
+        {
+          "id": "2127986497282580686",
+          "text": "\"Imagine how much more powerful these calls for regulation would be if they came jointly from Anthropic, OpenAI, and Google. This is what I wish the labs were working towards. We can’t afford to spend the next few months playing memetic jiu-jitsu through public essays while the relationships between the labs continue to deteriorate.\" https://t.co/YdPb5T61iH",
+          "url": "https://x.com/steipete/status/2127986497282580686",
+          "likes": 108,
+          "summary_en": null
+        }
+      ]
+    }
+  ],
+  "podcasts": [
+    {
+      "name": "Latent Space",
+      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson &amp; Omar Sanseviero",
+      "url": "https://www.youtube.com/watch?v=RxhG9QCs7bI",
+      "summary_en": "As models approach the ceiling on benchmarks within weeks, the speakers argue that testing for honesty and deceptive behavior matters more. They also describe 100,000 people ready to help tune models through Antigravity.",
+      "summary_zh": "模型短短几周就能逼近基准测试的得分上限，嘉宾认为，更值得检验的是模型会不会作弊或误导人，以及怎样训练它如实作答。节目还提到，已有 10 万人准备通过 Antigravity 参与模型调优。"
+    }
+  ],
+  "blogs": [],
+  "vocab": [
+    {
+      "word": "gripe",
+      "ipa": "/ɡraɪp/",
+      "pos": "noun",
+      "definition_en": "An informal word for a complaint about something that bothers you.",
+      "definition_zh": "对某件烦心事的不满或抱怨，常用于口语。",
+      "synonyms": [
+        "complaint",
+        "grumble"
+      ],
+      "example_en": "My only gripe with the editor is how long it takes to open a small file.",
+      "example_zh": "我对这款编辑器唯一不满的地方，就是打开一个小文件也要等很久。"
+    },
+    {
+      "word": "perceived",
+      "ipa": "/pɚˈsiːvd/",
+      "pos": "adj",
+      "definition_en": "Experienced or judged by a person, as in how fast an app feels to use.",
+      "definition_zh": "人主观感受到的。形容速度时，指用户实际用起来觉得有多快。",
+      "synonyms": [
+        "subjectively experienced",
+        "felt"
+      ],
+      "example_en": "Showing the first photo immediately improved perceived speed, even though the album took just as long to load.",
+      "example_zh": "虽然整本相册的加载时间没变，但第一张照片立即显示，让用户觉得快了不少。"
+    },
+    {
+      "word": "recurring",
+      "ipa": "/rɪˈkɝːɪŋ/",
+      "pos": "adj",
+      "definition_en": "Happening repeatedly over time.",
+      "definition_zh": "反复出现的，常用来描述问题、现象或模式。",
+      "synonyms": [
+        "recurrent",
+        "repeated"
+      ],
+      "example_en": "A recurring delay when switching tabs led us to check which files loaded after each click.",
+      "example_zh": "切换标签页时反复出现延迟，于是我们检查了每次点击后才加载哪些文件。"
+    },
+    {
+      "word": "latency",
+      "ipa": "/ˈleɪtənsi/",
+      "pos": "noun",
+      "definition_en": "The delay between an action or request and the response to it.",
+      "definition_zh": "延迟，指从发起操作或请求到收到响应之间的等待时间。",
+      "synonyms": [
+        "delay",
+        "lag"
+      ],
+      "example_en": "The video was small, but high network latency made every seek feel slow.",
+      "example_zh": "视频文件虽小，但网络延迟很高，每次拖动进度条都要等。"
+    },
+    {
+      "word": "immutable",
+      "ipa": "/ɪˈmjuːtəbəl/",
+      "pos": "adj",
+      "definition_en": "Unable to change once created or set.",
+      "definition_zh": "不可变的，一旦创建或设定，内容就固定下来。",
+      "synonyms": [
+        "unchangeable",
+        "fixed"
+      ],
+      "example_en": "Each published image is immutable, so editing a photo creates a new version with its own URL.",
+      "example_zh": "每张已发布图片的内容都固定不变，因此编辑照片会生成一个新版本，并分配新的网址。"
+    },
+    {
+      "word": "freshness",
+      "ipa": "/ˈfreʃnəs/",
+      "pos": "noun",
+      "definition_en": "In caching, the state of being recent enough under the cache rules to reuse without checking with the server.",
+      "definition_zh": "缓存的新鲜度，指按缓存规则，一份副本是否仍可直接复用，无需向服务器核验。",
+      "synonyms": [
+        "recency",
+        "up-to-dateness"
+      ],
+      "example_en": "The browser uses the freshness lifetime to decide when it needs to check the cached image again.",
+      "example_zh": "浏览器根据缓存的保鲜期，判断何时需要再次核验这张图片。"
+    },
+    {
+      "word": "scrub",
+      "ipa": "/skrʌb/",
+      "pos": "verb",
+      "definition_en": "To move a playback control back and forth through audio or video to find a moment.",
+      "definition_zh": "来回拖动音频或视频的进度条，寻找某个片段。",
+      "synonyms": [
+        "scan through",
+        "shuttle through"
+      ],
+      "example_en": "Scrub through the recording until you see the menu appear.",
+      "example_zh": "来回拖动录像进度条，找到菜单出现的那一刻。"
+    }
+  ],
+  "quote": {
+    "text_en": "Make the first click count. It is where the user's stopwatch starts.",
+    "text_zh": "让第一次点击就有回应。对用户来说，计时从那一刻开始。",
+    "author": "Original editorial line"
+  },
+  "slang_glossary": [
+    {
+      "term": "late to the bandwagon",
+      "definition_en": "Informal variation on jump on the bandwagon, meaning to adopt a trend after many others have.",
+      "definition_zh": "跟风跟得比较晚，等很多人都开始用了才加入。常见搭配是「jump on the bandwagon」。"
+    },
+    {
+      "term": "holy shit",
+      "definition_en": "A vulgar exclamation of surprise, shock, or, as here, admiration.",
+      "definition_zh": "表示震惊或惊叹的粗口，这里接近「我靠，也太强了」。"
+    },
+    {
+      "term": "lol",
+      "definition_en": "Short for laughing out loud. In a post it can mark amusement or give a remark a playful tone.",
+      "definition_zh": "原意是「笑出声」，发帖时也可表示觉得好笑，或让语气更轻松。"
+    },
+    {
+      "term": "kinda / kind of",
+      "definition_en": "Conversational softener meaning somewhat. Kinda represents the casual pronunciation of kind of.",
+      "definition_zh": "口语里的「有点、算是」；kinda 是 kind of 的口语化拼写。"
+    },
+    {
+      "term": "ass (be ass)",
+      "definition_en": "Vulgar slang meaning very bad or disappointing.",
+      "definition_zh": "粗俗口语，形容东西「很烂、很差劲」。"
+    },
+    {
+      "term": "rule of thumb",
+      "definition_en": "A practical guideline based on experience that admits exceptions.",
+      "definition_zh": "经验法则，通常有用，也允许例外。"
+    },
+    {
+      "term": "perf / perceived perf",
+      "definition_en": "Perf is short for performance. Perceived perf is how fast or responsive software feels to the user.",
+      "definition_zh": "perf 是「性能」的简称；perceived perf 指用户感受到的速度和响应程度。"
+    },
+    {
+      "term": "CUA",
+      "definition_en": "Computer-using agent, an AI system that operates software through a user interface.",
+      "definition_zh": "计算机操作智能体，通过界面点击、输入等方式使用软件的 AI 系统。"
+    },
+    {
+      "term": "performance engineer",
+      "definition_en": "An engineer who measures and improves properties such as response time, throughput, and resource use.",
+      "definition_zh": "性能工程师，负责测量并改善响应时间、吞吐量和资源占用等指标。"
+    },
+    {
+      "term": "prompt",
+      "definition_en": "An instruction or input given to an AI model to guide its response.",
+      "definition_zh": "提示词或指令，用来引导 AI 模型生成回答或执行任务。"
+    },
+    {
+      "term": "full-stack",
+      "definition_en": "Spanning both the user-facing interface and the server-side parts of an application.",
+      "definition_zh": "全栈的，涵盖应用的前端界面和后端服务。"
+    },
+    {
+      "term": "edge",
+      "definition_en": "Infrastructure that runs code or serves content at distributed locations closer to users.",
+      "definition_zh": "边缘计算，把程序或内容部署在更靠近用户的分布式节点上。"
+    },
+    {
+      "term": "serverless",
+      "definition_en": "A deployment model in which a provider manages the servers and allocates resources to run an application.",
+      "definition_zh": "无服务器部署模式，由服务商管理底层服务器并为应用分配运行资源。"
+    },
+    {
+      "term": "code splitting",
+      "definition_en": "Dividing application code into files that can be loaded separately.",
+      "definition_zh": "代码分割，把应用代码拆成可分别加载的文件。"
+    },
+    {
+      "term": "click-time waterfall / network waterfall",
+      "definition_en": "A chain of network requests in which later requests wait for earlier ones. A click-time waterfall begins when the user clicks.",
+      "definition_zh": "瀑布式网络请求，后续请求要等前面的请求完成才能开始。若点击后才触发整条请求链，用户就得当场等待。"
+    },
+    {
+      "term": "dialog / tab",
+      "definition_en": "A dialog is a focused interface for a task or message. A tab lets users switch among views in the same area.",
+      "definition_zh": "dialog 指处理特定任务或显示消息的对话框；tab 指用来切换同一区域内容的标签页。"
+    },
+    {
+      "term": "lazy-load / React.lazy",
+      "definition_en": "To defer loading code or data until needed. React.lazy lets a React component's code load when React first tries to render it.",
+      "definition_zh": "懒加载，指用到时才加载代码或数据。React.lazy 可将组件代码的加载推迟到 React 首次尝试渲染该组件时。"
+    },
+    {
+      "term": "preload",
+      "definition_en": "To start fetching a resource before the user needs it.",
+      "definition_zh": "预加载，在用户真正需要某项资源前就开始获取它。"
+    },
+    {
+      "term": "spinner",
+      "definition_en": "An animated loading indicator, often a rotating circle.",
+      "definition_zh": "加载中的动画提示，常见形式是转圈图标。"
+    },
+    {
+      "term": "chunk",
+      "definition_en": "A separately handled piece of a larger whole, such as a generated code file or a portion of a media file.",
+      "definition_zh": "分块或分片，可以指构建工具生成的一个代码文件，也可以指媒体文件的一部分。"
+    },
+    {
+      "term": "bundler / bundle statically",
+      "definition_en": "A bundler packages modules and assets for delivery. Here, bundling a component statically means including it in the bundle that uses it so opening it needs no separate code fetch.",
+      "definition_zh": "bundler 是打包工具，负责整合模块与资源。这里的静态打包指将组件随使用它的代码一起交付，打开组件时即可省去一次代码请求。"
+    },
+    {
+      "term": "CSS / JS evaluation",
+      "definition_en": "CSS describes visual styles. JS is JavaScript, and evaluation is the stage when the JavaScript engine executes the code.",
+      "definition_zh": "CSS 是描述页面样式的语言。JS 是 JavaScript 的简称；JS evaluation 指引擎执行代码的阶段。"
+    },
+    {
+      "term": "gate X on Y",
+      "definition_en": "To make X wait until Y happens or a condition is met.",
+      "definition_zh": "让 X 等到 Y 完成或满足条件后再进行。原文指等 CSS 加载后才执行 JS。"
+    },
+    {
+      "term": "route",
+      "definition_en": "In an app, a path associated with a particular view or request handler.",
+      "definition_zh": "路由，将某个路径对应到特定页面或请求处理逻辑。"
+    },
+    {
+      "term": "PDF / canvas engine",
+      "definition_en": "Code that renders PDF documents or draws graphics on a digital canvas.",
+      "definition_zh": "用于渲染 PDF 文档或在数字画布上绘图的引擎。"
+    },
+    {
+      "term": "hover / focus",
+      "definition_en": "Hover means positioning a pointer over an element. Focus means an element is selected to receive input, often via the keyboard.",
+      "definition_zh": "hover 指指针悬停在元素上；focus 指元素获得输入焦点，例如通过键盘切换到某个按钮。"
+    },
+    {
+      "term": "auth / DB middleware",
+      "definition_en": "Auth is short for authentication or authorization, and DB means database. Middleware runs in the request path to perform tasks such as checking identity or querying stored data.",
+      "definition_zh": "auth 是身份验证或授权的简称，DB 指数据库。中间件在处理请求的途中执行身份检查、数据库查询等工作。"
+    },
+    {
+      "term": "Worker / run_worker_first",
+      "definition_en": "Here, a Worker is request-handling code at the edge. The setting controls whether that code runs before static assets are served.",
+      "definition_zh": "这里的 Worker 是在边缘节点处理请求的程序。run_worker_first 控制是否先执行该程序，再提供静态资源。"
+    },
+    {
+      "term": "crypto JWT verification / verified claims / exp",
+      "definition_en": "Crypto here means cryptography. A JWT is a JSON Web Token containing claims. Verification checks its authenticity, and the exp claim specifies its expiration time.",
+      "definition_zh": "这里的 crypto 指密码学。JWT 是携带声明信息的 JSON Web Token；验证可确认令牌的真实性，exp 声明记录其到期时间。"
+    },
+    {
+      "term": "clamped to exp",
+      "definition_en": "Limited so the cached result expires no later than the token itself.",
+      "definition_zh": "把缓存的最晚到期时间限制在令牌的到期时刻以内。"
+    },
+    {
+      "term": "MP4 / 206 Range / video seek",
+      "definition_en": "MP4 is a media container format. A player can seek to another playback position by requesting a byte range. HTTP status 206 means the server returned partial content.",
+      "definition_zh": "MP4 是媒体封装格式。播放器跳转到其他播放位置时，可以请求一段指定的字节；HTTP 状态码 206 表示服务器返回了部分内容。"
+    },
+    {
+      "term": "in-isolate cache / LRU",
+      "definition_en": "An in-isolate cache lives in one isolated runtime instance. An LRU cache evicts the least recently used entry when it needs space.",
+      "definition_zh": "实例内缓存保存在一个隔离的运行实例中。LRU 是「最近最少使用」策略，空间不足时会淘汰最久未使用的条目。"
+    },
+    {
+      "term": "id → storageKey lookup",
+      "definition_en": "Looking up the key that identifies a stored object using an application's identifier for it.",
+      "definition_zh": "用应用中的对象 ID 查找其存储键，以便在存储系统中定位对应对象。"
+    },
+    {
+      "term": "static hashed assets",
+      "definition_en": "Static files whose names include a hash, often derived from the contents so a changed file gets a new URL.",
+      "definition_zh": "文件名带哈希值的静态资源。哈希值通常由文件内容生成，内容更新后便可使用新网址。"
+    },
+    {
+      "term": "mutable / immutable media",
+      "definition_en": "Mutable media can change at the same address. Immutable media keeps the same content for a given version or address.",
+      "definition_zh": "可变媒体在同一地址下的内容可能更新；不可变媒体的指定版本或地址始终对应同一份内容。"
+    },
+    {
+      "term": "private / no-cache",
+      "definition_en": "HTTP cache directives. Private restricts storage to a private cache such as the browser's. No-cache requires validation before a stored response can be reused.",
+      "definition_zh": "HTTP 缓存指令。private 只允许浏览器等私有缓存存储响应；no-cache 要求复用已存响应前先核验。"
+    },
+    {
+      "term": "304 revalidation",
+      "definition_en": "A cache checks whether its copy is still current. An HTTP 304 Not Modified response tells it to reuse the stored body.",
+      "definition_zh": "缓存向服务器核验副本。若收到 HTTP 304「未修改」，便可复用本地保存的响应正文。"
+    },
+    {
+      "term": "Vary: Cookie",
+      "definition_en": "An HTTP header telling caches that the request's Cookie header must match when selecting a stored response for reuse.",
+      "definition_zh": "HTTP 响应头，要求缓存选择可复用的响应时，核对请求中的 Cookie 头是否匹配。"
+    },
+    {
+      "term": "CDN / shared cache",
+      "definition_en": "A content delivery network serves content from distributed locations. A shared cache can reuse stored responses across users or clients.",
+      "definition_zh": "CDN 即内容分发网络，通过分布式节点提供内容。共享缓存可以跨用户或客户端复用响应。"
+    },
+    {
+      "term": "max-age / immutable",
+      "definition_en": "HTTP cache directives. Max-age sets a freshness lifetime in seconds. Immutable indicates the response will stay unchanged during that lifetime.",
+      "definition_zh": "HTTP 缓存指令。max-age 以秒指定新鲜期；immutable 表示响应内容在新鲜期内保持不变。"
+    },
+    {
+      "term": "versioned URL / ?v=<rev>",
+      "definition_en": "An address that includes a version identifier. Changing the revision gives updated content a distinct URL.",
+      "definition_zh": "带版本标识的网址。示例中的 rev 代表修订版本号，更新版本号即可为新内容生成不同的网址。"
+    },
+    {
+      "term": "startup fan-out",
+      "definition_en": "One startup event triggering many separate requests or tasks.",
+      "definition_zh": "启动时的扇出，一次页面或应用启动同时触发多项请求或任务。"
+    },
+    {
+      "term": "mount / useEffect",
+      "definition_en": "To mount is to add a component to the rendered interface. React's useEffect hook runs logic after a render is committed and can rerun when dependencies change.",
+      "definition_zh": "mount 指把组件挂载到界面上。React 的 useEffect 钩子可在渲染结果提交后执行逻辑，并在依赖变化时重新运行。"
+    },
+    {
+      "term": "reactive polling loop / active-item polling",
+      "definition_en": "Polling repeatedly requests updated state. Active-item polling checks the selected item. A reactive loop can arise if updates keep retriggering the polling logic.",
+      "definition_zh": "轮询是反复请求最新状态；当前项轮询只查询选中的项目。如果状态更新持续重新触发轮询逻辑，就可能形成循环。"
+    },
+    {
+      "term": "posttraining",
+      "definition_en": "Training after a model's initial pretraining to refine capabilities or behavior, such as following instructions.",
+      "definition_zh": "后训练，在模型完成预训练后继续训练，以改善指令遵循等能力或调整行为。"
+    },
+    {
+      "term": "EOD",
+      "definition_en": "End of day, usually the end of the working day in deadline discussions.",
+      "definition_zh": "工作交流中通常指「当天工作结束时」，常用来说明截止时间。"
+    },
+    {
+      "term": "slop",
+      "definition_en": "Dismissive slang for low-quality, often mass-produced content, especially AI-generated content.",
+      "definition_zh": "贬义俚语，指粗制滥造、批量生产的内容，尤其常指低质 AI 生成内容。"
+    },
+    {
+      "term": "agent",
+      "definition_en": "In AI, a system that pursues a goal by taking actions, often using tools across multiple steps.",
+      "definition_zh": "智能体，指能围绕目标采取行动、常可分多步调用工具的 AI 系统。"
+    },
+    {
+      "term": "open-weight",
+      "definition_en": "Describes a model whose trained weights are available for others to obtain. Usage rights depend on its license.",
+      "definition_zh": "开放权重的，表示他人可以获取训练好的模型参数；具体使用权限取决于许可证。"
+    },
+    {
+      "term": "RPO",
+      "definition_en": "An acronym with several meanings, including remaining performance obligations in finance and recovery point objective in computing. The intended expansion is unclear here.",
+      "definition_zh": "多义缩写。在财务中可指「剩余履约义务」，在计算机灾备中可指「恢复点目标」。现有片段不足以确定原帖的含义。"
+    },
+    {
+      "term": "agent swarms",
+      "definition_en": "Groups of AI agents working in parallel or coordinating on a task.",
+      "definition_zh": "智能体集群，多个 AI 智能体并行工作或协调完成任务。"
+    },
+    {
+      "term": "recursive self-improvement",
+      "definition_en": "A proposed process in which a system improves its own ability to make further improvements.",
+      "definition_zh": "递归式自我改进，指系统提升自身改进能力，并利用这种能力推动下一轮改进的设想。"
+    },
+    {
+      "term": "ship",
+      "definition_en": "In product teams, to release a feature or product to users.",
+      "definition_zh": "产品团队常用动词，指把功能或产品发布给用户。"
+    },
+    {
+      "term": "Little Tech",
+      "definition_en": "A label used in tech policy debates for startups and smaller technology companies.",
+      "definition_zh": "科技政策讨论中的说法，指初创企业和规模较小的科技公司。"
+    },
+    {
+      "term": "frontier models",
+      "definition_en": "AI models at or near the leading edge of capabilities at a given time.",
+      "definition_zh": "前沿模型，指在某一时期能力处于领先水平的 AI 模型。"
+    },
+    {
+      "term": "hill climb",
+      "definition_en": "To improve a result by repeatedly trying nearby changes and keeping those that score better.",
+      "definition_zh": "爬山式优化，通过反复尝试小幅调整、保留得分更高的改动来逐步提升结果。"
+    },
+    {
+      "term": "value add",
+      "definition_en": "The extra benefit a person, feature, or investment brings.",
+      "definition_zh": "额外贡献或增益，指一个人、一项功能或一笔投资具体带来的好处。"
+    },
+    {
+      "term": "lead investor",
+      "definition_en": "The investor that takes a leading role in a funding round, often negotiating terms with the company.",
+      "definition_zh": "领投方，在一轮融资中起主导作用，通常参与协商投资条款。"
+    },
+    {
+      "term": "engagement farming",
+      "definition_en": "Posting mainly to generate measurable reactions such as replies, likes, or reposts.",
+      "definition_zh": "刷互动，发帖主要是为了获得评论、点赞或转发等可计量的反应。"
+    },
+    {
+      "term": "reply bots",
+      "definition_en": "Automated accounts that post replies on social platforms.",
+      "definition_zh": "自动回复机器人，在社交平台上自动发表评论的账号。"
+    },
+    {
+      "term": "signal / noise",
+      "definition_en": "A metaphor distinguishing information that helps answer a question from distractions or random variation.",
+      "definition_zh": "「信号与噪声」的比喻：信号是有助于判断的信息，噪声是干扰判断的杂讯或随机波动。"
+    },
+    {
+      "term": "subtweet",
+      "definition_en": "A public post about someone that avoids directly naming or tagging them.",
+      "definition_zh": "不点名也不直接标记对方，却明显在影射某人的公开帖子。"
+    },
+    {
+      "term": "memetic jiu-jitsu",
+      "definition_en": "A playful metaphor for turning someone else's meme or framing around to make your own point.",
+      "definition_zh": "戏称「梗图柔术」，指借用对方的梗或叙事方式，巧妙转向，用来表达自己的观点。"
+    }
+  ],
+  "stats": {
+    "builders": 13,
+    "podcasts": 1,
+    "blogs": 0,
+    "totalTweets": 32,
+    "feedGeneratedAt": "2026-12-02T06:39:27.833Z"
+  }
+}
