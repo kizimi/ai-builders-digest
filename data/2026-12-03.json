@@ -1,0 +1,1090 @@
+{
+  "date": "2026-12-03",
+  "builders": [
+    {
+      "name": "Swyx",
+      "handle": "swyx",
+      "kind": "chatter",
+      "headline_zh": "借科幻梗调侃新技术，又开玩笑猜微软未来CEO",
+      "headline_en": "A sci-fi joke and a playful Microsoft CEO prediction",
+      "points": [
+        {
+          "zh": "用「Torment Nexus」梗调侃：人们又造出了虚构作品里警告不要造的东西。",
+          "en": "Jokes that people have once again built the fictional technology they were warned against.",
+          "tweet_id": "2128126172194373954",
+          "url": "https://x.com/swyx/status/2128126172194373954"
+        }
+      ],
+      "summary_en": "A sci-fi joke and a playful Microsoft CEO prediction",
+      "summary_zh": "借科幻梗调侃新技术，又开玩笑猜微软未来CEO",
+      "slang": [
+        {
+          "term": "Torment Nexus",
+          "definition_en": "A meme about building harmful technology despite warnings in fiction.",
+          "definition_zh": "调侃人们把虚构作品中的技术警告变成现实的梗。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "Torment Nexus",
+          "ipa": "",
+          "definition_zh": "一个科幻梗，讽刺有人把警世作品里的危险技术当成了产品蓝图。",
+          "example_zh": "他把链接里的东西戏称为「Torment Nexus」，还故意把虚构剧名写成「别造 Torment Nexus」，笑点就在于大家看完居然还是造了。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2128126172194373954",
+          "text": "once again we have built the Torment Nexus from the hit tv show, Don’t Build the Torment Nexus https://t.co/BXcNxvm8TQ https://t.co/JgZCIiZHN1",
+          "url": "https://x.com/swyx/status/2128126172194373954",
+          "likes": 43,
+          "summary_en": null
+        },
+        {
+          "id": "2128377580181233756",
+          "text": "presenting: the future CEO of Microsoft https://t.co/sjH3tDyR5d",
+          "url": "https://x.com/swyx/status/2128377580181233756",
+          "likes": 12,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Josh Woodward",
+      "handle": "joshwoodward",
+      "kind": "launch",
+      "headline_zh": "Gemini 免费任务代办扩至184个国家和地区",
+      "headline_en": "Gemini expands free task delegation to 184 countries and territories",
+      "points": [
+        {
+          "zh": "Gemini 的任务代办功能已免费扩至184个国家和地区；过去15天，覆盖范围从6个增至184个。用户可以把任务交给 Gemini 在后台处理。",
+          "en": "Gemini's free task delegation expanded from 6 to 184 countries and territories in 15 days, letting users hand off work for background completion.",
+          "tweet_id": "2128229982975689048",
+          "url": "https://x.com/joshwoodward/status/2128229982975689048"
+        },
+        {
+          "zh": "欧洲是接下来希望开放的地区。",
+          "en": "Europe is the next region the team hopes to enable.",
+          "tweet_id": "2128229984515006638",
+          "url": "https://x.com/joshwoodward/status/2128229984515006638"
+        }
+      ],
+      "summary_en": "Gemini expands free task delegation to 184 countries and territories",
+      "summary_zh": "Gemini 免费任务代办扩至184个国家和地区",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "hand off tasks",
+          "ipa": "",
+          "definition_zh": "把任务交给另一方，由对方接手执行。",
+          "example_zh": "他用这个短语区分两种用法：向 Gemini 提问时，你等它给答案；把任务交给它时，你让它代你把事情办完。"
+        },
+        {
+          "phrase": "in the background",
+          "ipa": "",
+          "definition_zh": "指程序在后台继续工作，用户可以同时做别的事。",
+          "example_zh": "这里说的是 Gemini 接下任务后的工作方式：用户可以把注意力转向别处，让助手继续处理。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2128229982975689048",
+          "text": "New in Gemini: You can now give tasks to Gemini in 184 more countries for free! \n\nWith the new Gemini models, we've been able to go from 6 to 184 countries/territories in the last 15 days.\n\nMost people still treat AI like a Q&A machine. Over the last couple of weeks, lots of people on @geminiapp have started learning a new habit. You can hand off tasks to Gemini, and it works as your personal assistant to save you time and money in the background.",
+          "url": "https://x.com/joshwoodward/status/2128229982975689048",
+          "likes": 482,
+          "summary_en": "Gemini’s free task delegation expanded from 6 to 184 countries and territories in 15 days. Users can hand off work for Gemini to complete in the background."
+        },
+        {
+          "id": "2128229984515006638",
+          "text": "We’re hoping to enable it for Europe next… stay tuned! Let us know how you’re liking it or how we can make it better!",
+          "url": "https://x.com/joshwoodward/status/2128229984515006638",
+          "likes": 84,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "kind": "launch",
+      "headline_zh": "Dots 向欧盟及 Plus 用户开放",
+      "headline_en": "Dots becomes available in the EU and to Plus users",
+      "points": [
+        {
+          "zh": "Dots 现已向欧盟用户开放，也纳入 Plus 订阅方案。",
+          "en": "Dots is now available in the EU and included with Plus.",
+          "tweet_id": "2128180097371021400",
+          "url": "https://x.com/thsottiaux/status/2128180097371021400"
+        }
+      ],
+      "summary_en": "Dots becomes available in the EU and to Plus users",
+      "summary_zh": "Dots 向欧盟及 Plus 用户开放",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "included in the plan",
+          "ipa": "",
+          "definition_zh": "指某项功能已包含在现有订阅套餐的权益中。",
+          "example_zh": "他在宣布 Plus 用户可以使用 dots 后特意加了这句，说明这项功能已算在 Plus 订阅费里。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2128180097371021400",
+          "text": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!). https://t.co/uLDeRdXTxQ",
+          "url": "https://x.com/thsottiaux/status/2128180097371021400",
+          "likes": 6852,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "kind": "chatter",
+      "headline_zh": "用美俄三年级数学题对比开玩笑",
+      "headline_en": "A joke comparing US and Russian third-grade math problems",
+      "points": [
+        {
+          "zh": "拿一道加法题和一道求两位数奇数总和的题作对比，调侃俄罗斯数学题更难。",
+          "en": "Contrasts a simple addition problem with summing all two-digit odd numbers, joking that Russian math is tougher.",
+          "tweet_id": "2128338342727360672",
+          "url": "https://x.com/petergyang/status/2128338342727360672"
+        }
+      ],
+      "summary_en": "A joke comparing US and Russian third-grade math problems",
+      "summary_zh": "用美俄三年级数学题对比开玩笑",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "don’t mess around",
+          "ipa": "",
+          "definition_zh": "口语里形容人动真格，做起事来毫不含糊。",
+          "example_zh": "他先摆出一道加法题，再摆出一道要求把所有两位奇数相加的题，最后用这句打趣：俄罗斯人连出三年级数学题都这么来真的。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2128277775169814739",
+          "text": "This woman is a visionary https://t.co/ppSy0GB1ST",
+          "url": "https://x.com/petergyang/status/2128277775169814739",
+          "likes": 747,
+          "summary_en": null
+        },
+        {
+          "id": "2128338342727360672",
+          "text": "Grade 3 US public school math:\n\n281 + 115 = ?\n\nGrade 3 Russian math:\n\nWhat the sum of all the two-digit odd numbers?\n\nRussians don’t mess around.",
+          "url": "https://x.com/petergyang/status/2128338342727360672",
+          "likes": 18,
+          "summary_en": null
+        },
+        {
+          "id": "2128332484366750082",
+          "text": "@asha_shar let me interview you :)",
+          "url": "https://x.com/petergyang/status/2128332484366750082",
+          "likes": 5,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Thariq",
+      "handle": "trq212",
+      "kind": "opinion",
+      "headline_zh": "主张将模型自我改进与公开部署挂钩",
+      "headline_en": "Argues that model self-improvement should be tied to public deployment",
+      "points": [
+        {
+          "zh": "认为让内部更强模型向公众开放，既有助于控制 RSI（递归式自我改进）的节奏，也更符合公平原则；定价和安全分类仍需权衡。",
+          "en": "Says public access to stronger internal models could help pace recursive self-improvement and improve fairness, while pricing and safety classifiers need work.",
+          "tweet_id": "2128294166715380114",
+          "url": "https://x.com/trq212/status/2128294166715380114"
+        }
+      ],
+      "summary_en": "Argues that model self-improvement should be tied to public deployment",
+      "summary_zh": "主张将模型自我改进与公开部署挂钩",
+      "slang": [
+        {
+          "term": "RSI",
+          "definition_en": "Recursive self-improvement: an AI system improving its own capabilities.",
+          "definition_zh": "递归式自我改进，指 AI 系统不断提升自身能力。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "RSI pacing",
+          "ipa": "",
+          "definition_zh": "指调节递归式自我改进的速度，即控制 AI 帮助改进下一代 AI 的迭代节奏。",
+          "example_zh": "他认为，把模型自我改进与对外发布挂钩，有助于调节迭代速度；随后又补充了一个理由，即公众也应有机会用到更强的模型。"
+        },
+        {
+          "phrase": "classifiers",
+          "ipa": "/ˈklæsəˌfaɪərz/",
+          "definition_zh": "分类器，指根据输入特征判断其属于哪一类的模型或程序。",
+          "example_zh": "他把分类器和定价并列，指出两者都是公开部署时还要解决的问题，但没有说明分类器具体要识别什么。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2128294166715380114",
+          "text": "this seems like a good idea. beyond the RSI pacing benefits, having internal models that are more powerful than public ones has always felt against the spirit of fairness and abundance\n\nthough there are still tricky questions to work out with pricing and classifiers https://t.co/S6vJDApjbW",
+          "url": "https://x.com/trq212/status/2128294166715380114",
+          "likes": 785,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "kind": "opinion",
+      "headline_zh": "认为AI安全机制应顺应行业竞争",
+      "headline_en": "Argues AI safety measures should work with industry competition",
+      "points": [
+        {
+          "zh": "赞成把 RSI（递归式自我改进）与公开部署挂钩，认为有效的 AI 安全提案应利用企业间的竞争动力。",
+          "en": "Supports tying recursive self-improvement to public deployment, arguing that effective AI safety proposals should harness competition.",
+          "tweet_id": "2128279527873028432",
+          "url": "https://x.com/amasad/status/2128279527873028432"
+        }
+      ],
+      "summary_en": "Argues AI safety measures should work with industry competition",
+      "summary_zh": "认为AI安全机制应顺应行业竞争",
+      "slang": [
+        {
+          "term": "RSI",
+          "definition_en": "Recursive self-improvement: an AI system improving its own capabilities.",
+          "definition_zh": "递归式自我改进，指 AI 系统不断提升自身能力。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "harness the competitive dynamics",
+          "ipa": "",
+          "definition_zh": "指借助竞争者相互追赶时产生的动力来推动某个目标。",
+          "example_zh": "他认为，设计 AI 安全措施时，可以利用企业想抢先推出更强模型的动机，让追求竞争优势也有助于实现安全目标。"
+        },
+        {
+          "phrase": "RSI",
+          "ipa": "/ˌɑr ɛs ˈaɪ/",
+          "definition_zh": "「递归式自我改进」的缩写，指 AI 参与改进自身或后继系统，使其又能参与下一轮改进。",
+          "example_zh": "他赞赏的是把 RSI 与公开部署挂钩的提议，让模型在内部变强的进程与公众何时能用到它产生联系。"
+        },
+        {
+          "phrase": "public deployment",
+          "ipa": "",
+          "definition_zh": "公开部署，指将系统投入运行，供外部用户实际使用。",
+          "example_zh": "这里说的是让外部用户用上模型；公开部署可以通过在线服务实现，并不要求公开模型权重。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2128279527873028432",
+          "text": "The best AI safety proposals are ones that harness the competitive dynamics of the industry rather than fight them. Tying RSI to public deployment is an elegant example of this. https://t.co/eN3gk6Ie5o",
+          "url": "https://x.com/amasad/status/2128279527873028432",
+          "likes": 209,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "kind": "launch",
+      "headline_zh": "Next.js 试验 Go 路由，Vercel MCP 增加 AI Gateway 工具",
+      "headline_en": "Next.js tests Go routes as Vercel MCP gains AI Gateway tools",
+      "points": [
+        {
+          "zh": "Next.js 推出试验性的 Go 原生路由支持，以提升性能和可预测性；编译器也加快了。",
+          "en": "Next.js is shipping experimental native Go routes for more predictable performance, alongside a faster compiler.",
+          "tweet_id": "2128184275874746566",
+          "url": "https://x.com/rauchg/status/2128184275874746566"
+        },
+        {
+          "zh": "Vercel MCP（连接 AI 助手与工具的协议服务）加入 AI Gateway 工具；接入的编程助手可在读取日志和追踪信息之外生成图片。",
+          "en": "Vercel MCP added AI Gateway tools, so connected coding agents can generate images as well as read traces and logs.",
+          "tweet_id": "2128193805446746423",
+          "url": "https://x.com/rauchg/status/2128193805446746423"
+        }
+      ],
+      "summary_en": "Next.js tests Go routes as Vercel MCP gains AI Gateway tools",
+      "summary_zh": "Next.js 试验 Go 路由，Vercel MCP 增加 AI Gateway 工具",
+      "slang": [
+        {
+          "term": "MCP",
+          "definition_en": "Model Context Protocol, a way for AI assistants to connect to external tools and data.",
+          "definition_zh": "模型上下文协议，让 AI 助手连接外部工具和数据。"
+        },
+        {
+          "term": "traces",
+          "definition_en": "Recorded steps of a system or model run used for debugging.",
+          "definition_zh": "系统或模型运行过程的记录，用于排查问题。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "native (Go) routes",
+          "ipa": "",
+          "definition_zh": "指用 Go 编写处理逻辑、由框架直接支持的请求路由。",
+          "example_zh": "他宣布 Next.js 正在试验这项支持，让开发者可以用 Go 处理发往特定路径的请求。"
+        },
+        {
+          "phrase": "callbacks",
+          "ipa": "/ˈkɔlˌbæks/",
+          "definition_zh": "回调，指约定事件发生后由系统触发的通知或处理逻辑。",
+          "example_zh": "他设想 MCP Events 普及后，智能体可以在图片或视频生成完成时收到回调，再接着处理结果。"
+        },
+        {
+          "phrase": "batch AI inference",
+          "ipa": "",
+          "definition_zh": "批量 AI 推理，指把多个输入编成一批，交给模型统一处理。",
+          "example_zh": "他把安排一批推理任务列为未来的应用场景，设想智能体可以通过 MCP 调度这些任务。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2128184275874746566",
+          "text": "We’re shipping experimental native (Go) routes support in @nextjs to ease the transition into a more performant and predictable world. And the compiler is now much faster! https://t.co/03pDGFRIuQ",
+          "url": "https://x.com/rauchg/status/2128184275874746566",
+          "likes": 575,
+          "summary_en": null
+        },
+        {
+          "id": "2128193805446746423",
+          "text": "🆒 We shipped AI Gateway MCP tools in Vercel MCP (e.g.: 𝚐𝚎𝚗𝚎𝚛𝚊𝚝𝚎_𝚊𝚒_𝚐𝚊𝚝𝚎𝚠𝚊𝚢_𝚝𝚎𝚡𝚝 and 𝚐𝚎𝚗𝚎𝚛𝚊𝚝𝚎_𝚊𝚒_𝚐𝚊𝚝𝚎𝚠𝚊𝚢_𝚍𝚎𝚌𝚒𝚜𝚒𝚘𝚗).\n\nFor example, if your coding agent is connected to our MCP to read traces and logs, it can now also generate images.\n\nImagine how powerful this gets once MCP Events are widely deployed, getting callbacks on image/video generation, scheduling batch AI inference… 🤩",
+          "url": "https://x.com/rauchg/status/2128193805446746423",
+          "likes": 166,
+          "summary_en": "Vercel’s new AI Gateway tools let coding agents use the same MCP connection to read logs and generate text or images. Future MCP Events could notify agents when image or video jobs finish and help them schedule batch inference."
+        }
+      ]
+    },
+    {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "kind": "opinion",
+      "headline_zh": "呼吁纽约亚裔美国人组织起来",
+      "headline_en": "Calls on Asian Americans in New York City to organize",
+      "points": [
+        {
+          "zh": "呼吁纽约亚裔美国人组织行动，认为旧金山曾出现的政治问题可能在纽约重演。这是他的政治判断。",
+          "en": "Calls for Asian Americans in New York City to organize, arguing that political problems he associates with San Francisco could recur there.",
+          "tweet_id": "2128295066825625763",
+          "url": "https://x.com/garrytan/status/2128295066825625763"
+        },
+        {
+          "zh": "借 GitHub 开源贡献者排名感谢用户使用 gstack，并调侃风投榜单与代码贡献榜的交集。",
+          "en": "Thanks people for using gstack while joking about the overlap between top venture investors and open-source contributors.",
+          "tweet_id": "2128313838764544295",
+          "url": "https://x.com/garrytan/status/2128313838764544295"
+        },
+        {
+          "zh": "设想用 Codex 等编程工具搭配比公开版本领先数代的前沿模型。",
+          "en": "Imagines pairing coding tools such as Codex with frontier models several generations ahead of public versions.",
+          "tweet_id": "2128295393352200618",
+          "url": "https://x.com/garrytan/status/2128295393352200618"
+        }
+      ],
+      "summary_en": "Calls on Asian Americans in New York City to organize",
+      "summary_zh": "呼吁纽约亚裔美国人组织起来",
+      "slang": [
+        {
+          "term": "code harness",
+          "definition_en": "Software that gives a coding model tools and manages its workflow.",
+          "definition_zh": "为编程模型提供工具并管理工作流程的软件。"
+        },
+        {
+          "term": "frontier models",
+          "definition_en": "Models near the leading edge of AI capability.",
+          "definition_zh": "能力处于 AI 前沿的模型。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "organize",
+          "ipa": "/ˈɔrɡəˌnaɪz/",
+          "definition_zh": "在公共事务语境中指动员社群成员，让他们围绕共同诉求采取集体行动。",
+          "example_zh": "他先呼吁纽约亚裔美国人「organize」，再用旧金山的经历说明，自己希望看到的是社区成员联合起来参与当地公共事务。"
+        },
+        {
+          "phrase": "code harness",
+          "ipa": "",
+          "definition_zh": "这里指包在模型外层、为其提供工具和执行环境的编程软件框架。",
+          "example_zh": "他把 Codex 作为这类框架的例子，随后把重点转向底层模型：即便外层工具相似，内部用户也可能接入能力更强的模型。"
+        },
+        {
+          "phrase": "frontier models",
+          "ipa": "",
+          "definition_zh": "前沿模型，指能力处于当前技术最前列的一批 AI 模型。",
+          "example_zh": "他谈的是公众尚无法使用的前沿模型，并称它们比公开可用的模型领先好几代。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2128295066825625763",
+          "text": "Asian Americans of NYC need to organize because the same thing that happened to Asian Americans in San Francisco under Chesa Boudin is coming for NYC.\n\nWe organized, and you need to also. https://t.co/FDGgBnPhnk",
+          "url": "https://x.com/garrytan/status/2128295066825625763",
+          "likes": 1505,
+          "summary_en": null
+        },
+        {
+          "id": "2128313838764544295",
+          "text": "How many people who were on the Forbes Midas List top 10 could also be on the GitHub top 10 open source contributors of the month?\n\nThanks for using gstack :-) https://t.co/KF6qm1CjXd",
+          "url": "https://x.com/garrytan/status/2128313838764544295",
+          "likes": 142,
+          "summary_en": null
+        },
+        {
+          "id": "2128295393352200618",
+          "text": "Yes, Codex or whatever code harness... but with frontier models unavailable to the public that are several generations farther along https://t.co/CX1jXim4jE",
+          "url": "https://x.com/garrytan/status/2128295393352200618",
+          "likes": 50,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "kind": "chatter",
+      "headline_zh": "分享测试个人设计年代偏好的小测验",
+      "headline_en": "Shares a quiz about preferred design eras",
+      "points": [
+        {
+          "zh": "分享一个测试自己适合生活在哪个设计年代的小测验。",
+          "en": "Shares a quiz matching personal taste to a design era.",
+          "tweet_id": "2128364360297005093",
+          "url": "https://x.com/zarazhangrui/status/2128364360297005093"
+        }
+      ],
+      "summary_en": "Shares a quiz about preferred design eras",
+      "summary_zh": "分享测试个人设计年代偏好的小测验",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "design era",
+          "ipa": "",
+          "definition_zh": "设计史上具有特定审美风格和设计理念的时期。",
+          "example_zh": "这份测验用「你适合生活在哪个设计年代」来问审美偏好，把喜欢的视觉风格和相应的历史时期联系起来。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2128364360297005093",
+          "text": "A quiz to find out your taste: which design era should you live in? https://t.co/AwpXamPwvj",
+          "url": "https://x.com/zarazhangrui/status/2128364360297005093",
+          "likes": 10,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "kind": "opinion",
+      "headline_zh": "建议创始人细读模型追踪记录与原始推理",
+      "headline_en": "Urges founders to inspect model traces and raw reasoning",
+      "points": [
+        {
+          "zh": "认为细读模型运行记录和开源模型的原始推理，仍能发现有价值的线索；也建议创始人在接受投资前向投资人问清关键问题。",
+          "en": "Argues that traces and open-source models' raw reasoning still yield valuable insight, and urges founders to question investors before accepting funding.",
+          "tweet_id": "2128331561821184437",
+          "url": "https://x.com/nikunj/status/2128331561821184437"
+        },
+        {
+          "zh": "感谢 Jeff Weinstein 分享基础设施领域的坦率看法。",
+          "en": "Thanks Jeff Weinstein for sharing candid views on infrastructure.",
+          "tweet_id": "2128287792371503303",
+          "url": "https://x.com/nikunj/status/2128287792371503303"
+        }
+      ],
+      "summary_en": "Urges founders to inspect model traces and raw reasoning",
+      "summary_zh": "建议创始人细读模型追踪记录与原始推理",
+      "slang": [
+        {
+          "term": "alpha",
+          "definition_en": "A valuable insight or edge that others may have missed.",
+          "definition_zh": "别人可能尚未发现的有价值线索或优势。"
+        },
+        {
+          "term": "traces",
+          "definition_en": "Recorded steps of a model or software run used for analysis.",
+          "definition_zh": "模型或软件运行步骤的记录，可用于分析。"
+        },
+        {
+          "term": "e/acc",
+          "definition_en": "Effective accelerationism, a movement favoring rapid technological progress.",
+          "definition_zh": "有效加速主义，主张快速推进技术发展。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "alpha",
+          "ipa": "/ˈælfə/",
+          "definition_zh": "借自投资圈的行话，指别人尚未充分利用、能给自己带来优势的信息或洞见。",
+          "example_zh": "他说读模型运行记录还有很多「alpha」，意思是创始人亲自翻看这些记录，仍可能发现同行忽略的产品改进机会。"
+        },
+        {
+          "phrase": "traces",
+          "ipa": "/ˈtreɪsɪz/",
+          "definition_zh": "追踪记录，指一次系统运行中各个步骤及其调用关系的记录。",
+          "example_zh": "他建议创始人亲自读 traces，沿着一次请求的处理过程查看模型做了什么，从中发现只看最终回答容易漏掉的问题。"
+        },
+        {
+          "phrase": "raw reasoning",
+          "ipa": "",
+          "definition_zh": "这里指模型输出中可供查看、未经整理的推理文本。",
+          "example_zh": "他尤其看重开源模型留下的这类文本，认为阅读模型写出的中间步骤，也能给创始人启发。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2128287792371503303",
+          "text": "After years of following the 🐐, it was so fun to have @jeff_weinstein sharing his candid thoughts on all things infra. Thank you for coming! \n\nPS: he’s even funnier IRL 😅 https://t.co/GjU2h9xW7x https://t.co/IxVJ8d8ELK",
+          "url": "https://x.com/nikunj/status/2128287792371503303",
+          "likes": 62,
+          "summary_en": null
+        },
+        {
+          "id": "2128367939468587512",
+          "text": "e/acc has cooked ecc 🙈 https://t.co/5k6ZkVkLlD",
+          "url": "https://x.com/nikunj/status/2128367939468587512",
+          "likes": 34,
+          "summary_en": null
+        },
+        {
+          "id": "2128331561821184437",
+          "text": "Tip for founders: you should ask your VC this before they invest. \n\nAlso, I really still can’t believe people don’t read their traces. \n\nThere’s so much alpha still in reading traces and the raw reasoning especially of open source models 😅 https://t.co/SN8HfjCv4i",
+          "url": "https://x.com/nikunj/status/2128331561821184437",
+          "likes": 21,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Peter Steinberger",
+      "handle": "steipete",
+      "kind": "chatter",
+      "headline_zh": "转发动态并感叹「一切又正常了」",
+      "headline_en": "Reacts to a repost with a familiar meme",
+      "points": [],
+      "summary_en": "Reacts to a repost with a familiar meme",
+      "summary_zh": "转发动态并感叹「一切又正常了」",
+      "slang": [
+        {
+          "term": "nature is healing",
+          "definition_en": "A meme suggesting that something familiar or welcome has returned.",
+          "definition_zh": "表示熟悉或令人欣慰的事物回来了的网络梗。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "nature is healing",
+          "ipa": "",
+          "definition_zh": "字面是「大自然正在恢复」，作为网络梗常用来打趣某种熟悉的现象又回来了。",
+          "example_zh": "他转发时只配了这句话，借一本正经的口吻表达「熟悉的场面又出现了」；推文本身没有点明具体指什么。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2128313928493195622",
+          "text": "nature is healing https://t.co/NEeBuiy5ni",
+          "url": "https://x.com/steipete/status/2128313928493195622",
+          "likes": 677,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "kind": "opinion",
+      "headline_zh": "Codex 开发者认为应用需要删减功能、恢复简洁",
+      "headline_en": "Codex builder says the app needs fewer features and more simplicity",
+      "points": [
+        {
+          "zh": "参与开发 Codex 应用的 Andrew Ambrosino 认为，应用功能已偏多，需要删减以恢复简洁和速度。计划模式等功能曾帮助弥补模型能力短板，但新模型可能让它们失去必要性。",
+          "en": "Codex app builder Andrew Ambrosino says the app has grown crowded and needs to become simpler and faster. Features such as plan mode may become unnecessary as models improve.",
+          "tweet_id": "2128176755274113260",
+          "url": "https://x.com/danshipper/status/2128176755274113260"
+        }
+      ],
+      "summary_en": "Codex builder says the app needs fewer features and more simplicity",
+      "summary_zh": "Codex 开发者认为应用需要删减功能、恢复简洁",
+      "slang": [
+        {
+          "term": "skeuomorphic",
+          "definition_en": "A digital design that borrows familiar cues from physical objects or human roles.",
+          "definition_zh": "借用实体物品或熟悉角色的特征，让数字产品更易理解的设计方式。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "hold everything loosely",
+          "ipa": "",
+          "definition_zh": "指对现有方案保持弹性，情况变化时愿意放手。",
+          "example_zh": "Andrew 说，下一代模型可能让精心打磨的功能迅速过时，因此团队即使投入了很多心力，也得舍得改掉或删掉它。"
+        },
+        {
+          "phrase": "a crutch",
+          "ipa": "",
+          "definition_zh": "字面是「拐杖」，比喻用来弥补不足、久而久之可能形成依赖的辅助手段。",
+          "example_zh": "访谈用这个比喻讨论 Codex 的某些功能，引出一个产品问题：模型能力提升后，当初用来补足能力的功能还有多少保留价值？"
+        },
+        {
+          "phrase": "teetering on the edge of",
+          "ipa": "",
+          "definition_zh": "形容已经逼近某个临界点，事情随时可能发展到下一步。",
+          "example_zh": "Andrew 用它形容 Codex 的功能已经多到快要非删不可了，语气仍留有余地，并没有宣布具体的删减决定。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2128176755274113260",
+          "text": "Andrew Ambrosino (@ajambrosino) helped build the Codex app, and he’s the first to admit it has too much stuff in it.\n\nThat’s partly the cost of how @OpenAI builds: it ships the minute clicks internally, and because the next model can make a polished feature obsolete, Andrew says you have to hold everything loosely. Now, he says, they’re “teetering on the edge of needing to delete some stuff.”\nAndrew and I talked at Thesis: 2027, @every's conference on what great human work looks like after automation. Here’s what we covered:\n\n• Why certain features are a crutch. Features like plan mode and goal mode exist  to address a gap that a model struggles to cover on its own. But newer models don't need the help. Andrew says one of the hardest parts of the job is building for the  40 million people use Codex and ChatGPT Work, knowing the next model might make the  form factor outdated.\n\n• Why Dot is skeuomorphic on purpose. Like the leather-and-paper Notes app on the 2007 iPhone, an agent that acts like a coworker makes something new feel familiar. Instead of an empty box that waits for you to know what to ask, it comes to you with suggestions. (Mine reads meeting transcripts and flags the 50/50 decisions I should weigh in on.)\n\n• Getting back to fast. Because of OpenAI’s bottom-up culture, no single person approves every feature, so Andrew sometimes opens the app in production and finds a tab he's never seen. Now he wants to get the app back to being simple and fast, with  every click under 100 milliseconds and the toggles out of the way.\n\nThis is a must-listen for anyone building products on models that change every three months.\n\nListen to the full conversation on The Every Podcast!\n\n00:00 Introduction\n02:00 Why the next model can make today's product decisions obsolete\n04:06 Why OpenAI shipped Dot inside ChatGPT instead of as a standalone app\n08:05 Why agents that act like coworkers are easier to use \n10:30 How the Codex team uses a Dot to run desktop app releases\n13:47 What happens to third-party agents if everyone uses Dot\n15:29 Reducing app clutter and getting back to a fast, simple product \n17:34 The trade-offs of OpenAI's bottoms-up culture\n21:39 Why Andrew still spends time listening to users on X\n24:16 How to keep your workflows from breaking every time a new model drops https://t.co/0hbUeVNwl6",
+          "url": "https://x.com/danshipper/status/2128176755274113260",
+          "likes": 169,
+          "summary_en": "OpenAI’s rapid release cycle has left Codex crowded with features such as plan and goal modes that stronger models may soon make unnecessary. Andrew Ambrosino wants to simplify the app and bring every click under 100 milliseconds, while Dot uses a familiar coworker model to suggest tasks proactively."
+        }
+      ]
+    },
+    {
+      "name": "Aditya Agarwal",
+      "handle": "adityaag",
+      "kind": "chatter",
+      "headline_zh": "HMadan_24 加入 spc 担任合伙人",
+      "headline_en": "HMadan_24 joins spc as a partner",
+      "points": [
+        {
+          "zh": "宣布欢迎 HMadan_24 加入 spc，担任合伙人。",
+          "en": "Welcomes HMadan_24 as a partner at spc.",
+          "tweet_id": "2128084519899341085",
+          "url": "https://x.com/adityaag/status/2128084519899341085"
+        }
+      ],
+      "summary_en": "HMadan_24 joins spc as a partner",
+      "summary_zh": "HMadan_24 加入 spc 担任合伙人",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "partner",
+          "ipa": "/ˈpɑrtnər/",
+          "definition_zh": "在投资机构等专业组织中，指「合伙人」这一正式职务。",
+          "example_zh": "欢迎公告里的「as a partner」说明了新成员加入 SPC 时担任的职位；推文没有交代其持股或管理权限。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2128084519899341085",
+          "text": "Very excited to welcome @HMadan_24 to @spc as a partner. https://t.co/l8rUwFEYbk",
+          "url": "https://x.com/adityaag/status/2128084519899341085",
+          "likes": 36,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Sam Altman",
+      "handle": "sama",
+      "kind": "launch",
+      "headline_zh": "Dots 向 Plus 和欧盟用户开放，ChatGPT 应用改版",
+      "headline_en": "Dots reaches Plus and EU users as the ChatGPT app is redesigned",
+      "points": [
+        {
+          "zh": "Dots 今日向 Plus 及欧盟用户开放；ChatGPT 应用也推出新版设计。",
+          "en": "Dots is available to Plus and EU users today, alongside a ChatGPT app redesign.",
+          "tweet_id": "2128248766792618217",
+          "url": "https://x.com/sama/status/2128248766792618217"
+        }
+      ],
+      "summary_en": "Dots reaches Plus and EU users as the ChatGPT app is redesigned",
+      "summary_zh": "Dots 向 Plus 和欧盟用户开放，ChatGPT 应用改版",
+      "slang": [],
+      "keywords": [],
+      "tweets": [
+        {
+          "id": "2128248766792618217",
+          "text": "Dots come to Plus today! And the EU.\n\nAlso a redesign of the ChatGPT app I like much better. https://t.co/OvL062Dp7C",
+          "url": "https://x.com/sama/status/2128248766792618217",
+          "likes": 3869,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Claude",
+      "handle": "claudeai",
+      "kind": "launch",
+      "headline_zh": "Claude 可通过 AWS AI Factories 部署到企业自有数据中心",
+      "headline_en": "Claude can run in organizations' data centers through AWS AI Factories",
+      "points": [
+        {
+          "zh": "在获批地区，企业可通过 AWS AI Factories 在自有数据中心运行 Claude；提示词和输出留在企业数据中心，基础设施由 AWS 建设和运营。",
+          "en": "In approved geographies, organizations can run Claude in their own data centers through AWS AI Factories, keeping prompts and outputs there while AWS builds and operates the infrastructure.",
+          "tweet_id": "2128280613883162826",
+          "url": "https://x.com/claudeai/status/2128280613883162826"
+        },
+        {
+          "zh": "悉尼 Garvan Institute 的科学家正使用 Claude 研究疾病成因和新药。",
+          "en": "Scientists at Sydney's Garvan Institute are using Claude to study disease causes and develop medicines.",
+          "tweet_id": "2128148913991397700",
+          "url": "https://x.com/claudeai/status/2128148913991397700"
+        },
+        {
+          "zh": "新 Claude 模型发布后也将进入 AWS Regions，具体覆盖范围因地区而异。",
+          "en": "New Claude models will also become available in AWS Regions at launch, with geographic availability varying.",
+          "tweet_id": "2128280617129275698",
+          "url": "https://x.com/claudeai/status/2128280617129275698"
+        }
+      ],
+      "summary_en": "Claude can run in organizations' data centers through AWS AI Factories",
+      "summary_zh": "Claude 可通过 AWS AI Factories 部署到企业自有数据中心",
+      "slang": [
+        {
+          "term": "on premises",
+          "definition_en": "Running software in an organization's own facilities.",
+          "definition_zh": "在企业自有设施内部运行软件。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "on premises",
+          "ipa": "",
+          "definition_zh": "在机构自己的场地或数据中心内部署和运行系统。",
+          "example_zh": "这里指符合条件的机构可以在自己的数据中心运行 Claude，让提示词和输出都留在本地，同时由 AWS 搭建并运维基础设施。"
+        },
+        {
+          "phrase": "AWS Regions",
+          "ipa": "",
+          "definition_zh": "AWS 云服务的地理部署区域，每个区域包含多个可用区。",
+          "example_zh": "推文用 AWS Regions 说明新模型的上线安排，用户何时能用到某个模型，取决于它何时在相应区域推出。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2128280613883162826",
+          "text": "Claude is now available on premises through AWS AI Factories in approved geographies.\n\nOrganizations can run Claude in their own data centers, so prompts and outputs stay in their data centers. AWS builds and runs the infrastructure. https://t.co/kIU2FmeAFt",
+          "url": "https://x.com/claudeai/status/2128280613883162826",
+          "likes": 5000,
+          "summary_en": null
+        },
+        {
+          "id": "2128148913991397700",
+          "text": "A look inside Sydney’s @garvaninstitute, where scientists are working with Claude to understand what causes disease and develop new medicines. https://t.co/ppSuzR7DvZ",
+          "url": "https://x.com/claudeai/status/2128148913991397700",
+          "likes": 4191,
+          "summary_en": null
+        },
+        {
+          "id": "2128280617129275698",
+          "text": "New Claude models will be available as they launch in AWS Regions, with availability varying by geography.\n\nRead more: https://t.co/HA1UdeTXOa",
+          "url": "https://x.com/claudeai/status/2128280617129275698",
+          "likes": 217,
+          "summary_en": null
+        }
+      ]
+    }
+  ],
+  "podcasts": [
+    {
+      "name": "Latent Space",
+      "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+      "url": "https://www.youtube.com/watch?v=lOqm7UGEbwo",
+      "summary_en": "Biological disease is more complex than a single lab model can capture. Choosing a useful model for research may be the central challenge.",
+      "summary_zh": "疾病的复杂性难以由单一实验模型概括；为生物研究选对模型，可能是最关键的难题。"
+    }
+  ],
+  "blogs": [],
+  "vocab": [
+    {
+      "word": "hand off",
+      "ipa": "/hænd ˈɔf/",
+      "pos": "phrasal verb",
+      "definition_en": "To give someone else responsibility for a task you have been handling.",
+      "definition_zh": "把手头的任务交接给别人，或交给工具接着处理。",
+      "synonyms": [
+        "pass on",
+        "turn over",
+        "delegate"
+      ],
+      "example_en": "I handed the scheduling task off to my assistant so I could focus on the interview.",
+      "example_zh": "我把安排时间的事交给助理，好专心准备采访。"
+    },
+    {
+      "word": "visionary",
+      "ipa": "/ˈvɪʒəˌnɛri/",
+      "pos": "noun",
+      "definition_en": "Someone who can imagine a different future and see possibilities that others overlook.",
+      "definition_zh": "有远见的人，能设想不同的未来，看到别人忽略的可能性。",
+      "synonyms": [
+        "forward thinker",
+        "futurist"
+      ],
+      "example_en": "Her colleagues called her a visionary because she saw a use for the technology years before anyone else did.",
+      "example_zh": "同事们称她为有远见的人，因为她比别人早好几年就看到了这项技术的用途。"
+    },
+    {
+      "word": "abundance",
+      "ipa": "/əˈbʌndəns/",
+      "pos": "noun",
+      "definition_en": "A supply of something that is more than enough to meet a need.",
+      "definition_zh": "充裕，丰足；指某种资源足以满足需求且有富余。",
+      "synonyms": [
+        "plenty",
+        "ample supply"
+      ],
+      "example_en": "An abundance of computing power made it cheap to try several designs.",
+      "example_zh": "算力充裕，让团队可以用很低的成本尝试好几种设计。"
+    },
+    {
+      "word": "harness",
+      "ipa": "/ˈhɑrnəs/",
+      "pos": "verb",
+      "definition_en": "To put an existing source of energy, ability, or influence to use for a particular purpose.",
+      "definition_zh": "利用已有的能量、能力或影响力来达到某个目的。",
+      "synonyms": [
+        "channel",
+        "put to use"
+      ],
+      "example_en": "The prize harnesses competition between labs to reward safer designs.",
+      "example_zh": "这项奖通过奖励更安全的设计，把实验室之间的竞争引向了安全研发。"
+    },
+    {
+      "word": "classifier",
+      "ipa": "/ˈklæsəˌfaɪər/",
+      "pos": "noun",
+      "definition_en": "A model or rule that assigns an input to one or more categories.",
+      "definition_zh": "分类器，根据输入的特征为其分配一个或多个类别的模型或规则。",
+      "synonyms": [
+        "classification model",
+        "categorizer"
+      ],
+      "example_en": "The classifier labeled the request as a billing question and sent it to the right team.",
+      "example_zh": "分类器把这条请求标记为账单问题，并转给了相应的团队。"
+    },
+    {
+      "word": "deployment",
+      "ipa": "/dɪˈplɔɪmənt/",
+      "pos": "noun",
+      "definition_en": "The process of putting a system into an environment where it can be used.",
+      "definition_zh": "部署，把系统放到目标环境中，使其能够实际运行和使用。",
+      "synonyms": [
+        "rollout",
+        "putting into service"
+      ],
+      "example_en": "The model passed its tests, but public deployment had to wait until the servers were ready.",
+      "example_zh": "模型通过了测试，但还得等服务器准备就绪，才能部署并向公众开放。"
+    },
+    {
+      "word": "performant",
+      "ipa": "/pərˈfɔrmənt/",
+      "pos": "adj",
+      "definition_en": "Fast or efficient under the conditions in which a system is expected to run.",
+      "definition_zh": "性能好的；在软件工程中，常指系统在预期负载下运行得快或资源利用效率高。",
+      "synonyms": [
+        "efficient",
+        "high-performing"
+      ],
+      "example_en": "The new route handler stayed performant even when thousands of requests arrived at once.",
+      "example_zh": "即使同时收到数千个请求，新的路由处理程序也能保持良好的性能。"
+    }
+  ],
+  "quote": {
+    "text_en": "Build the tool you wish you had, then ask who else could use it.",
+    "text_zh": "先做出你自己想用的工具，再想想它还能帮到谁。",
+    "author": "Original"
+  },
+  "slang_glossary": [
+    {
+      "term": "Torment Nexus",
+      "definition_en": "A meme about people building the very technology that a fictional cautionary tale warned them against.",
+      "definition_zh": "一个讽刺梗，指人们看完警示性的科幻故事，竟把故事告诫大家别造的东西造了出来。"
+    },
+    {
+      "term": "CEO",
+      "definition_en": "Chief executive officer, the executive responsible for running an organization.",
+      "definition_zh": "首席执行官，负责组织整体经营管理的最高行政主管。"
+    },
+    {
+      "term": "Q&A machine",
+      "definition_en": "Short for question-and-answer machine. Here it describes using an AI mainly to answer individual questions.",
+      "definition_zh": "字面是「问答机器」，这里形容把 AI 主要当作一问一答的工具来用。"
+    },
+    {
+      "term": "hand off",
+      "definition_en": "To pass responsibility for a task to another person or system.",
+      "definition_zh": "把任务交给另一个人或系统接手。"
+    },
+    {
+      "term": "in the background",
+      "definition_en": "Continuing to work while the user does something else.",
+      "definition_zh": "在后台运行，用户可以同时去做别的事。"
+    },
+    {
+      "term": "stay tuned",
+      "definition_en": "A casual invitation to watch for more news or updates.",
+      "definition_zh": "敬请期待，留意后续消息。"
+    },
+    {
+      "term": "dots",
+      "definition_en": "Informal shorthand for something users have gained access to. The excerpt does not identify the feature.",
+      "definition_zh": "发帖者用「dots」简称用户新获得的某项功能，节选未说明它具体指什么。"
+    },
+    {
+      "term": "Plus users",
+      "definition_en": "People subscribed to a product tier called Plus.",
+      "definition_zh": "订阅了名为 Plus 的套餐的用户。"
+    },
+    {
+      "term": "don't mess around",
+      "definition_en": "To take something seriously or tackle it with determination. Here it playfully emphasizes how demanding the math problem is.",
+      "definition_zh": "来真的，毫不含糊；这里用调侃的语气说这道数学题很有难度。"
+    },
+    {
+      "term": "RSI",
+      "definition_en": "Recursive self-improvement. In AI, this is the idea that a system can help improve itself and then use its increased capabilities to make further improvements.",
+      "definition_zh": "递归式自我改进，指 AI 参与改进自身，再利用提升后的能力推动下一轮改进。"
+    },
+    {
+      "term": "RSI pacing",
+      "definition_en": "Managing how quickly successive rounds of recursive self-improvement happen.",
+      "definition_zh": "调节递归式自我改进的速度，例如控制相邻两轮改进之间的间隔。"
+    },
+    {
+      "term": "internal models",
+      "definition_en": "Models an organization uses or tests privately.",
+      "definition_zh": "机构在内部使用或测试的模型。"
+    },
+    {
+      "term": "public models",
+      "definition_en": "Models made available to outside users, for example through an app or API. Access can be paid.",
+      "definition_zh": "向外部用户开放使用的模型，例如通过应用或 API 提供，也可能收费。"
+    },
+    {
+      "term": "classifier",
+      "definition_en": "A model or rule that labels an input by category.",
+      "definition_zh": "分类器，按类别给输入打标签的模型或规则。"
+    },
+    {
+      "term": "AI safety",
+      "definition_en": "Research and practices aimed at preventing or reducing harm from AI systems.",
+      "definition_zh": "AI 安全，研究如何预防或减少 AI 系统造成的伤害，也指相应的实践。"
+    },
+    {
+      "term": "competitive dynamics",
+      "definition_en": "The ways rivals' incentives and actions influence one another.",
+      "definition_zh": "竞争态势，指竞争者的利益动机和行动如何相互影响。"
+    },
+    {
+      "term": "public deployment",
+      "definition_en": "Putting a system into service for people outside the organization to use.",
+      "definition_zh": "面向公众部署，让机构以外的用户能够实际使用系统。"
+    },
+    {
+      "term": "ship",
+      "definition_en": "Developer shorthand for releasing a feature or product to users.",
+      "definition_zh": "开发者口语，指发布产品或让功能上线。"
+    },
+    {
+      "term": "experimental support",
+      "definition_en": "A feature is available to try while its design or behavior may still change.",
+      "definition_zh": "实验性支持，表示功能已可试用，但设计或行为仍可能调整。"
+    },
+    {
+      "term": "native (Go) routes",
+      "definition_en": "In the announcement, support for using Go directly to handle requests at particular web addresses.",
+      "definition_zh": "在这条公告中，指框架支持直接用 Go 编写路由逻辑，处理发往特定网址的请求。"
+    },
+    {
+      "term": "Go",
+      "definition_en": "A compiled programming language used here to implement web routes.",
+      "definition_zh": "一种编译型编程语言，这里用于实现网页路由。"
+    },
+    {
+      "term": "Next.js",
+      "definition_en": "A React framework for building web applications, referenced by the handle @nextjs.",
+      "definition_zh": "用于构建 Web 应用的 React 框架，文中的账号名是 @nextjs。"
+    },
+    {
+      "term": "performant",
+      "definition_en": "Engineering shorthand for fast or efficient in operation.",
+      "definition_zh": "工程领域常用的形容词，表示运行速度快或效率高。"
+    },
+    {
+      "term": "compiler",
+      "definition_en": "Software that translates code from one representation into another so it can be run or processed further.",
+      "definition_zh": "编译器，将代码转换为另一种形式，以便执行或进一步处理。"
+    },
+    {
+      "term": "AI Gateway",
+      "definition_en": "A single access point through which an application can send requests to different AI models or providers.",
+      "definition_zh": "AI 网关，应用可以通过这个统一入口向不同模型或服务商发送请求。"
+    },
+    {
+      "term": "MCP",
+      "definition_en": "Model Context Protocol, a standard for connecting AI applications to external tools and data.",
+      "definition_zh": "模型上下文协议，用于将 AI 应用连接到外部工具和数据的标准。"
+    },
+    {
+      "term": "MCP tools",
+      "definition_en": "Operations that a server exposes through MCP so a connected application can call them.",
+      "definition_zh": "服务器通过 MCP 提供的可调用操作，连接到服务器的应用可以执行这些操作。"
+    },
+    {
+      "term": "Vercel MCP",
+      "definition_en": "Vercel's MCP integration, through which connected applications can call tools such as the AI Gateway tools mentioned here.",
+      "definition_zh": "Vercel 提供的 MCP 集成，连接它的应用可以调用文中提到的 AI Gateway 等工具。"
+    },
+    {
+      "term": "generate_ai_gateway_text",
+      "definition_en": "The tool name shown for generating text through AI Gateway.",
+      "definition_zh": "文中列出的工具名，表示通过 AI Gateway 生成文本。"
+    },
+    {
+      "term": "traces",
+      "definition_en": "Records that let a developer follow the steps of one request or agent run, such as model calls and tool use.",
+      "definition_zh": "执行轨迹，把一次请求或智能体运行中的步骤串起来，例如调用了哪些模型和工具。"
+    },
+    {
+      "term": "code harness",
+      "definition_en": "Supporting software that sets up, runs, and observes code, a test, or a coding agent.",
+      "definition_zh": "配套程序，用于准备运行环境、执行代码或测试，以及观察代码或编程智能体的运行情况。"
+    },
+    {
+      "term": "frontier models",
+      "definition_en": "AI models near the leading edge of current capabilities.",
+      "definition_zh": "前沿模型，指能力接近当时领先水平的 AI 模型。"
+    },
+    {
+      "term": "alpha",
+      "definition_en": "In software, an early version for testing. In tech and investing slang, valuable information that can give someone an edge. The intended sense is unclear from the excerpt.",
+      "definition_zh": "在软件开发中指早期测试版；在科技圈和投资圈的口语中也指能带来优势的信息。节选不足以确定这里是哪种用法。"
+    },
+    {
+      "term": "e/acc",
+      "definition_en": "Short for effective accelerationism, a movement advocating rapid technological progress, especially in AI.",
+      "definition_zh": "「有效加速主义」的缩写，指主张加快技术进步、尤其是 AI 发展的思潮。"
+    },
+    {
+      "term": "nature is healing",
+      "definition_en": "A meme used to greet the return of something familiar, often jokingly treating an ordinary sight as a sign of recovery.",
+      "definition_zh": "字面是「大自然正在复苏」，常用来打趣地说某个熟悉的现象又回来了。"
+    },
+    {
+      "term": "skeuomorphic",
+      "definition_en": "Describing a digital design that imitates features of a familiar physical object, such as a notes app that looks like a spiral notebook.",
+      "definition_zh": "拟物化的，指数字设计模仿现实物品的特征，例如把笔记应用做成线圈本的样子。"
+    },
+    {
+      "term": "on premises",
+      "definition_en": "Running on infrastructure at an organization's own site. Before a noun, the usual form is on-premises, as in on-premises software.",
+      "definition_zh": "在机构自己的场地和基础设施上运行。放在名词前作定语时通常写作「on-premises」，例如「on-premises software」指本地部署的软件。"
+    }
+  ],
+  "stats": {
+    "builders": 15,
+    "podcasts": 1,
+    "blogs": 0,
+    "totalTweets": 26,
+    "feedGeneratedAt": "2026-12-03T06:41:17.053Z"
+  }
+}
