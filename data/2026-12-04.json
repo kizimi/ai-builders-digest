@@ -1,0 +1,1097 @@
+{
+  "date": "2026-12-04",
+  "builders": [
+    {
+      "name": "Swyx",
+      "handle": "swyx",
+      "kind": "opinion",
+      "headline_zh": "团队里的 AI bot 开始跨人协作完成 PR",
+      "headline_en": "Team bots are starting to collaborate on pull requests",
+      "points": [
+        {
+          "zh": "Lauren 和 Matt 演示让同事的 bot 在 Slack 里协商需求，再提交 PR（代码修改请求）。他们也提醒：一个月提交 1.1 万个 PR，不等于推出 1.1 万项新功能。",
+          "en": "Lauren and Matt showed coworkers' bots coordinating in Slack and returning with a pull request. They cautioned that 11,000 PRs in a month did not mean 11,000 new features.",
+          "tweet_id": "2128724609763877013",
+          "url": "https://x.com/swyx/status/2128724609763877013"
+        },
+        {
+          "zh": "Latent Space 正招聘全职记者、制作人和研究员，报道初创公司、企业应用及模型与产品评测。",
+          "en": "Latent Space is hiring full-time reporters, producers, and researchers to cover startups, enterprise AI, and model and product reviews.",
+          "tweet_id": "2128659841426325550",
+          "url": "https://x.com/swyx/status/2128659841426325550"
+        }
+      ],
+      "summary_en": "Team bots are starting to collaborate on pull requests",
+      "summary_zh": "团队里的 AI bot 开始跨人协作完成 PR",
+      "slang": [
+        {
+          "term": "bot",
+          "definition_en": "An automated software agent that can act in team workflows.",
+          "definition_zh": "能参与团队工作流程的自动化软件代理。"
+        },
+        {
+          "term": "PR",
+          "definition_en": "Pull request, a proposed code change for review.",
+          "definition_zh": "代码修改请求，供团队审核。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "PR",
+          "ipa": "/ˌpiːˈɑr/",
+          "definition_zh": "PR 是 pull request 的缩写，指提交代码改动、请协作者审查并合并的请求。",
+          "example_zh": "Lauren 让自己的机器人去 Slack 找同事的机器人商量该改什么，谈妥后带回一个可供团队审查的 PR。"
+        },
+        {
+          "phrase": "agents",
+          "ipa": "/ˈeɪdʒənts/",
+          "definition_zh": "在 AI 语境中，agents 指能围绕目标采取行动、调用工具并执行多步任务的智能体。",
+          "example_zh": "节目讨论为什么智能体开始以聊天机器人的形式出现在 Slack 里，让同事可以直接在对话中给它们派活。"
+        },
+        {
+          "phrase": "shipped",
+          "ipa": "/ʃɪpt/",
+          "definition_zh": "在软件团队里，shipped 表示某项功能或改动已经随产品发布。",
+          "example_zh": "节目小标题「What shipped in Grok Bot 1.0」问的是这个版本实际发布了哪些功能。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2128724609763877013",
+          "text": "🆕 Deep Dive on Grok Bot 1.0\n\n@poteto tells her bot to go talk to a coworker’s bot in Slack, figure out the change, and come back with a PR.\n\nWe got Lauren and @mattyp at AI Engineer CODE to show us what happens when everyone on the team gets a bot.\n\n02:35 Why agents are showing up as bots\n04:10 Jira from Atlassian\n07:22 What happens when the whole team has bots in Slack\n09:05 Onboarding at Cursor without having to Slack your manager\n09:38 What part of your job would you hire a bot for?\n09:49 Turning feedback on X into work for a bot\n11:36 What shipped in Grok Bot 1.0\n12:37 The bot catches a performance idea Lauren missed in a meeting\n13:45 The bot that brought a katana to a meeting\n15:28 11,000 PRs in a month, and maybe fewer than 20% were new features\n17:24 Lauren’s one-sentence “In Your Own Words” skill\n24:13 Turn past sessions into skills\n26:58 How to grade the same skill across models\n31:44 What the harness still has to do\n34:24 Two coworkers’ bots figure out a PR together\n44:00 Why the bot gets its own VM\n51:38 Why Matt’s walking demos beat more polished videos\n58:05 Why the rewrite gets credit for what the team learned\n1:01:19 How feedback gets straight to the engineers",
+          "url": "https://x.com/swyx/status/2128724609763877013",
+          "likes": 123,
+          "summary_en": "With Grok Bot 1.0, an engineer can ask their Slack bot to consult a coworker’s bot, work out a code change, and return with a pull request. Teams can also turn past sessions into reusable skills and test them across models."
+        },
+        {
+          "id": "2128659841426325550",
+          "text": "not true! we (mainly @ricmac at @latentspacepod) are hiring fulltime reporters, producers and researchers for covering 1) startups, 2) enterprise, and 3) model/product reviews\n\nhttps://t.co/PmtIXEaQU2\n\nfull plan coming but we need talented writers! SF preferred, US remote ok https://t.co/VSVyZLCNeb https://t.co/YsRZpOIfaQ",
+          "url": "https://x.com/swyx/status/2128659841426325550",
+          "likes": 29,
+          "summary_en": null
+        },
+        {
+          "id": "2128728823843958893",
+          "text": "@poteto @mattyp https://t.co/iV39khWbJy",
+          "url": "https://x.com/swyx/status/2128728823843958893",
+          "likes": 4,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "kind": "chatter",
+      "headline_zh": "称自己的 dot 已完成重置",
+      "headline_en": "Says their dot has finished resetting",
+      "points": [
+        {
+          "zh": "发帖称自己的 dot 确认重置已完成。",
+          "en": "Said their dot confirmed that its reset was complete.",
+          "tweet_id": "2128395632465576043",
+          "url": "https://x.com/thsottiaux/status/2128395632465576043"
+        }
+      ],
+      "summary_en": "Says their dot has finished resetting",
+      "summary_zh": "称自己的 dot 已完成重置",
+      "slang": [],
+      "keywords": [],
+      "tweets": [
+        {
+          "id": "2128395632465576043",
+          "text": "My dot just confirmed that the reset is done",
+          "url": "https://x.com/thsottiaux/status/2128395632465576043",
+          "likes": 10642,
+          "summary_en": null
+        },
+        {
+          "id": "2128718792188703039",
+          "text": "Actually, make it $1M. See you there. https://t.co/wl6cKHPpD4",
+          "url": "https://x.com/thsottiaux/status/2128718792188703039",
+          "likes": 1087,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "kind": "opinion",
+      "headline_zh": "AI 代人读内容，创作者更需要提供情感连接",
+      "headline_en": "As AI reads for people, creators need to offer human connection",
+      "points": [
+        {
+          "zh": "他认为创作者如今同时面对读者和 AI 代理：前者想快速抓重点，后者能消化长文。若代理代读内容，订阅和广告的价值也会受冲击，个人观点与情感共鸣因而更重要。",
+          "en": "He argues creators now serve both people seeking quick takeaways and agents able to read long works. As agents summarize content, subscriptions and ads may weaken, making personal perspective and emotional connection more valuable.",
+          "tweet_id": "2128547882261532843",
+          "url": "https://x.com/petergyang/status/2128547882261532843"
+        },
+        {
+          "zh": "他注意到，在 Ramp 的增长榜单上，OpenAI 比 Anthropic 低 12 位。",
+          "en": "He noted that OpenAI ranked 12 places below Anthropic for growth on Ramp's list.",
+          "tweet_id": "2128634684859097546",
+          "url": "https://x.com/petergyang/status/2128634684859097546"
+        }
+      ],
+      "summary_en": "As AI reads for people, creators need to offer human connection",
+      "summary_zh": "AI 代人读内容，创作者更需要提供情感连接",
+      "slang": [
+        {
+          "term": "AI slop",
+          "definition_en": "Low-quality, mass-produced AI content.",
+          "definition_zh": "批量生成的低质 AI 内容。"
+        },
+        {
+          "term": "TL;DR",
+          "definition_en": "A short summary of a longer piece.",
+          "definition_zh": "长内容的简短摘要。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "AI slop",
+          "ipa": "",
+          "definition_zh": "这是对粗制滥造、往往批量生成的 AI 内容的贬称。",
+          "example_zh": "他把看到的内容比作 YouTube 推给孩子的劣质 AI 短视频，调侃这次换成了给成年人看的版本。"
+        },
+        {
+          "phrase": "TL;DR",
+          "ipa": "/ˌtiː ɛl diː ˈɑr/",
+          "definition_zh": "它源自「too long; didn’t read」，在这里作名词，指长文的极简摘要。",
+          "example_zh": "他说人类读者想看几句话就能读完的要点，而 AI 智能体乐于读上一百多页，这给创作者提出了两种不同的写作需求。"
+        },
+        {
+          "phrase": "churn",
+          "ipa": "/tʃɝn/",
+          "definition_zh": "在订阅业务中，churn 指现有客户取消订阅或到期不再续费。",
+          "example_zh": "他谈到付费通讯的增长上限时指出，即使能吸引新订户，也得持续弥补老订户流失带来的缺口。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2128651430152335718",
+          "text": "This is basically like the AI slop shorts @YouTube shows my kids except for adults.\n\nBoth are very bad. https://t.co/0u3G84EQpQ",
+          "url": "https://x.com/petergyang/status/2128651430152335718",
+          "likes": 57,
+          "summary_en": null
+        },
+        {
+          "id": "2128634684859097546",
+          "text": "The most surprising thing about @tryramp's list to me is that OpenAI is 12 spaces behind Anthropic on growth https://t.co/DFNZg2H8O2 https://t.co/k0Yq7C0jpy",
+          "url": "https://x.com/petergyang/status/2128634684859097546",
+          "likes": 29,
+          "summary_en": null
+        },
+        {
+          "id": "2128547882261532843",
+          "text": "I don’t think it’s an exaggeration to say that I now consume most content online through an AI chat thread.\n\nI wrote an essay on how AI is disrupting media (just like how it's disrupting software) and what creators can do about it. Some takeaways:\n\n1. Creators now need to make content for two users: The person and the AI agent. These users have fundamentally different needs. People want the TL;DR, while agents will happily read 100+ pages.\n\n2. Paywalling content has a ceiling. From my own experience and conversations with top newsletter writers, paid subscriptions have a churn problem. Subscribers are more likely to pay for perks & community than to read the rest of a post.\n\n3. Agents are coming for ads and sponsorships too. The entire digital media industry depends on people seeing the ads themselves, but people will rely more and more on agents to summarize newsletters, podcasts, and more. I don’t think anyone has figured out how to monetize this agent traffic well.\n\n4. So what can creators do about all this? My friend @ElenaVerna made a great point: Content should move up Maslow’s hierarchy of needs from basic utility to emotions and belonging. People will still want to read personal essays or opinion pieces that resonate with them or hit an emotional nerve.\n\nReal human connection will only become more valuable in a world where you’re not even sure if you’re talking to a human or an agent online.\n\n📌 Read the full essay here: https://t.co/AF0EirL1nm",
+          "url": "https://x.com/petergyang/status/2128547882261532843",
+          "likes": 17,
+          "summary_en": "Creators now serve readers who want a quick takeaway and AI agents that can digest the full source, often without showing readers the ads. As summaries erode the value of paywalled information, personal essays, member perks, and community give people reasons to subscribe."
+        }
+      ]
+    },
+    {
+      "name": "Nan Yu",
+      "handle": "thenanyu",
+      "kind": "chatter",
+      "headline_zh": "开玩笑说 Claude 又跟自己学了一招",
+      "headline_en": "Jokes that Claude learned from them again",
+      "points": [
+        {
+          "zh": "打趣称 Claude 又从自己这里学到了东西。",
+          "en": "Joked that Claude had learned something from them again.",
+          "tweet_id": "2128665631012872646",
+          "url": "https://x.com/thenanyu/status/2128665631012872646"
+        }
+      ],
+      "summary_en": "Jokes that Claude learned from them again",
+      "summary_zh": "开玩笑说 Claude 又跟自己学了一招",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "3-timer",
+          "ipa": "",
+          "definition_zh": "这是口语写法，指已经参加或经历同一件事三次的人。",
+          "example_zh": "作者用「3-timer here」回应别人，相当于说「我都三回了」。推文本身没说明具体是哪件事。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2128621372033339544",
+          "text": "uh-oh https://t.co/XsmbYQT0Tt",
+          "url": "https://x.com/thenanyu/status/2128621372033339544",
+          "likes": 170,
+          "summary_en": null
+        },
+        {
+          "id": "2128662615358611567",
+          "text": "3-timer here https://t.co/zy959i2ftp",
+          "url": "https://x.com/thenanyu/status/2128662615358611567",
+          "likes": 57,
+          "summary_en": null
+        },
+        {
+          "id": "2128665631012872646",
+          "text": "Once again Claude learned it from me https://t.co/XTpi9cFHtd",
+          "url": "https://x.com/thenanyu/status/2128665631012872646",
+          "likes": 9,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Google Labs",
+      "handle": "GoogleLabs",
+      "kind": "launch",
+      "headline_zh": "Google Labs 推出游戏创作实验工具 Pillowfort",
+      "headline_en": "Google Labs launches experimental game maker Pillowfort",
+      "points": [
+        {
+          "zh": "Pillowfort 可把文字想法或手绘草图变成可玩、可改编的 2D 和 3D 游戏，创作者能逐步手动调整。已向支持地区的 18 岁以上用户开放。",
+          "en": "Pillowfort turns ideas or sketches into playable, remixable 2D and 3D games while giving makers hands-on control. It is available to adults in supported countries.",
+          "tweet_id": "2128554301614420249",
+          "url": "https://x.com/GoogleLabs/status/2128554301614420249"
+        },
+        {
+          "zh": "Google Labs 为试用者重置了 Pillowfort 点数，方便继续制作和修改游戏。",
+          "en": "Google Labs reset testers' Pillowfort credits so they could keep building and iterating.",
+          "tweet_id": "2128643929201586491",
+          "url": "https://x.com/GoogleLabs/status/2128643929201586491"
+        }
+      ],
+      "summary_en": "Google Labs launches experimental game maker Pillowfort",
+      "summary_zh": "Google Labs 推出游戏创作实验工具 Pillowfort",
+      "slang": [
+        {
+          "term": "remixable",
+          "definition_en": "Able to be adapted into a new version.",
+          "definition_zh": "可在原作基础上修改再创作。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "playtest",
+          "ipa": "/ˈpleɪtɛst/",
+          "definition_zh": "指通过实际试玩来检验游戏的玩法、难度或体验。",
+          "example_zh": "团队请大家贴出用 Pillowfort 做的游戏链接，并表示会尽量多试玩几款。"
+        },
+        {
+          "phrase": "remixable",
+          "ipa": "/ˌriːˈmɪksəbəl/",
+          "definition_zh": "形容作品可以在已有版本的基础上被修改、重组或二次创作。",
+          "example_zh": "Google Labs 用它说明，用草图生成的 2D 或 3D 游戏可以接着改编，成为另一个游戏版本。"
+        },
+        {
+          "phrase": "game creation canvas",
+          "ipa": "",
+          "definition_zh": "指可直接操作和调整游戏内容的可视化创作空间。",
+          "example_zh": "团队用「canvas」介绍 Pillowfort，强调创作者可以从一个想法或一张草图起步，在制作游戏的每一步亲手调整。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2128554301614420249",
+          "text": "🚨NEW EXPERIMENT 🚨\n\nMeet Pillowfort: a new experimental game creation canvas built with and for game makers. Turn an idea or your own sketches into playable, remixable 2D & 3D games with hands-on control at every step.\n\nTry it today at https://t.co/Xqf9q3DZxM! Available for 18+ in supported countries.",
+          "url": "https://x.com/GoogleLabs/status/2128554301614420249",
+          "likes": 6321,
+          "summary_en": null
+        },
+        {
+          "id": "2128600927053758801",
+          "text": "We want to play your games! \n\nHere's your challenge: build a game around navigating the holiday chaos and drop your Pillowfort link in the replies. We'll playtest as many as we can, and shoutout some of our favorites (that may even get added to our showcase 😊)\n\nhttps://t.co/Xqf9q3DZxM",
+          "url": "https://x.com/GoogleLabs/status/2128600927053758801",
+          "likes": 395,
+          "summary_en": null
+        },
+        {
+          "id": "2128643929201586491",
+          "text": "Hi! We're so excited that you've been trying Pillowfort. To inspire you to keep tinkering, we've reset your credits so you can continue building and iterating on your games.\n\nDrop your links! We want to play tooooooo! 🥺 https://t.co/rdQR5s50mh",
+          "url": "https://x.com/GoogleLabs/status/2128643929201586491",
+          "likes": 235,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "kind": "launch",
+      "headline_zh": "Replit 托管应用默认启用后量子加密",
+      "headline_en": "Replit-hosted apps now default to post-quantum encryption",
+      "points": [
+        {
+          "zh": "Replit 托管的应用现在默认使用后量子加密，即针对未来量子计算攻击设计的加密技术。",
+          "en": "Apps hosted on Replit now use post-quantum encryption by default, designed to withstand future quantum-computing attacks.",
+          "tweet_id": "2128710373033619560",
+          "url": "https://x.com/amasad/status/2128710373033619560"
+        },
+        {
+          "zh": "他称已有用户让 Replit Agent（AI 开发代理）持续处理长达一周的项目，并将其视作团队成员。",
+          "en": "He says users are assigning week-long projects to Replit Agent and increasingly treating it like a teammate.",
+          "tweet_id": "2128602747851116555",
+          "url": "https://x.com/amasad/status/2128602747851116555"
+        }
+      ],
+      "summary_en": "Replit-hosted apps now default to post-quantum encryption",
+      "summary_zh": "Replit 托管应用默认启用后量子加密",
+      "slang": [
+        {
+          "term": "Agent",
+          "definition_en": "An AI system that carries out multistep tasks.",
+          "definition_zh": "能自主执行多步骤任务的 AI 代理。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "post-quantum encryption",
+          "ipa": "",
+          "definition_zh": "指旨在抵御未来量子计算机攻击的加密技术。",
+          "example_zh": "他宣布 Replit 托管的应用默认启用这项保护，开发者无需专门选择开启。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2128710373033619560",
+          "text": "Replit-hosted apps now come with post-quantum encryption by default. https://t.co/8tBp9gdEof",
+          "url": "https://x.com/amasad/status/2128710373033619560",
+          "likes": 319,
+          "summary_en": null
+        },
+        {
+          "id": "2128602747851116555",
+          "text": "Replit users are starting to put Agent to work on week-long projects and are seeing great success. AI now feels like a true teammate. https://t.co/C9huaq1ooe",
+          "url": "https://x.com/amasad/status/2128602747851116555",
+          "likes": 164,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "kind": "launch",
+      "headline_zh": "Vercel 测试更强证书，并开源后量子网站检测工具",
+      "headline_en": "Vercel tests stronger certificates and releases a quantum-readiness checker",
+      "points": [
+        {
+          "zh": "他开源了检测网站后量子安全准备程度的工具，并撰文分析量子计算对网站、数据、身份验证和加密货币的影响。",
+          "en": "He released an open-source checker for websites' post-quantum readiness and a guide to the implications for the web, data, authentication, and cryptocurrency.",
+          "tweet_id": "2128588951602811012",
+          "url": "https://x.com/rauchg/status/2128588951602811012"
+        },
+        {
+          "zh": "Vercel CDN 正测试 P-384（384 位椭圆曲线）证书，配合后量子流量加密；其测试网站在自家检测工具中得分 96/100。",
+          "en": "Vercel CDN is testing P-384 certificates alongside post-quantum traffic encryption. Its test site scored 96/100 on the new checker.",
+          "tweet_id": "2128619417483592118",
+          "url": "https://x.com/rauchg/status/2128619417483592118"
+        }
+      ],
+      "summary_en": "Vercel tests stronger certificates and releases a quantum-readiness checker",
+      "summary_zh": "Vercel 测试更强证书，并开源后量子网站检测工具",
+      "slang": [
+        {
+          "term": "post-quantum",
+          "definition_en": "Security designed to resist attacks from future quantum computers.",
+          "definition_zh": "旨在抵御未来量子计算机攻击的安全技术。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "P-384 certificates",
+          "ipa": "",
+          "definition_zh": "指使用 P-384 椭圆曲线公钥的数字证书，可用于验证网站身份。",
+          "example_zh": "Vercel 正在 CDN 上测试部署这类证书。作者把它列为过渡阶段的升级，并把原生抗量子证书列为后续一步。"
+        },
+        {
+          "phrase": "post-quantum traffic encryption",
+          "ipa": "",
+          "definition_zh": "指采用抗量子密钥协商机制来保护传输中数据的加密方案。",
+          "example_zh": "作者说 Vercel 把这项技术与 P-384 证书配合使用，前者保护连接中传输的数据，后者用于身份验证。"
+        },
+        {
+          "phrase": "post-quantum web readiness",
+          "ipa": "",
+          "definition_zh": "指网站现有安全配置为抵御量子计算攻击做好准备的程度。",
+          "example_zh": "他开源了一个检查工具，并用 96 分的例子说明评分含义，最后 4 分留给采用原生抗量子证书的网站。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2128588951602811012",
+          "text": "I wrote up a field guide on surviving this cryptographic \"apocalypse\", and the real impact on ① the web, ② data, ③ auth, and ④ cryptocurrencies.\n\nAlso built and open sourced https://t.co/HGcPB1iDyM to check your post-quantum web readiness. https://t.co/Iwj3TsQusf",
+          "url": "https://x.com/rauchg/status/2128588951602811012",
+          "likes": 1602,
+          "summary_en": null
+        },
+        {
+          "id": "2128619417483592118",
+          "text": "We're testing the rollout of P-384 certificates on Vercel CDN.\n\nhttps://t.co/wUkPIaYw5v now scores 96/100 on https://t.co/n9stFPWFpq, the most post-quantum-ready you can be today 😉\n\nWhat is P-384? A stronger 384-bit elliptic curve (up from P-256 and RSA-2048) that aligns with @NSACyber's interim guidance. Paired with our post-quantum traffic encryption (𝚇𝟸𝟻𝟻𝟷𝟿𝙼𝙻𝙺𝙴𝙼𝟽𝟼𝟾), it's the strongest TLS setup you can ship on the open web today.\n\nThe last 4 points are reserved for native post-quantum certificates (like Merkle Tree Certificates), which browsers and CAs are targeting for 2027.\n\nPS: if you want to enroll in this experiment and help us with feedback, reply on this post and I'll reach out on X dms.",
+          "url": "https://x.com/rauchg/status/2128619417483592118",
+          "likes": 610,
+          "summary_en": "Vercel is testing P-384 certificates on its CDN alongside its existing hybrid post-quantum key exchange. P-384 strengthens classical authentication while browsers and certificate authorities target 2027 for native post-quantum certificates."
+        }
+      ]
+    },
+    {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "kind": "opinion",
+      "headline_zh": "Box 正加快转向后量子安全",
+      "headline_en": "Box is accelerating its shift to post-quantum security",
+      "points": [
+        {
+          "zh": "Box 正加快部署后量子安全技术，但相关工作仍在推进中。",
+          "en": "Box is accelerating its move to post-quantum security, with more work still ahead.",
+          "tweet_id": "2128654817367363949",
+          "url": "https://x.com/levie/status/2128654817367363949"
+        },
+        {
+          "zh": "他认为企业应把后量子安全视为即将到来的重大议题，现在就开始迁移。",
+          "en": "He argues enterprises should treat post-quantum security as an imminent major issue and start migrating.",
+          "tweet_id": "2128393047834816869",
+          "url": "https://x.com/levie/status/2128393047834816869"
+        }
+      ],
+      "summary_en": "Box is accelerating its shift to post-quantum security",
+      "summary_zh": "Box 正加快转向后量子安全",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "post-quantum security",
+          "ipa": "",
+          "definition_zh": "指为抵御量子计算可能带来的攻击而设计的安全措施，尤其涉及密码系统。",
+          "example_zh": "Levie 说 Box 正在加快向抗量子安全体系迁移，同时强调还有大量工作要做。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2128393047834816869",
+          "text": "Every enterprise should assume this is about to be a very big deal. Time to move to post-quantum. https://t.co/ZL37o1MY9G",
+          "url": "https://x.com/levie/status/2128393047834816869",
+          "likes": 208,
+          "summary_en": null
+        },
+        {
+          "id": "2128654817367363949",
+          "text": "Lots of work still left to do, but we’re accelerating our move to post-quantum security at Box. https://t.co/xniZZIDBw2",
+          "url": "https://x.com/levie/status/2128654817367363949",
+          "likes": 76,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "kind": "opinion",
+      "headline_zh": "Garry Tan 称 YC Demo Day 是种子轮融资利器",
+      "headline_en": "Garry Tan calls YC Demo Day a powerful seed-funding route",
+      "points": [
+        {
+          "zh": "他认为 YC Demo Day（创业公司展示活动）是初创公司募集种子轮资金的强力渠道。",
+          "en": "He argues YC Demo Day is an especially powerful way for a startup to raise a seed round.",
+          "tweet_id": "2128558708741525776",
+          "url": "https://x.com/garrytan/status/2128558708741525776"
+        }
+      ],
+      "summary_en": "Garry Tan calls YC Demo Day a powerful seed-funding route",
+      "summary_zh": "Garry Tan 称 YC Demo Day 是种子轮融资利器",
+      "slang": [
+        {
+          "term": "seed round",
+          "definition_en": "An early stage of startup fundraising.",
+          "definition_zh": "初创公司早期融资轮次。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "raise your seed round",
+          "ipa": "",
+          "definition_zh": "指创业公司向投资人筹集种子轮资金。",
+          "example_zh": "Garry Tan 认为，对正在筹种子轮的创始人来说，参加 YC Demo Day 是特别有力的融资途径。"
+        },
+        {
+          "phrase": "Demo Day",
+          "ipa": "",
+          "definition_zh": "在创业加速器语境中，指一批初创公司集中向投资人展示业务的路演日。",
+          "example_zh": "他提到 YC Demo Day 上有许多类似故事，借此说明这场活动能为创始人创造融资机会。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2128571248452260234",
+          "text": "This is Jackie Fielder’s fault https://t.co/kvty3h6GJ0",
+          "url": "https://x.com/garrytan/status/2128571248452260234",
+          "likes": 212,
+          "summary_en": null
+        },
+        {
+          "id": "2128558708741525776",
+          "text": "Many such stories at YC Demo Day\n\nThere is no more powerful way to raise your seed round than this https://t.co/2UsqUkwAqw",
+          "url": "https://x.com/garrytan/status/2128558708741525776",
+          "likes": 134,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Matt Turck",
+      "handle": "mattturck",
+      "kind": "chatter",
+      "headline_zh": "与 Nathan Lambert 讨论开放模型的前景",
+      "headline_en": "Discusses the outlook for open models with Nathan Lambert",
+      "points": [
+        {
+          "zh": "访谈涉及 Google 的 AI 进展、美国与中国的开放模型、训练后的模型定制，以及 AI 下一步可能自动化的工作。",
+          "en": "The conversation covers Google's AI progress, open models in the US and China, model customization after training, and what AI might automate next.",
+          "tweet_id": "2128599927366300118",
+          "url": "https://x.com/mattturck/status/2128599927366300118"
+        }
+      ],
+      "summary_en": "Discusses the outlook for open models with Nathan Lambert",
+      "summary_zh": "与 Nathan Lambert 讨论开放模型的前景",
+      "slang": [
+        {
+          "term": "post-training",
+          "definition_en": "Work that adapts or improves a model after its initial training.",
+          "definition_zh": "模型完成初始训练后的调整与改进。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "readable chain of thought",
+          "ipa": "",
+          "definition_zh": "指以人能读懂的文字呈现的模型中间推理步骤。",
+          "example_zh": "访谈把「为什么可读的推理过程正在消失」列为议题，关注人们还能从模型输出中看到哪些中间步骤。"
+        },
+        {
+          "phrase": "pacing the frontier",
+          "ipa": "",
+          "definition_zh": "在 AI 语境中，指把握最前沿模型能力向前推进的节奏。",
+          "example_zh": "节目用这句话概括 Dario 新文章的议题，焦点在于顶尖 AI 研发该以多快的速度推进。"
+        },
+        {
+          "phrase": "software-only singularity",
+          "ipa": "",
+          "definition_zh": "指仅靠软件层面的自我改进就能触发智能爆发的设想。",
+          "example_zh": "主持人把它列为访谈议题，讨论 Nathan Lambert 为什么怀疑仅凭软件进步就能达到这种技术奇点。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2128599927366300118",
+          "text": "Google's Comeback, US vs. China & What Happens Next in AI: My conversation with @natolambert \n\n0:00 Cold open & Intro\n0:53 Neon and Google's comeback\n4:36 What makes an AI research lab culture win\n7:28 Anthropic's culture and its safety blind spots\n9:47 Dario's new essay on pacing the frontier\n11:47 Should labs keep their best models internal?\n13:22 Why readable chain of thought is going away\n16:28 After coding: what AI automates next, and when\n20:45 Why he doubts a software-only singularity\n25:44 Leaving the Allen Institute to start Trillium\n28:57 Why Trillium is a nonprofit, not a startup\n31:25 What open post-training research really costs\n34:07 Post-post-training: customizing open models\n36:26 Can a custom open model keep up with the frontier?\n40:19 If open models aren't cheaper, why use them\n43:26 How open model labs can actually make money\n45:25 What Jensen Huang's return means for open AI\n46:49 Thinking Machines and the state of US open models\n47:42 New US compute rules and China's open labs\n51:00 American AI, Chinese Roots? Who is distilling whom\n55:49 Washington's push to label Chinese AI models\n58:25 Privacy and ownership: the case for open models\n59:46 Open models and cyberattacks: how big is the risk?\n1:03:19 The most exciting open problems in post-training\n1:07:38 Prediction: a biology breakthrough in 2027",
+          "url": "https://x.com/mattturck/status/2128599927366300118",
+          "likes": 16,
+          "summary_en": "The conversation explores Google’s AI comeback and competition between US and Chinese labs, including how compute rules affect open models. It also examines what open-model post-training costs and why privacy, ownership, and customization can matter even when open models cost as much as frontier alternatives."
+        },
+        {
+          "id": "2128557656373895236",
+          "text": "Some quick toughts on Pangram &amp; the investment:\n\nhttps://t.co/1XpYupDCzl",
+          "url": "https://x.com/mattturck/status/2128557656373895236",
+          "likes": 4,
+          "summary_en": null
+        },
+        {
+          "id": "2128599929207570455",
+          "text": "This conversation with the always excellent @natolambert is also available on Spotify, Apple Podcasts and here on YouTube (like &amp; subscribe!)\n\nhttps://t.co/MAZDLsCz10",
+          "url": "https://x.com/mattturck/status/2128599929207570455",
+          "likes": 2,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "kind": "opinion",
+      "headline_zh": "创业公司不能把签约收入当成到账现金",
+      "headline_en": "Startups should not confuse contracted revenue with cash received",
+      "points": [
+        {
+          "zh": "他举例批评一些创始人把合同金额计入 ARR（年度经常性收入），或据此高估现金可支撑的月份；声称盈利时，又剔除了实际发生的开支。投资人应核对到账收入、现金消耗和合同条件。",
+          "en": "He describes founders counting contracts toward annual recurring revenue or runway before cash arrives, and claiming profitability after excluding real costs. Investors should check cash receipts, burn, and contract terms.",
+          "tweet_id": "2128534336895111609",
+          "url": "https://x.com/nikunj/status/2128534336895111609"
+        },
+        {
+          "zh": "他称 Ramp 的数据表明，使用 Ramp 的企业中约 4% 使用 Railway，并希望明年提高这一比例。",
+          "en": "He says Ramp's figures suggest about 4% of businesses using Ramp also use Railway, and hopes to increase that share next year.",
+          "tweet_id": "2128648091540865518",
+          "url": "https://x.com/nikunj/status/2128648091540865518"
+        }
+      ],
+      "summary_en": "Startups should not confuse contracted revenue with cash received",
+      "summary_zh": "创业公司不能把签约收入当成到账现金",
+      "slang": [
+        {
+          "term": "ARR",
+          "definition_en": "Annual recurring revenue, an annualized measure of repeat revenue.",
+          "definition_zh": "年度经常性收入，将重复收入按年计算的指标。"
+        },
+        {
+          "term": "runway",
+          "definition_en": "How long a company can operate before its cash runs out.",
+          "definition_zh": "按当前资金和支出还能运营多久。"
+        },
+        {
+          "term": "burn",
+          "definition_en": "The rate at which a company spends its cash.",
+          "definition_zh": "公司消耗现金的速度。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "ARR",
+          "ipa": "/ˌeɪ ɑr ˈɑr/",
+          "definition_zh": "ARR 是 annual recurring revenue 的缩写，指按一年折算的经常性收入。",
+          "example_zh": "创始人报出数百万的 ARR 后，作者追问上月实际到账多少，并请对方解释到账金额与年化数字之间如何对应。"
+        },
+        {
+          "phrase": "contracted vs live",
+          "ipa": "",
+          "definition_zh": "在订阅业务中，这是在区分已签约的业务金额与已经上线并开始产生收入的业务金额。",
+          "example_zh": "作者想弄清创始人报的 ARR 包含哪些合同，又有多少已经开始贡献收入；他另问银行到账金额来核对回款情况。"
+        },
+        {
+          "phrase": "runway",
+          "ipa": "/ˈrʌnweɪ/",
+          "definition_zh": "在创业融资中，指按一定的现金净消耗速度，公司现有资金还能支撑多久。",
+          "example_zh": "创始人说公司还能撑 18 个月，作者根据上个月消耗现金的速度追问这个期限是怎么算出来的。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2128534336895111609",
+          "text": "This happens so often that I’m compelled to share it here..\n\nFounder: our ARR is xM (or xxM)\n\nMe: Incredible progress. How much revenue hit the bank last month? Mostly trying to understand contracted vs live. \n\nFounder: I’ll have to check but on the top of my head.. says 1/50th of the ARR number quoted. \n\nMe: Ok, can you walk me through the bridge then on how you’re calculating revenue? \n\nFounder: mumbles\n\n— \n\nOn separate occasions..\n\nMe: How much runway do you have?\n\nFounder: 18 months\n\nMe: Hmm, but your burn was x amount last month, I don’t see how you can say 18 months. \n\nFounder: Oh but our contracted revenue is x and so if that hits its 18 months. Otherwise its like 4. \n\nMe: Does the contract guarantee the full amount or are there hurdles?\n\nFounder: mumbles\n\n—\n\nFounder: we’re profitable\n\nMe: oh wow, how much profit did you make\n\nFounder: oh, we burned like few hundred K last month\n\nMe: so how are you profitable \n\nFounder: if you remove this, this and this, then on a net basis we are profitable every month.\n\nMe: 😅\n\n—\n\nI get in this era of everybody annualizing everything, you are trying to generate sound bites or show a position of strength and everybody's trying to be creative just so that it gets them the next round or that next news article or helps them hire that talented employee or achieve that unicorn status. \n\nBut at the end of the day, you have to realize you're still running a business and a business has several cold hard truths that may not come before you get the term sheet, but at the closing stage can be considered material enough that the deal may not go through. \n\nSo, at the very least, when an investor is trying to ask questions on the basic health of a business, don't make up new definitions that will hurt you in the long run.\n\nCapital may be abundant, but your time and your reputation are not. Given an option, I would always take the high road.",
+          "url": "https://x.com/nikunj/status/2128534336895111609",
+          "likes": 351,
+          "summary_en": "Founders risk losing deals at closing when their ARR, runway, or profitability claims depend on contingent contracts or excluded costs. In one example, a startup claiming 18 months of runway had only four unless expected revenue came through."
+        },
+        {
+          "id": "2128648091540865518",
+          "text": "It IS wild to me that 4% of all businesses using @tryramp (?) use Railway.. \n\nNext year, we get these numbers way way up. \n\nKudos to the incredible team 👏 https://t.co/lbuE7OxzEV https://t.co/drQp4VVZM8",
+          "url": "https://x.com/nikunj/status/2128648091540865518",
+          "likes": 19,
+          "summary_en": null
+        },
+        {
+          "id": "2128590123285827765",
+          "text": "My DMs are completely on fire with people sharing their own account. This is more widespread than I expected :(\n\nFounders if you are reading this please please watch this by the indomitable @davidweiden: https://t.co/ZRenMIhlgS\n\nI have this rent free in my head every time as I look at any numbers.",
+          "url": "https://x.com/nikunj/status/2128590123285827765",
+          "likes": 5,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "kind": "chatter",
+      "headline_zh": "Dan Shipper 邀请大家参加活动",
+      "headline_en": "Dan Shipper invites people to an event",
+      "points": [
+        {
+          "zh": "发帖邀请大家参加活动。",
+          "en": "Invited people to join an event.",
+          "tweet_id": "2128480882994360627",
+          "url": "https://x.com/danshipper/status/2128480882994360627"
+        }
+      ],
+      "summary_en": "Dan Shipper invites people to an event",
+      "summary_zh": "Dan Shipper 邀请大家参加活动",
+      "slang": [],
+      "keywords": [],
+      "tweets": [
+        {
+          "id": "2128480882994360627",
+          "text": "Come hang!!! It’s gonna be awesome https://t.co/D02f9hR6Sl",
+          "url": "https://x.com/danshipper/status/2128480882994360627",
+          "likes": 33,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Aditya Agarwal",
+      "handle": "adityaag",
+      "kind": "opinion",
+      "headline_zh": "Aditya Agarwal 认为 AI 推理将催生巨大市场",
+      "headline_en": "Aditya Agarwal sees AI inference becoming a vast market",
+      "points": [
+        {
+          "zh": "他认为 AI 推理（模型运行时生成结果）将成为规模极大的市场，并借此祝贺 2019 年起步的 Baseten 团队。",
+          "en": "He predicts AI inference, the computing used when models produce outputs, will become an enormous market and congratulates Baseten, which began in 2019.",
+          "tweet_id": "2128541316476772715",
+          "url": "https://x.com/adityaag/status/2128541316476772715"
+        }
+      ],
+      "summary_en": "Aditya Agarwal sees AI inference becoming a vast market",
+      "summary_zh": "Aditya Agarwal 认为 AI 推理将催生巨大市场",
+      "slang": [
+        {
+          "term": "inference",
+          "definition_en": "Running a trained AI model to produce an output.",
+          "definition_zh": "运行已训练模型以生成结果。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "Inference",
+          "ipa": "/ˈɪnfərəns/",
+          "definition_zh": "在机器学习中，指运行已训练好的模型，让它根据输入生成预测或回答。",
+          "example_zh": "Agarwal 预测，支撑模型实际运行的推理业务将成为一个空前庞大的市场。"
+        },
+        {
+          "phrase": "toy demos",
+          "ipa": "",
+          "definition_zh": "指能展示技术概念、却看似离实际应用还很远的简化演示。",
+          "example_zh": "他回忆 Baseten 起步时，连 BERT 和 GPT-2 都还给人这种感觉，借此强调团队入场之早。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2128541316476772715",
+          "text": "Inference is going to be the biggest market ever created.\n\n@baseten started at @spc back in 2019, back when BERT &amp; GPT-2 still felt like toy demos. \n\nHuge congratulations to the team. https://t.co/Tb0pYK0mPC",
+          "url": "https://x.com/adityaag/status/2128541316476772715",
+          "likes": 63,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Claude",
+      "handle": "claudeai",
+      "kind": "launch",
+      "headline_zh": "Claude 登上 Apple Watch，美国付费用户可试用理财功能",
+      "headline_en": "Claude reaches Apple Watch and expands its finance beta",
+      "points": [
+        {
+          "zh": "Claude 现已支持 Apple Watch，可从手腕发起语音对话或接续最近的对话；所有套餐均可使用，需更新 iPhone 应用。",
+          "en": "Claude now works on Apple Watch for starting voice chats or continuing recent ones. It is available on all plans after updating the iPhone app.",
+          "tweet_id": "2128507514912407674",
+          "url": "https://x.com/claudeai/status/2128507514912407674"
+        },
+        {
+          "zh": "Claude 的 Personal Finance（个人理财）功能已向美国全部 Pro、Max 和 Ultra 用户开放测试。",
+          "en": "Claude's Personal Finance beta has reached all Pro, Max, and Ultra users in the US.",
+          "tweet_id": "2128554320027066723",
+          "url": "https://x.com/claudeai/status/2128554320027066723"
+        }
+      ],
+      "summary_en": "Claude reaches Apple Watch and expands its finance beta",
+      "summary_zh": "Claude 登上 Apple Watch，美国付费用户可试用理财功能",
+      "slang": [
+        {
+          "term": "beta",
+          "definition_en": "A test release made available before a full launch.",
+          "definition_zh": "正式全面发布前的测试版本。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "rolled out in beta",
+          "ipa": "",
+          "definition_zh": "指以测试版的形式向用户开放某项功能。",
+          "example_zh": "Claude 的个人财务功能已向美国 Pro、Max 和 Ultra 套餐用户全部开放；即使覆盖了这些套餐的所有用户，该功能仍处于测试阶段。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2128507514912407674",
+          "text": "Claude is now on Apple Watch. Start a voice conversation from your wrist, or continue a recent one.\n\nAvailable on all plans. Update the Claude app on your iPhone to get started. https://t.co/Uvxg5eFn0J",
+          "url": "https://x.com/claudeai/status/2128507514912407674",
+          "likes": 18740,
+          "summary_en": null
+        },
+        {
+          "id": "2128554320027066723",
+          "text": "Personal Finance in Claude has now rolled out in beta to 100% of Pro, Max, and Ultra users in the US. https://t.co/pZQp9JcFo3",
+          "url": "https://x.com/claudeai/status/2128554320027066723",
+          "likes": 8174,
+          "summary_en": null
+        }
+      ]
+    }
+  ],
+  "podcasts": [
+    {
+      "name": "Latent Space",
+      "title": "Deep Dive on Grok Bot 1.0",
+      "url": "https://www.youtube.com/watch?v=v5IJwVnTxzg",
+      "summary_en": "The discussion explores bots attending meetings and coordinating with coworkers' bots to produce pull requests. The team says it shipped 11,000 PRs last month, while cautioning that this does not mean 11,000 new features.",
+      "summary_zh": "团队 AI bot 已能代人参加会议，并与同事的 bot 协作提交代码修改请求。节目指出，上个月的 1.1 万个 PR 不等于 1.1 万项新功能。"
+    }
+  ],
+  "blogs": [],
+  "vocab": [
+    {
+      "word": "harness",
+      "ipa": "/ˈhɑrnəs/",
+      "pos": "noun",
+      "definition_en": "The software around an AI model that lets it use tools and manages how it carries out a task.",
+      "definition_zh": "围绕 AI 模型的一套运行框架，负责让模型调用工具，并管理任务的执行过程。",
+      "synonyms": [
+        "execution framework",
+        "agent runtime"
+      ],
+      "example_en": "The model decides which tool to use, and the harness runs the tool and returns the result.",
+      "example_zh": "模型决定使用哪个工具，运行框架负责调用工具并返回结果。"
+    },
+    {
+      "word": "ship",
+      "ipa": "/ʃɪp/",
+      "pos": "verb",
+      "definition_en": "To release a product or feature to users. A feature can also be the subject of this verb.",
+      "definition_zh": "发布产品或功能。也可以用功能作主语，表示「上线」。",
+      "synonyms": [
+        "release",
+        "roll out"
+      ],
+      "example_en": "The team shipped the bot on Monday, but the search feature shipped on Friday.",
+      "example_zh": "团队周一发布了机器人，搜索功能则在周五上线。"
+    },
+    {
+      "word": "onboarding",
+      "ipa": "/ˈɑnˌbɔrdɪŋ/",
+      "pos": "noun",
+      "definition_en": "The process of helping someone get started in a new job or with a new product.",
+      "definition_zh": "帮助新人熟悉工作或帮助新用户上手产品的过程。",
+      "synonyms": [
+        "orientation",
+        "induction"
+      ],
+      "example_en": "During onboarding, I asked the team’s bot how to run my first test.",
+      "example_zh": "入职时，我问团队的机器人该怎么运行我的第一个测试。"
+    },
+    {
+      "word": "grade",
+      "ipa": "/ɡreɪd/",
+      "pos": "verb",
+      "definition_en": "To judge the quality of a piece of work against a standard, often by giving it a score.",
+      "definition_zh": "按一定标准评定工作成果的质量，通常会给出分数或等级。",
+      "synonyms": [
+        "assess",
+        "score",
+        "evaluate"
+      ],
+      "example_en": "We used the same criteria to grade each model’s answer.",
+      "example_zh": "我们用同一套标准给各个模型的回答打分。"
+    },
+    {
+      "word": "polished",
+      "ipa": "/ˈpɑlɪʃt/",
+      "pos": "adj",
+      "definition_en": "Carefully prepared and refined enough to look or sound professional.",
+      "definition_zh": "经过仔细打磨的，呈现得精致、专业的。",
+      "synonyms": [
+        "refined",
+        "well-crafted"
+      ],
+      "example_en": "The video looked polished, but the live demo showed me how the tool worked.",
+      "example_zh": "视频制作得很精致，而现场演示让我看懂了这个工具是怎么用的。"
+    },
+    {
+      "word": "rewrite",
+      "ipa": "/ˈriˌraɪt/",
+      "pos": "noun",
+      "definition_en": "A substantial new version of a text or piece of software, or the work of creating it.",
+      "definition_zh": "对文章或软件进行大幅重写，也指重写后的版本。作名词时重音在第一音节。",
+      "synonyms": [
+        "reworking",
+        "overhaul"
+      ],
+      "example_en": "The rewrite took a month because we had to understand why the old code worked.",
+      "example_zh": "这次重写花了一个月，因为我们得先弄清楚旧代码为什么能正常运行。"
+    },
+    {
+      "word": "exaggeration",
+      "ipa": "/ɪɡˌzædʒəˈreɪʃən/",
+      "pos": "noun",
+      "definition_en": "A description that makes something seem more extreme or important than it really is.",
+      "definition_zh": "夸张，夸大其词。常用句式「It’s no exaggeration to say ...」表示「可以毫不夸张地说……」。",
+      "synonyms": [
+        "overstatement",
+        "hyperbole"
+      ],
+      "example_en": "It’s no exaggeration to say that one conversation changed how we designed the bot.",
+      "example_zh": "可以毫不夸张地说，那一次谈话改变了我们设计这个机器人的方式。"
+    }
+  ],
+  "quote": {
+    "text_en": "What we have to learn to do, we learn by doing.",
+    "text_zh": "凡是我们需要学会做的事，都要在实践中学会。",
+    "author": "Aristotle (paraphrase of Nicomachean Ethics, Book II)"
+  },
+  "slang_glossary": [
+    {
+      "term": "deep dive",
+      "definition_en": "A detailed exploration of one topic, often in an interview, article, or presentation.",
+      "definition_zh": "围绕某个主题展开的深入探讨，常见于访谈、文章或演讲。"
+    },
+    {
+      "term": "bot",
+      "definition_en": "A program that performs tasks automatically. In a team chat, people can often give it work by messaging it.",
+      "definition_zh": "自动执行任务的程序。在团队聊天中，人们常常可以直接发消息给它分配工作。"
+    },
+    {
+      "term": "agent",
+      "definition_en": "An AI system that can choose and carry out steps toward a goal, often by using tools.",
+      "definition_zh": "智能体，能围绕目标选择并执行步骤的 AI 系统，通常还会调用工具。"
+    },
+    {
+      "term": "PR",
+      "definition_en": "Short for pull request, a proposal to merge code changes that teammates can review and discuss.",
+      "definition_zh": "「pull request」的缩写，指请求合并代码改动的提案，团队成员可以在其中审查和讨论改动。"
+    },
+    {
+      "term": "Jira",
+      "definition_en": "Atlassian software that teams use to track tasks, bugs, and other work items.",
+      "definition_zh": "Atlassian 的工作跟踪工具，团队用它记录任务、缺陷和处理进度。"
+    },
+    {
+      "term": "Slack someone",
+      "definition_en": "To send someone a message on Slack. The product name is used as a verb.",
+      "definition_zh": "在 Slack 上给某人发消息。这里把产品名直接用作动词。"
+    },
+    {
+      "term": "onboarding",
+      "definition_en": "The guided process of getting a newcomer ready to work with a team or use a product.",
+      "definition_zh": "帮助新员工熟悉团队和工作，或引导新用户上手产品的过程。"
+    },
+    {
+      "term": "ship",
+      "definition_en": "In product teams, to make a change or feature available to users. Asking what shipped means asking what went live.",
+      "definition_zh": "产品团队用语，指发布改动或上线功能。「What shipped?」是在问「这次上线了什么？」"
+    },
+    {
+      "term": "session",
+      "definition_en": "One period of interaction with an AI tool, including the instructions, actions, and results from that interaction.",
+      "definition_zh": "一次与 AI 工具交互的过程，可以包含当时的指令、操作和结果。"
+    },
+    {
+      "term": "skill",
+      "definition_en": "In agent tools, reusable instructions for carrying out a particular kind of task.",
+      "definition_zh": "在智能体工具中，指一套可以重复使用的任务指令。"
+    },
+    {
+      "term": "model",
+      "definition_en": "In AI, a trained system that processes inputs and produces predictions or outputs such as text.",
+      "definition_zh": "在 AI 语境中，指经过训练、能处理输入并给出预测或生成文本等输出的模型。"
+    },
+    {
+      "term": "harness",
+      "definition_en": "The software that coordinates a model’s execution, including tool calls and the results passed back to the model.",
+      "definition_zh": "协调模型执行任务的软件框架，负责处理工具调用并把结果传回模型。"
+    },
+    {
+      "term": "VM",
+      "definition_en": "Short for virtual machine, a software-defined computer that can run its own operating system.",
+      "definition_zh": "「virtual machine」的缩写，即虚拟机，一种可以运行独立操作系统的软件化计算机。"
+    },
+    {
+      "term": "demo",
+      "definition_en": "Short for demonstration, a practical showing of how something works.",
+      "definition_zh": "「demonstration」的简称，即实际展示产品或功能如何运作。"
+    },
+    {
+      "term": "rewrite",
+      "definition_en": "In software development, the work of writing a substantial part of a system again, or the resulting version.",
+      "definition_zh": "在软件开发中，指重新编写系统中相当一部分代码的工作，也指重写后的版本。"
+    },
+    {
+      "term": "startup",
+      "definition_en": "A young company working to establish a business, often with plans for rapid growth.",
+      "definition_zh": "初创公司，通常仍在探索业务模式，并希望快速增长。"
+    },
+    {
+      "term": "enterprise",
+      "definition_en": "In tech coverage, the market for products and services used by large organizations.",
+      "definition_zh": "在科技报道中，常指面向大型机构客户的产品、服务及其市场。"
+    },
+    {
+      "term": "SF",
+      "definition_en": "Short for San Francisco, used here as the preferred location for a job.",
+      "definition_zh": "旧金山的简称，文中指招聘方优先考虑的工作地点。"
+    },
+    {
+      "term": "US remote",
+      "definition_en": "Job-posting shorthand for remote work from within the United States.",
+      "definition_zh": "招聘简写，表示可以远程办公，但工作地点限于美国境内。"
+    },
+    {
+      "term": "$1M",
+      "definition_en": "One million dollars. In business shorthand, M stands for million.",
+      "definition_zh": "一百万美元。商业简写中的「M」表示一百万。"
+    },
+    {
+      "term": "AI slop",
+      "definition_en": "A dismissive term for AI-generated material the speaker considers low-quality, repetitive, or carelessly produced.",
+      "definition_zh": "带贬义的说法，指说话者认为质量低劣、重复或制作敷衍的 AI 生成内容。"
+    },
+    {
+      "term": "Shorts",
+      "definition_en": "YouTube’s short-form video format, or individual videos in that format.",
+      "definition_zh": "YouTube 的短视频形式，也可以指其中的一条条短视频。"
+    },
+    {
+      "term": "TL;DR",
+      "definition_en": "Short for too long, didn’t read. Writers often use it to introduce a brief summary.",
+      "definition_zh": "原意是「太长了，没看」。作者也常用它引出简短摘要，相当于「长话短说」。"
+    },
+    {
+      "term": "remixable",
+      "definition_en": "Easy for others to adapt, rearrange, or combine into a new version.",
+      "definition_zh": "方便他人改编、重新组合或进行二次创作的。"
+    },
+    {
+      "term": "post-quantum",
+      "definition_en": "In cryptography, describing methods designed to resist attacks by quantum computers as well as conventional computers.",
+      "definition_zh": "在密码学中指「后量子」技术，其设计目标是同时抵抗量子计算机和传统计算机的攻击。"
+    },
+    {
+      "term": "seed round",
+      "definition_en": "An early round of startup funding, often used to develop a product or find its first customers.",
+      "definition_zh": "种子轮融资，初创公司通常用这笔早期资金开发产品或寻找首批客户。"
+    },
+    {
+      "term": "post-training",
+      "definition_en": "Training after initial pretraining to refine a model’s behavior or improve particular capabilities.",
+      "definition_zh": "后训练，指在预训练之后继续训练模型，以调整其行为或提高特定能力。"
+    },
+    {
+      "term": "ARR",
+      "definition_en": "Annual recurring revenue, a metric that expresses current recurring revenue on a yearly basis.",
+      "definition_zh": "年度经常性收入，将当前的订阅等经常性收入折算为一年金额的指标。"
+    },
+    {
+      "term": "runway",
+      "definition_en": "How long a company’s cash will last at its current rate of net spending.",
+      "definition_zh": "按当前现金净消耗速度计算，公司账上的钱还能维持运营多久。"
+    },
+    {
+      "term": "burn",
+      "definition_en": "The cash a company spends over a period. Gross burn counts total cash spending, while net burn accounts for cash coming in.",
+      "definition_zh": "公司在一段时间内的现金消耗。「Gross burn」指现金总支出，「net burn」指扣除现金流入后的净消耗。"
+    },
+    {
+      "term": "inference",
+      "definition_en": "Using a trained model to produce an output for a given input.",
+      "definition_zh": "模型推理，指用训练好的模型针对给定输入生成输出。"
+    },
+    {
+      "term": "beta",
+      "definition_en": "A prerelease stage when users try a product or feature and provide feedback before its full launch.",
+      "definition_zh": "测试版或测试阶段，用户可以在正式发布前试用产品或功能并反馈问题。"
+    }
+  ],
+  "stats": {
+    "builders": 14,
+    "podcasts": 1,
+    "blogs": 0,
+    "totalTweets": 32,
+    "feedGeneratedAt": "2026-12-04T06:29:57.654Z"
+  }
+}
