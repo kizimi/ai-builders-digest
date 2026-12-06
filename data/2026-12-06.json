@@ -1,0 +1,772 @@
+{
+  "date": "2026-12-06",
+  "builders": [
+    {
+      "name": "Josh Woodward",
+      "handle": "joshwoodward",
+      "kind": "launch",
+      "headline_zh": "Gemini 重写 iOS 聊天界面，消息加载更快",
+      "headline_en": "Gemini's iOS chat rewrite makes messages load faster",
+      "points": [
+        {
+          "zh": "一名工程师把管理聊天界面的代码从 6.4 万行减到 6000 行。除了消息加载提速，动画也更流畅，界面元素的位置更准确。",
+          "en": "One engineer cut the code managing the chat view from 64,000 lines to 6,000. Messages load faster, animations run more smoothly, and interface elements line up more precisely.",
+          "tweet_id": "2129386299610267982",
+          "url": "https://x.com/joshwoodward/status/2129386299610267982"
+        }
+      ],
+      "summary_en": "Gemini's iOS chat rewrite makes messages load faster",
+      "summary_zh": "Gemini 重写 iOS 聊天界面，消息加载更快",
+      "slang": [
+        {
+          "term": "papercut",
+          "definition_en": "A small flaw that repeatedly gets in a user's way.",
+          "definition_zh": "单次影响很小、却反复给用户添麻烦的体验问题。"
+        },
+        {
+          "term": "architectural debt",
+          "definition_en": "The ongoing cost of maintaining or changing a system because of earlier design choices.",
+          "definition_zh": "早期架构选择给后续维护和改动增加的成本。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "paper cuts",
+          "ipa": "",
+          "definition_zh": "产品团队用这个比喻指单个看似轻微、累积起来却很烦人的体验问题。",
+          "example_zh": "聊天消息加载慢、动画不够流畅，都属于这里说的「paper cuts」。用户每次打开聊天都可能碰到它们。"
+        },
+        {
+          "phrase": "architectural debt",
+          "ipa": "",
+          "definition_zh": "架构债指过去的软件结构设计给后续维护和修改增加的成本。",
+          "example_zh": "Gemini 的 iOS 聊天控制器已膨胀到 6.4 万行。作者用这个词说明，重写要解决的是长期累积的结构问题。"
+        },
+        {
+          "phrase": "view controller",
+          "ipa": "",
+          "definition_zh": "在 iOS 开发中，视图控制器负责管理某个界面的视图及其交互。",
+          "example_zh": "工程师把负责聊天界面的「view controller」重写到约 6000 行，这个数字指的是该组件的代码量。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2129386299610267982",
+          "text": "✅ Papercut fixed: Gemini iOS app has faster message loading, smoother animations, and better layout precision.\n\nOver time, our Gemini iOS chat view controller had ballooned to 64k lines of architectural debt and paper cuts. One of our engineers rewrote it to 6k lines. 90% less code. Metrics are up across the board. Arm your engineers with the incredible Gemini 4 models!\n\nWe have multiple rewrites like this happening across the app right now. More soon!",
+          "url": "https://x.com/joshwoodward/status/2129386299610267982",
+          "likes": 788,
+          "summary_en": "A rewrite cut the Gemini iOS chat controller from 64,000 lines to 6,000, improving message loading speed, animation smoothness, and layout precision. Similar rewrites are underway elsewhere in the app."
+        }
+      ]
+    },
+    {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "kind": "opinion",
+      "headline_zh": "Jacky 遇害后，呼吁美国加重对暴力惯犯的处罚",
+      "headline_en": "After Jacky's killing, Yang calls for tougher US penalties for repeat violent offenders",
+      "points": [
+        {
+          "zh": "Yang 主张对反复实施暴力犯罪者加重处罚，未成年人也应纳入，获释后仍应接受监督。他还建议在犯罪高发区安装摄像头。",
+          "en": "Yang favors tougher penalties for repeat violent offenders, including minors, and continued monitoring after release. He also wants cameras in high-crime areas.",
+          "tweet_id": "2129282978430001171",
+          "url": "https://x.com/petergyang/status/2129282978430001171"
+        },
+        {
+          "zh": "Yang 呼吁为 Jacky 的家人捐款。Jacky 生前每班工作 11 小时，挣钱照顾 11 岁的儿子和 75 岁的母亲。",
+          "en": "Yang asks readers to donate to Jacky's family. Jacky worked 11-hour shifts to support his 11-year-old son and 75-year-old mother.",
+          "tweet_id": "2129229507030831527",
+          "url": "https://x.com/petergyang/status/2129229507030831527"
+        }
+      ],
+      "summary_en": "After Jacky's killing, Yang calls for tougher US penalties for repeat violent offenders",
+      "summary_zh": "Jacky 遇害后，呼吁美国加重对暴力惯犯的处罚",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "repeat offenders",
+          "ipa": "",
+          "definition_zh": "指多次实施违法犯罪行为的人。",
+          "example_zh": "Yang 在第一条建议中用这个词指反复犯罪者，随后特别谈到暴力犯罪，主张加重处罚并在获释后继续监督。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2129102952338260449",
+          "text": "Hope his attackers rot in jail https://t.co/1anBTHMX4y",
+          "url": "https://x.com/petergyang/status/2129102952338260449",
+          "likes": 549,
+          "summary_en": null
+        },
+        {
+          "id": "2129282978430001171",
+          "text": "Common sense steps that the US should take in the short term:\n\n1. Introduce more severe consequences for repeat offenders. Criminals (including minors) who have committed violent crime should NOT be released after a short period of time and should be closely monitored even after they're released. \n\n2. Install cameras in high crime areas. Say what you want about China but they have cameras everywhere and as a result violent crime is very low. I feel safer walking in cities there at night with my family than in any major city in the US.\n\nThere are probably longer-term solutions to improve the family environment that these criminals are growing up in. Someone more informed than me can talk about that.\n\nDonate to Jacky's family here: https://t.co/D3soPXGqzR",
+          "url": "https://x.com/petergyang/status/2129282978430001171",
+          "likes": 61,
+          "summary_en": "The U.S. should impose tougher penalties for repeat offenses, keep violent offenders, including minors, in custody longer, and monitor them after release. The tweet also advocates installing cameras in high-crime areas, citing a greater sense of safety in Chinese cities."
+        },
+        {
+          "id": "2129229507030831527",
+          "text": "Please donate to Jacky's family here. \n\nThe man was working 11 hour shifts trying to make some money for his 11-year old son and 75-year old mother before being murdered: https://t.co/XLg2PADiYQ",
+          "url": "https://x.com/petergyang/status/2129229507030831527",
+          "likes": 8,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Amanda Askell",
+      "handle": "AmandaAskell",
+      "kind": "chatter",
+      "headline_zh": "埋头忙了一阵，回来向网友打听近况",
+      "headline_en": "Askell asks readers to catch her up after a busy stretch",
+      "points": [],
+      "summary_en": "Askell asks readers to catch her up after a busy stretch",
+      "summary_zh": "埋头忙了一阵，回来向网友打听近况",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "heads down",
+          "ipa": "",
+          "definition_zh": "工作口语中指埋头做事，暂时顾不上外界动态。",
+          "example_zh": "Askell 用「I've been heads down」解释自己最近为何没跟上消息，接着请大家告诉她错过了什么。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2129255966562722047",
+          "text": "I've been heads down for a bit, what did I miss?",
+          "url": "https://x.com/AmandaAskell/status/2129255966562722047",
+          "likes": 526,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "kind": "opinion",
+      "headline_zh": "Nuance Labs 的 AI 数字人逼真到让人担心会被当真",
+      "headline_en": "Masad worries Nuance Labs' lifelike avatars could blur users' sense of reality",
+      "points": [
+        {
+          "zh": "Masad 觉得，Nuance Labs 的新数字人刚刚摆脱了「像真人却让人不自在」的观感。他用「AI psychosis」形容用户可能越来越把虚拟互动当真。",
+          "en": "Masad thinks the new avatars have just crossed the threshold where an almost-human face feels unsettling. He uses 'AI psychosis' to describe his concern that users may take the interactions too literally.",
+          "tweet_id": "2129380162903130561",
+          "url": "https://x.com/amasad/status/2129380162903130561"
+        }
+      ],
+      "summary_en": "Masad worries Nuance Labs' lifelike avatars could blur users' sense of reality",
+      "summary_zh": "Nuance Labs 的 AI 数字人逼真到让人担心会被当真",
+      "slang": [
+        {
+          "term": "uncanny valley",
+          "definition_en": "The discomfort people can feel when a simulated human looks close to real but subtly off.",
+          "definition_zh": "恐怖谷，指模拟人物接近真人，却因细微的不自然而令人不适。"
+        },
+        {
+          "term": "AI psychosis",
+          "definition_en": "An informal label for cases where AI interactions appear to reinforce a person's distorted beliefs.",
+          "definition_zh": "一种非正式说法，形容与 AI 互动似乎强化了用户对现实的错误判断。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "crossed the uncanny valley",
+          "ipa": "",
+          "definition_zh": "指拟人形象越过了近似真人却让人感到诡异的阶段，开始显得自然可信。",
+          "example_zh": "Masad 在前面加了「barely」，表示在他看来，Nuance Labs 的虚拟形象似乎才刚达到这个逼真程度。"
+        },
+        {
+          "phrase": "AI psychosis",
+          "ipa": "",
+          "definition_zh": "一种非正式说法，用来形容与 AI 互动时现实感受到干扰的情形。",
+          "example_zh": "Masad 用这个措辞表达对逼真虚拟形象的担忧，语气夸张，推文中没有描述具体的临床病例。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2129380162903130561",
+          "text": "These new avatars from Nuance Labs seems to have barely crossed the uncanny valley and it’s unlocking a new level of AI psychosis https://t.co/acGfVLlEoa",
+          "url": "https://x.com/amasad/status/2129380162903130561",
+          "likes": 189,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "kind": "opinion",
+      "headline_zh": "自动化测试越扎实，AI 写的代码就越快能合并",
+      "headline_en": "Rauch argues that stronger automated checks get AI-written changes merged faster",
+      "points": [
+        {
+          "zh": "Rauch 说，项目每次发布约做 3 万项检查，核心测试已超过 2 万项。他认为，测试越能可靠地发现问题，AI 提交的改动就越快能合并，产品质量也越高。",
+          "en": "Rauch reports over 20,000 core tests among roughly 30,000 checks per release. He argues that reliable feedback helps teams merge AI-generated changes faster and improves product quality.",
+          "tweet_id": "2129406860239520128",
+          "url": "https://x.com/rauchg/status/2129406860239520128"
+        },
+        {
+          "zh": "Rauch 看好 X 的 MCP 接口。AI 助手可以通过它查询 X 上正在发生的事，让回答有实时信息作依据。",
+          "en": "Rauch finds X's MCP connector useful because it lets AI agents consult current activity on X when answering.",
+          "tweet_id": "2129347953827668189",
+          "url": "https://x.com/rauchg/status/2129347953827668189"
+        }
+      ],
+      "summary_en": "Rauch argues that stronger automated checks get AI-written changes merged faster",
+      "summary_zh": "自动化测试越扎实，AI 写的代码就越快能合并",
+      "slang": [
+        {
+          "term": "MCP",
+          "definition_en": "Model Context Protocol, a standard for connecting AI applications to tools and data.",
+          "definition_zh": "模型上下文协议，让 AI 应用以统一方式连接工具和数据。"
+        },
+        {
+          "term": "grounding",
+          "definition_en": "Basing an AI response on information the system can consult.",
+          "definition_zh": "让 AI 根据可查询的资料作答。"
+        },
+        {
+          "term": "land PRs",
+          "definition_en": "Get proposed code changes, called pull requests, merged into a project.",
+          "definition_zh": "把通过拉取请求提交的代码改动合并进项目。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "land PRs",
+          "ipa": "",
+          "definition_zh": "开发者用这个说法表示让拉取请求中的代码改动成功合入目标分支。",
+          "example_zh": "Rauch 认为，自动检查越可靠，智能体提交的改动就越快能通过验证并合入代码库。"
+        },
+        {
+          "phrase": "verification loop",
+          "ipa": "",
+          "definition_zh": "指检查改动、根据反馈修正、再验证的循环。",
+          "example_zh": "Rauch 提到每次发布约有三万项验证。按他的说法，这套循环越可靠，团队就越有把握快速合入改动。"
+        },
+        {
+          "phrase": "ground on",
+          "ipa": "",
+          "definition_zh": "在 AI 语境中，指以外部提供的具体信息为依据。",
+          "example_zh": "Rauch 说，𝕏 MCP 让智能体能参考平台上正在发生的事，使回答有实时信息可依。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2129347953827668189",
+          "text": "The 𝕏 MCP has been so useful. Gives any agent the ability to ground on what’s happening!",
+          "url": "https://x.com/rauchg/status/2129347953827668189",
+          "likes": 830,
+          "summary_en": null
+        },
+        {
+          "id": "2129406860239520128",
+          "text": "https://t.co/3Z4NESzNKd has passed 20,000 core tests, out of ~30,000 total verifications for each release. It's a compounding investment… the stronger the verification loop, the faster agents can land PRs, the higher the quality of the product… https://t.co/M2WSZxMaoK",
+          "url": "https://x.com/rauchg/status/2129406860239520128",
+          "likes": 167,
+          "summary_en": null
+        },
+        {
+          "id": "2129391942257746216",
+          "text": "Cool! Will keep getting faster :) https://t.co/dsayFoW73d",
+          "url": "https://x.com/rauchg/status/2129391942257746216",
+          "likes": 85,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "kind": "opinion",
+      "headline_zh": "呼吁加州大学恢复用 SAT 成绩评估申请人",
+      "headline_en": "Tan urges the University of California to bring back the SAT in admissions",
+      "points": [
+        {
+          "zh": "Tan 认为，加州大学系统应在招生时重新采用 SAT（美国大学入学标准化考试），以体现对申请人学业表现的重视。",
+          "en": "Tan wants the University of California system to use SAT scores in admissions again, arguing that the standardized exam would reaffirm its commitment to academic merit.",
+          "tweet_id": "2129401196611793354",
+          "url": "https://x.com/garrytan/status/2129401196611793354"
+        }
+      ],
+      "summary_en": "Tan urges the University of California to bring back the SAT in admissions",
+      "summary_zh": "呼吁加州大学恢复用 SAT 成绩评估申请人",
+      "slang": [
+        {
+          "term": "ASI",
+          "definition_en": "Artificial superintelligence, a hypothetical AI that broadly surpasses human intellectual capabilities.",
+          "definition_zh": "人工超级智能，指假想中在广泛智力活动上超越人类的 AI。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "virtue signaling",
+          "ipa": "",
+          "definition_zh": "带贬义，指公开表达某种道德立场以展示自己的美德。",
+          "example_zh": "Tan 主张加州大学恢复采用 SAT，并用这个词批评他眼中的招生取向。这个措辞体现了他对校方动机的判断。"
+        },
+        {
+          "phrase": "canary",
+          "ipa": "/kəˈneri/",
+          "definition_zh": "比喻能较早显露某种变化的信号。",
+          "example_zh": "Tan 把链接所指的现象称为「canary」，意思是他会把它视为真正的人工超级智能可能出现的早期迹象。"
+        },
+        {
+          "phrase": "ASI",
+          "ipa": "/ˌeɪ es ˈaɪ/",
+          "definition_zh": "人工超级智能的英文缩写，指在广泛认知任务上超越人类水平的假想智能。",
+          "example_zh": "Tan 用「true ASI」强调，他谈的是某种现象能否预示这种能力的出现。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2129401771231785389",
+          "text": "I would consider this a real canary for true ASI https://t.co/cvveAdMSwf",
+          "url": "https://x.com/garrytan/status/2129401771231785389",
+          "likes": 597,
+          "summary_en": null
+        },
+        {
+          "id": "2129401196611793354",
+          "text": "Bring back the SAT. The University of California system must re-dedicate itself to academic excellence and merit instead of convenient virtue signaling https://t.co/wqjZ2cH9ZD",
+          "url": "https://x.com/garrytan/status/2129401196611793354",
+          "likes": 486,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Matt Turck",
+      "handle": "mattturck",
+      "kind": "chatter",
+      "headline_zh": "转发中美 AI 模型蒸馏之争，追问谁在向谁学",
+      "headline_en": "Turck shares a question about which way model knowledge flows between the US and China",
+      "points": [
+        {
+          "zh": "Turck 转发了 Nathan Lambert 关于模型蒸馏的讨论，追问中美哪一方在用对方模型的输出来训练自己的模型。",
+          "en": "Turck shares Nathan Lambert's discussion of model distillation and asks which side is training models on the other side's outputs.",
+          "tweet_id": "2129334177736904812",
+          "url": "https://x.com/mattturck/status/2129334177736904812"
+        }
+      ],
+      "summary_en": "Turck shares a question about which way model knowledge flows between the US and China",
+      "summary_zh": "转发中美 AI 模型蒸馏之争，追问谁在向谁学",
+      "slang": [
+        {
+          "term": "distillation",
+          "definition_en": "Training one model to imitate another model's behavior using its outputs.",
+          "definition_zh": "模型蒸馏，指用一个模型的输出来训练另一个模型模仿它。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "distilling",
+          "ipa": "/dɪˈstɪlɪŋ/",
+          "definition_zh": "在机器学习中指进行知识蒸馏，即用教师模型的输出等信息训练学生模型。",
+          "example_zh": "「Who is distilling whom」问的是，美国和中国的模型之间，究竟谁在用谁的模型输出做训练。原推文把方向留作问题。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2129257899452948713",
+          "text": "Turns out “irrelevant” France actually produces incredible missiles https://t.co/QthzHzxr8o",
+          "url": "https://x.com/mattturck/status/2129257899452948713",
+          "likes": 76,
+          "summary_en": null
+        },
+        {
+          "id": "2129334177736904812",
+          "text": "American AI, Chinese Roots? Who is distilling whom - @natolambert https://t.co/pZwAbPhosc https://t.co/ToeZuYPRcB",
+          "url": "https://x.com/mattturck/status/2129334177736904812",
+          "likes": 4,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "kind": "chatter",
+      "headline_zh": "推荐能打篮球、荡秋千、看飞机的 Cuernavaca Park",
+      "headline_en": "Nikunj recommends Burlingame's Cuernavaca Park for basketball and plane spotting",
+      "points": [
+        {
+          "zh": "Burlingame 的 Cuernavaca Park 有篮球场、滑梯和秋千，玩累了还能抬头看飞机。",
+          "en": "Cuernavaca Park in Burlingame has basketball, slides, swings, and a view of passing planes.",
+          "tweet_id": "2129290781945213287",
+          "url": "https://x.com/nikunj/status/2129290781945213287"
+        }
+      ],
+      "summary_en": "Nikunj recommends Burlingame's Cuernavaca Park for basketball and plane spotting",
+      "summary_zh": "推荐能打篮球、荡秋千、看飞机的 Cuernavaca Park",
+      "slang": [],
+      "keywords": [],
+      "tweets": [
+        {
+          "id": "2129290781945213287",
+          "text": "If you like basketball, slides, swings and airplanes (wait till the end), no better park than Cuernavaca Park in Burlingame https://t.co/gQF9e5vAwq",
+          "url": "https://x.com/nikunj/status/2129290781945213287",
+          "likes": 63,
+          "summary_en": null
+        },
+        {
+          "id": "2129344905403412983",
+          "text": "Exhibit 34\n\nhttps://t.co/OKNDj2lrak https://t.co/2EmMthJQuO",
+          "url": "https://x.com/nikunj/status/2129344905403412983",
+          "likes": 7,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Peter Steinberger",
+      "handle": "steipete",
+      "kind": "opinion",
+      "headline_zh": "新一代模型能直接读 SQLite，省去专用命令行工具",
+      "headline_en": "Newer models can read SQLite directly and skip Steinberger's custom tools",
+      "points": [
+        {
+          "zh": "Steinberger 发现，新模型能直接打开 SQLite 数据库文件，过去为这一步写的命令行工具已经用不上了。",
+          "en": "Steinberger found that newer models can open SQLite database files directly, making the command-line tools he wrote for that step unnecessary.",
+          "tweet_id": "2129344796506657146",
+          "url": "https://x.com/steipete/status/2129344796506657146"
+        },
+        {
+          "zh": "Steinberger 通过 iMessage 把位置分享给个人助手 dot，现在每次到健身房，dot 都会自动放音乐。",
+          "en": "Steinberger shares his location with his dot assistant through iMessage. His setup now plays music automatically when he reaches the gym.",
+          "tweet_id": "2129331569391550546",
+          "url": "https://x.com/steipete/status/2129331569391550546"
+        }
+      ],
+      "summary_en": "Newer models can read SQLite directly and skip Steinberger's custom tools",
+      "summary_zh": "新一代模型能直接读 SQLite，省去专用命令行工具",
+      "slang": [
+        {
+          "term": "bitter lesson",
+          "definition_en": "The observation that general methods that benefit from more computing power tend to outperform hand-crafted approaches over time.",
+          "definition_zh": "「苦涩的教训」，指长期来看，能受益于更多算力的通用方法往往胜过人工精心设计的专用方法。"
+        },
+        {
+          "term": "CLI",
+          "definition_en": "Command-line interface, a way to operate software by typing commands.",
+          "definition_zh": "命令行界面，通过输入文字命令来操作软件。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "bitter lesson",
+          "ipa": "",
+          "definition_zh": "AI 研究中的「苦涩的教训」指长期来看，能利用更多算力的通用方法往往胜过依赖人工设计的专门方法。",
+          "example_zh": "Steinberger 借这个典故调侃自己的经历：新模型已经能直接读取 SQLite，他专门编写的工具也就派不上用场了。"
+        },
+        {
+          "phrase": "clis",
+          "ipa": "/ˌsiː el ˈaɪz/",
+          "definition_zh": "命令行接口的英文复数缩写，在开发者口语中也指通过命令行运行的工具。",
+          "example_zh": "「my clis」指他自己写的命令行工具；过去这些工具能帮模型访问数据，现在新模型可以直接处理。"
+        },
+        {
+          "phrase": "crack open",
+          "ipa": "",
+          "definition_zh": "口语中指动手打开某样东西，查看或使用里面的内容。",
+          "example_zh": "「crack open sqlite」把读取数据库说得很轻松，突出模型已经能自己打开数据库查看内容。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2129344796506657146",
+          "text": "bitter lesson strikes again. Latest gen models don’t need my clis anymore, they just crack open sqlite without issues. https://t.co/loPxgArtJ6",
+          "url": "https://x.com/steipete/status/2129344796506657146",
+          "likes": 1593,
+          "summary_en": null
+        },
+        {
+          "id": "2129331569391550546",
+          "text": "You can share your location to your dot via iMessage. \n\nCombine this with https://t.co/fz4chu9IHW and my dot now plays dj anytime I go to the gym.",
+          "url": "https://x.com/steipete/status/2129331569391550546",
+          "likes": 263,
+          "summary_en": null
+        },
+        {
+          "id": "2129332031926800569",
+          "text": "/r/dot/claw,grokbot or whatever you use these days.",
+          "url": "https://x.com/steipete/status/2129332031926800569",
+          "likes": 8,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Aditya Agarwal",
+      "handle": "adityaag",
+      "kind": "chatter",
+      "headline_zh": "觉得印度 IndiGo 的飞机餐比美国航司的更新鲜、更有味",
+      "headline_en": "Agarwal finds IndiGo's meals fresher and more flavorful than those on US airlines",
+      "points": [],
+      "summary_en": "Agarwal finds IndiGo's meals fresher and more flavorful than those on US airlines",
+      "summary_zh": "觉得印度 IndiGo 的飞机餐比美国航司的更新鲜、更有味",
+      "slang": [],
+      "keywords": [],
+      "tweets": [
+        {
+          "id": "2129159307354931521",
+          "text": "Ok so why is it that food on Indian airlines (Indigo) is so much better than US airlines? \n\nIt is fresher, more flavorful and feels like a better fit for in-the-air food.\n\nThe quality difference is huge!",
+          "url": "https://x.com/adityaag/status/2129159307354931521",
+          "likes": 347,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Sam Altman",
+      "handle": "sama",
+      "kind": "chatter",
+      "headline_zh": "公开向 Anthropic 表达谢意",
+      "headline_en": "Altman publicly thanks Anthropic",
+      "points": [],
+      "summary_en": "Altman publicly thanks Anthropic",
+      "summary_zh": "公开向 Anthropic 表达谢意",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "The little dot that could",
+          "ipa": "",
+          "definition_zh": "套用童书《The Little Engine That Could》的标题，打趣地赞扬看似弱小却能成事的主角。",
+          "example_zh": "Altman 把原题中的小火车换成「dot」，让一个小点成了出人意料地有本事的主角。具体所指要看链接内容。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2129286759980941733",
+          "text": "Very much appreciate this from Anthropic! https://t.co/qN8lEzNz2E",
+          "url": "https://x.com/sama/status/2129286759980941733",
+          "likes": 11306,
+          "summary_en": null
+        },
+        {
+          "id": "2129287327281508447",
+          "text": "This is an interesting phenomenon: https://t.co/yKbrVCZbX3",
+          "url": "https://x.com/sama/status/2129287327281508447",
+          "likes": 4609,
+          "summary_en": null
+        },
+        {
+          "id": "2129317661616337322",
+          "text": "The little dot that could: https://t.co/7HH3cayq3f",
+          "url": "https://x.com/sama/status/2129317661616337322",
+          "likes": 359,
+          "summary_en": null
+        }
+      ]
+    }
+  ],
+  "podcasts": [
+    {
+      "name": "AI & I by Every",
+      "title": "Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried",
+      "url": "https://www.youtube.com/watch?v=8EVMh017XPk",
+      "summary_en": "When everyone can add features, a product can sprawl. The team still needs a clear idea of what the product does and where its scope ends.",
+      "summary_zh": "人人都能加功能，产品就容易越做越散。团队得先想清楚产品要解决什么问题，才能判断哪些功能该加、哪些该舍。"
+    }
+  ],
+  "blogs": [],
+  "vocab": [
+    {
+      "word": "papercut",
+      "ipa": "/ˈpeɪpərkʌt/",
+      "pos": "noun",
+      "definition_en": "A small but irritating problem in a product or user experience.",
+      "definition_zh": "产品或用户体验中细小却令人烦恼的问题。",
+      "synonyms": [
+        "minor annoyance",
+        "rough edge"
+      ],
+      "example_en": "The team fixed several papercuts in the chat interface.",
+      "example_zh": "团队修复了聊天界面中几个恼人的小问题。"
+    },
+    {
+      "word": "ballooned",
+      "ipa": "/bəˈluːnd/",
+      "pos": "verb",
+      "definition_en": "Grew rapidly to an unusually large size.",
+      "definition_zh": "迅速膨胀到异常大的规模。",
+      "synonyms": [
+        "swelled",
+        "expanded"
+      ],
+      "example_en": "The controller ballooned to 64,000 lines of code.",
+      "example_zh": "这个控制器膨胀到了六万四千行代码。"
+    },
+    {
+      "word": "precision",
+      "ipa": "/prɪˈsɪʒən/",
+      "pos": "noun",
+      "definition_en": "The quality of being exact and accurate.",
+      "definition_zh": "精确、准确的程度。",
+      "synonyms": [
+        "accuracy",
+        "exactness"
+      ],
+      "example_en": "The update improved the precision of the app’s layout.",
+      "example_zh": "这次更新提高了应用界面布局的精确度。"
+    },
+    {
+      "word": "monitored",
+      "ipa": "/ˈmɑːnɪtərd/",
+      "pos": "verb",
+      "definition_en": "Watched or checked over a period of time.",
+      "definition_zh": "在一段时间内持续观察或检查。",
+      "synonyms": [
+        "observed",
+        "tracked"
+      ],
+      "example_en": "The system’s performance was monitored after the rewrite.",
+      "example_zh": "重写完成后，团队持续监测系统性能。"
+    },
+    {
+      "word": "uncanny",
+      "ipa": "/ʌnˈkæni/",
+      "pos": "adj",
+      "definition_en": "Strangely realistic or familiar in a way that can feel unsettling.",
+      "definition_zh": "逼真或熟悉得有些奇异，甚至令人不安的。",
+      "synonyms": [
+        "eerie",
+        "unsettling"
+      ],
+      "example_en": "The avatar’s facial expressions looked uncanny.",
+      "example_zh": "那个虚拟形象的面部表情逼真得有些诡异。"
+    },
+    {
+      "word": "compounding",
+      "ipa": "/kəmˈpaʊndɪŋ/",
+      "pos": "adj",
+      "definition_en": "Building on earlier gains so that the benefits grow over time.",
+      "definition_zh": "在先前成果上不断积累、使收益随时间增长的。",
+      "synonyms": [
+        "cumulative",
+        "snowballing"
+      ],
+      "example_en": "Better tests can have a compounding effect on development speed.",
+      "example_zh": "更完善的测试能对开发速度产生持续累积的积极影响。"
+    },
+    {
+      "word": "verification",
+      "ipa": "/ˌverɪfɪˈkeɪʃən/",
+      "pos": "noun",
+      "definition_en": "The process of checking that something is correct or meets requirements.",
+      "definition_zh": "检查某事是否正确或符合要求的过程。",
+      "synonyms": [
+        "validation",
+        "checking"
+      ],
+      "example_en": "Each release goes through thousands of verifications.",
+      "example_zh": "每次发布都要经过数千项验证。"
+    }
+  ],
+  "quote": {
+    "text_en": "The best way to predict the future is to invent it.",
+    "text_zh": "预测未来的最好方式，就是亲手创造未来。",
+    "author": "Alan Kay"
+  },
+  "slang_glossary": [
+    {
+      "term": "papercut",
+      "definition_en": "A small, recurring usability problem.",
+      "definition_zh": "反复影响体验的细小问题。"
+    },
+    {
+      "term": "architectural debt",
+      "definition_en": "Future maintenance costs caused by earlier software design choices.",
+      "definition_zh": "早期软件架构决策给后续维护带来的负担。"
+    },
+    {
+      "term": "chat view controller",
+      "definition_en": "An iOS component that manages a chat screen’s behavior and display.",
+      "definition_zh": "管理 iOS 聊天页面行为和显示的组件。"
+    },
+    {
+      "term": "rewrite",
+      "definition_en": "A substantial reimplementation of existing software.",
+      "definition_zh": "对现有软件进行大规模重新编写。"
+    },
+    {
+      "term": "metrics are up across the board",
+      "definition_en": "The measured results improved in every area being discussed.",
+      "definition_zh": "所讨论的各项指标都有所改善。"
+    },
+    {
+      "term": "heads down",
+      "definition_en": "Deeply focused on work, often with little public activity.",
+      "definition_zh": "埋头专注于工作，通常较少对外发声。"
+    },
+    {
+      "term": "avatar",
+      "definition_en": "A digital representation of a person or character.",
+      "definition_zh": "代表真人或角色的数字形象。"
+    },
+    {
+      "term": "uncanny valley",
+      "definition_en": "The discomfort people may feel when a humanlike creation looks almost, but not quite, real.",
+      "definition_zh": "仿真人物看起来几乎像真人、却又不完全真实时可能引发的不适感。"
+    },
+    {
+      "term": "AI psychosis",
+      "definition_en": "An informal, nonclinical label for distressing beliefs or behavior that someone associates with AI interactions.",
+      "definition_zh": "非临床用语，指有人认为与 AI 互动有关的令人困扰的信念或行为。"
+    },
+    {
+      "term": "MCP",
+      "definition_en": "Model Context Protocol, a standard for connecting AI applications to external tools and data.",
+      "definition_zh": "模型上下文协议，一种连接 AI 应用与外部工具、数据的标准。"
+    },
+    {
+      "term": "grounding",
+      "definition_en": "Connecting an AI response to relevant external information or evidence.",
+      "definition_zh": "让 AI 的回答依据相关外部信息或证据。"
+    },
+    {
+      "term": "core tests",
+      "definition_en": "The main tests used to check essential software behavior.",
+      "definition_zh": "检查软件核心功能的主要测试。"
+    },
+    {
+      "term": "verification loop",
+      "definition_en": "A repeated cycle of making changes, checking results, and using feedback to improve.",
+      "definition_zh": "反复修改、检查结果并利用反馈改进的循环。"
+    },
+    {
+      "term": "land PRs",
+      "definition_en": "Get pull requests reviewed, accepted, and merged into a codebase.",
+      "definition_zh": "让拉取请求通过审核并合并到代码库。"
+    },
+    {
+      "term": "ASI",
+      "definition_en": "Artificial superintelligence: hypothetical AI that greatly exceeds human intelligence.",
+      "definition_zh": "人工超级智能：假设中能力远超人类的 AI。"
+    },
+    {
+      "term": "distillation",
+      "definition_en": "A technique for training a smaller AI model using outputs or guidance from a larger model.",
+      "definition_zh": "利用较大模型的输出或指导来训练较小 AI 模型的技术。"
+    },
+    {
+      "term": "bitter lesson",
+      "definition_en": "The idea that general methods benefiting from more computation often outperform approaches built mainly on human expertise.",
+      "definition_zh": "一种观点：能随计算量增长而提升的通用方法，往往胜过主要依靠人工设计知识的方法。"
+    },
+    {
+      "term": "CLI",
+      "definition_en": "Command-line interface, a way to operate software by typing commands.",
+      "definition_zh": "命令行界面，通过输入命令来操作软件的方式。"
+    }
+  ],
+  "stats": {
+    "builders": 11,
+    "podcasts": 1,
+    "blogs": 0,
+    "totalTweets": 22,
+    "feedGeneratedAt": "2026-12-06T06:28:02.738Z"
+  }
+}
