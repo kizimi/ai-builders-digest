@@ -1,0 +1,859 @@
+{
+  "date": "2026-12-07",
+  "builders": [
+    {
+      "name": "Swyx",
+      "handle": "swyx",
+      "kind": "opinion",
+      "headline_zh": "swyx 主张用系统工程方法建设 AI 应用",
+      "headline_en": "AI engineering needs a systems approach",
+      "points": [
+        {
+          "zh": "swyx 认为，AI 工程不能只靠模型升级或个人品味；它需要像机器学习工程一样，建立可信的系统方法。",
+          "en": "swyx argues that AI engineering needs the systems discipline that has made ML engineering credible.",
+          "tweet_id": "2129719320594812968",
+          "url": "https://x.com/swyx/status/2129719320594812968"
+        }
+      ],
+      "summary_en": "AI engineering needs a systems approach",
+      "summary_zh": "swyx 主张用系统工程方法建设 AI 应用",
+      "slang": [
+        {
+          "term": "taste",
+          "definition_en": "Judgment about what to build and how it should feel.",
+          "definition_zh": "对产品方向和体验的判断力。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "systems approach",
+          "ipa": "",
+          "definition_zh": "系统方法从整体出发，关注各个环节如何相互影响。",
+          "example_zh": "swyx 认为，判断 AI 工程做得好不好，要看模型、工具和流程如何配合；单说某个模型更强，说服力有限。"
+        },
+        {
+          "phrase": "bottleneck",
+          "ipa": "/ˈbɑːtəlnek/",
+          "definition_zh": "指限制整个系统表现或进度的关键环节。",
+          "example_zh": "他接连引用两句流行说法，一句把审美判断称为「瓶颈」，另一句把雄心称为「瓶颈」。他在质疑这种说法，并未认定其中某项就是瓶颈。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2129719320594812968",
+          "text": "🆕 The Case for AI Systems Engineering\n\nhttps://t.co/aNzQH4acgK\n\n\"Software is solved\"\n\"Taste is the bottleneck\"\n\"Ambition is the bottleneck\"\n\"Try my skill, it changes everything\"\n\"Introducing NewModel, our most powerful model yet\"\n\nCool... but fundamentally unserious!\n\nAI Engineering needs a systems approach, the way ML Engineering has built up a lot of real credibility over time. \n\nnew talk livestreaming now at @aiDotEngineer Sydney! https://t.co/TrYdeQnB96\n\nthanks for having me!",
+          "url": "https://x.com/swyx/status/2129719320594812968",
+          "likes": 170,
+          "summary_en": "Claims that software is solved and announcements of ever-stronger models do little to establish AI engineering as a credible discipline. A systems approach could give it the rigor that machine learning engineering has developed over time."
+        },
+        {
+          "id": "2129546502762860847",
+          "text": "￼\naussie mcdonalds wifi does not disappoint https://t.co/nxqmnsyTVp",
+          "url": "https://x.com/swyx/status/2129546502762860847",
+          "likes": 94,
+          "summary_en": null
+        },
+        {
+          "id": "2129799456371687777",
+          "text": "chinese\n\nhttps://t.co/r2jZUyKf6X",
+          "url": "https://x.com/swyx/status/2129799456371687777",
+          "likes": 1,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "kind": "opinion",
+      "headline_zh": "Spawn 更担心 AI 算力投入不足，而非每月花费300万美元",
+      "headline_en": "Spawn worries more about underspending on AI than its $3 million monthly token bill",
+      "points": [
+        {
+          "zh": "Spawn 每月花约300万美元购买 AI 模型调用量，并逐笔追踪回报。团队认为，过度节省可能拖慢 iOS 开发和 AI 游戏探索。",
+          "en": "Spawn spends about $3 million a month on model tokens and tracks their returns. Its bigger concern is missing product opportunities by spending too little.",
+          "tweet_id": "2129742732054921540",
+          "url": "https://x.com/petergyang/status/2129742732054921540"
+        },
+        {
+          "zh": "petergyang 批评政客在 Jacky 事件后只表达哀悼，却没有提出让纽约地铁更安全的具体政策。",
+          "en": "He criticizes politicians for offering condolences after Jacky's case without proposing specific subway safety policies.",
+          "tweet_id": "2129785122526519305",
+          "url": "https://x.com/petergyang/status/2129785122526519305"
+        }
+      ],
+      "summary_en": "Spawn worries more about underspending on AI than its $3 million monthly token bill",
+      "summary_zh": "Spawn 更担心 AI 算力投入不足，而非每月花费300万美元",
+      "slang": [
+        {
+          "term": "tokens",
+          "definition_en": "Units used to measure and bill AI model input and output.",
+          "definition_zh": "计量和收费 AI 模型输入、输出的单位。"
+        },
+        {
+          "term": "ROI",
+          "definition_en": "Return on investment.",
+          "definition_zh": "投资回报率。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "tokens",
+          "ipa": "/ˈtoʊkənz/",
+          "definition_zh": "指模型处理或生成文本时使用的基本单位，也常用于计费。",
+          "example_zh": "Spawn 每月在 tokens 上花 300 万美元。受访者说，团队能追踪这些用量花在哪项工作上，再判断花得值不值。"
+        },
+        {
+          "phrase": "ROI",
+          "ipa": "",
+          "definition_zh": "是投资回报率的缩写，用来衡量一笔投入带来了多少回报。",
+          "example_zh": "Peter 问每月 300 万美元的模型开销是否划算，受访者用「ROI of every token」强调他们会把回报追踪到具体用量。"
+        },
+        {
+          "phrase": "opportunity cost",
+          "ipa": "",
+          "definition_zh": "机会成本指作出一种选择时，所放弃的最佳替代选择的价值。",
+          "example_zh": "对 Spawn 来说，少花钱也有代价：iOS 开发可能变慢，下一款突破性的 AI 游戏也可能先出现在别的平台。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2129785122526519305",
+          "text": "I have seen alot of politicians post about Jacky along the lines of \"my heart goes out to...\" and \"my thoughts and prayers are with...\" \n\nI have not seen a single one list what specific policies they're actually going to fight for to make sure this doesn't happen again and to make NYC's subways safe.\n\nIt's hard not to be disillusioned by all this.",
+          "url": "https://x.com/petergyang/status/2129785122526519305",
+          "likes": 199,
+          "summary_en": null
+        },
+        {
+          "id": "2129742732054921540",
+          "text": "I asked @jsnnsa at @spawn: \"Are you worried about the ROI of spending $3M / month on tokens?\"\n\nHis answer:\n\nWe track the ROI of every token very carefully, in a way you couldn't do with human labor. We know where every token was spent and whether it was regrettable or worth it.\n\nBut we're actually more worried about the opportunity cost of not spending enough [on tokens].\n\nIf we got conservative and spent only a little on tokens, maybe we aren't able to do iOS as fast. Or maybe the first big superhuman AI game isn't built on Spawn.\n\nSo our main goal is to figure out how many dollars of tokens we can deploy productively.\"\n\n📌 Watch our full episode here: https://t.co/DQer8P4J21",
+          "url": "https://x.com/petergyang/status/2129742732054921540",
+          "likes": 20,
+          "summary_en": "Spawn spends $3 million a month on tokens and tracks which uses pay off. Its bigger concern is that underspending could slow its iOS work or cost it a breakthrough game, so it wants to find how much it can spend productively."
+        },
+        {
+          "id": "2129739138832408954",
+          "text": "This level and the bank level in GTA 6 are some of the best I ever played in all my years of gaming. Just insane.\n\nAlso getting Michael Jai White to voice the character is genius. https://t.co/LiGzzMkSKO",
+          "url": "https://x.com/petergyang/status/2129739138832408954",
+          "likes": 17,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "kind": "chatter",
+      "headline_zh": "Replit 欢迎 Anything 用户加入",
+      "headline_en": "Replit welcomes Anything users",
+      "points": [
+        {
+          "zh": "amasad 感谢 Anything 团队将用户托付给 Replit，并欢迎这些用户继续在 Replit 上构建产品。",
+          "en": "amasad thanks the Anything team for entrusting its users to Replit and welcomes them to keep building there.",
+          "tweet_id": "2129772254515143085",
+          "url": "https://x.com/amasad/status/2129772254515143085"
+        }
+      ],
+      "summary_en": "Replit welcomes Anything users",
+      "summary_zh": "Replit 欢迎 Anything 用户加入",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "entrusting us with your users",
+          "ipa": "",
+          "definition_zh": "指基于信任，把服务用户的责任托付给我们。",
+          "example_zh": "Replit 用这句话感谢 Anything 团队。这里的「entrust A with B」里，A 是接受托付的 Replit，B 是今后需要它支持的用户。"
+        },
+        {
+          "phrase": "Self-Improving Software",
+          "ipa": "",
+          "definition_zh": "指能够根据反馈或运行结果改进自身表现的软件。",
+          "example_zh": "他用这个短语作另一条推文的标题，点出链接的主题；推文本身没有说明软件如何实现自我改进。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2129772254515143085",
+          "text": "Respect to the Anything team for what they built and thank you for entrusting us with your users.\n\nTo the Anything community: welcome to Replit! We’re excited to have you and look forward to helping you continue building 🚀 https://t.co/QjYE2tYSUa",
+          "url": "https://x.com/amasad/status/2129772254515143085",
+          "likes": 228,
+          "summary_en": null
+        },
+        {
+          "id": "2129682794674827401",
+          "text": "It’s been really cool to randomly see people in NYC on @infinitemachine bikes! https://t.co/OqI3ZWlV6s",
+          "url": "https://x.com/amasad/status/2129682794674827401",
+          "likes": 79,
+          "summary_en": null
+        },
+        {
+          "id": "2129777539749122390",
+          "text": "Self-Improving Software https://t.co/7Q0BA4RjOU",
+          "url": "https://x.com/amasad/status/2129777539749122390",
+          "likes": 42,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "kind": "opinion",
+      "headline_zh": "rauchg 认为超级智能代理会增加富足与闲暇",
+      "headline_en": "Superintelligent agents could create abundance and free time",
+      "points": [
+        {
+          "zh": "rauchg 预测，超级智能 AI 代理会创造更多资源，让工作更灵活，并使人们有更多时间陪伴家人。",
+          "en": "rauchg predicts that superintelligent agents will create abundance, make work more flexible, and leave more time for family.",
+          "tweet_id": "2129643931940147708",
+          "url": "https://x.com/rauchg/status/2129643931940147708"
+        },
+        {
+          "zh": "他认为本地与云端代理无需二选一；Vercel Board 可协调代理跨本地、云端及混合环境工作。",
+          "en": "He rejects a choice between local and remote agents, saying Vercel Board coordinates work across local, cloud, and hybrid environments.",
+          "tweet_id": "2129681590657888542",
+          "url": "https://x.com/rauchg/status/2129681590657888542"
+        }
+      ],
+      "summary_en": "Superintelligent agents could create abundance and free time",
+      "summary_zh": "rauchg 认为超级智能代理会增加富足与闲暇",
+      "slang": [
+        {
+          "term": "async",
+          "definition_en": "Work that does not require everyone to act at the same time.",
+          "definition_zh": "无需所有人同时在线的异步工作。"
+        },
+        {
+          "term": "model agnostic",
+          "definition_en": "Designed to work with multiple AI models.",
+          "definition_zh": "可兼容多种 AI 模型。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "superintelligent agents",
+          "ipa": "",
+          "definition_zh": "指设想中智能水平超越人类、能自主执行任务的 AI 智能体。",
+          "example_zh": "rauchg 预测，这类智能体普及后会创造充裕的资源，让人有更多时间陪伴家人。"
+        },
+        {
+          "phrase": "async",
+          "ipa": "/ˈeɪsɪŋk/",
+          "definition_zh": "是 asynchronous 的简称，在工作中指协作双方可以在不同时间推进任务。",
+          "example_zh": "他说工作会变得「more async」，意思是人们有更多工作可以交出去，之后再接着处理，时间安排也就更灵活。"
+        },
+        {
+          "phrase": "false dichotomy",
+          "ipa": "",
+          "definition_zh": "指把可以并存或还有其他可能的选项说成非此即彼。",
+          "example_zh": "他用这个词质疑「智能体该在本地还是远程运行」的问法，因为同一项工作可以由本地和云端的智能体协同完成。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2129643931940147708",
+          "text": "Contrary to what you'd think, the proliferation of superintelligent agents will create overwhelming abundance and free up our time. As work becomes more async, we can go back to having large families, being pro-life, and spending time with loved ones, as God willed.",
+          "url": "https://x.com/rauchg/status/2129643931940147708",
+          "likes": 4001,
+          "summary_en": null
+        },
+        {
+          "id": "2129681590657888542",
+          "text": "Local vs remote agents is a false dichotomy. Everywhere agents. 𝚟𝚎𝚛𝚌𝚎𝚕 𝚋𝚘𝚊𝚛𝚍 helps agents coordinate work across local, cloud and hybrid. Harness &amp; model agnostic, BYO subscriptions, what-have-you. There will never be *one* agent, model, or factory. Ride the wave.",
+          "url": "https://x.com/rauchg/status/2129681590657888542",
+          "likes": 439,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "kind": "opinion",
+      "headline_zh": "企业采用 AI 代理，关键在于持续重构工作流程",
+      "headline_en": "Enterprise AI agents require ongoing workflow redesign",
+      "points": [
+        {
+          "zh": "levie 认为，企业要从把 AI 当聊天工具，转向用代理自动完成业务工作。模型持续进步，也意味着企业需要反复测试旧方案、更新已有流程。",
+          "en": "levie argues that enterprises must redesign workflows around agents that perform work. As models improve, they will need to revisit failed ideas and update existing processes.",
+          "tweet_id": "2129770794431746428",
+          "url": "https://x.com/levie/status/2129770794431746428"
+        }
+      ],
+      "summary_en": "Enterprise AI agents require ongoing workflow redesign",
+      "summary_zh": "企业采用 AI 代理，关键在于持续重构工作流程",
+      "slang": [
+        {
+          "term": "FDE",
+          "definition_en": "Forward deployed engineer who helps customers implement technology.",
+          "definition_zh": "深入客户现场、协助技术落地的工程师。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "implementation layer",
+          "ipa": "",
+          "definition_zh": "这里指把已有技术部署到客户业务中并使其实际发挥作用的环节。",
+          "example_zh": "Levie 看到的商机在于帮企业部署 AI 智能体、调整工作流程，并跟进后续技术更新。"
+        },
+        {
+          "phrase": "rearchitecting their workflows",
+          "ipa": "",
+          "definition_zh": "指重新设计工作流程的整体结构，包括步骤如何衔接以及任务如何分配。",
+          "example_zh": "他认为，让员工各自使用聊天工具只能改善部分个人任务；要让智能体承担实际工作，企业还得重新设计整套流程。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2129770794431746428",
+          "text": "Such a huge opportunity in the implementation layer of AI right now. \n\nAlmost every single enterprise out there will need support in implementing AI agents, rearchitecting their workflows to get the full value from them, and inevitably keeping up with the constantly progressing updates that keep coming. \n\nMost organizations are still stuck in thinking about AI as a tool you chat with, instead of a system that helps automate work for you. The difference in how you implement these two approaches is massive. One is about end users self adopting the tech to improve their personal productivity, the other is about reimagining the underlying business outcome.\n\nFew companies are filled with talent that can drive the fusion of technology and process. It’s a rare skill, and even if you have it, often your view of the tech is what’s out of date and falls behind. Tons of opportunity for the FDEs and firms that can actually help enterprises rewire their organizations to the full benefit of AI. And it’s not a one time thing. \n\nOne of the challenges with the rate of AI progress is that you have to regularly go back and try the thing that didn’t work before to see if it now works, and you have to constantly re-implement the thing that was working to get far more output from it. \n\nIn every other form of technology the updates are relatively slow and far more linear in most cases making it much easier to keep track of. This is hard enough for individuals to keep up, and often even harder for large enterprises. This is why there’s so much opportunity.",
+          "url": "https://x.com/levie/status/2129770794431746428",
+          "likes": 723,
+          "summary_en": "Moving from individual chatbot use to agents that automate business workflows creates an opportunity for engineers and firms that can redesign how enterprises work. The demand is ongoing because model improvements make it worth retrying failed approaches and revisiting workflows that already work."
+        }
+      ]
+    },
+    {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "kind": "chatter",
+      "headline_zh": "garrytan 呼吁改革加州大学招生制度",
+      "headline_en": "garrytan calls for University of California admissions reform",
+      "points": [
+        {
+          "zh": "garrytan 批评加州大学招生中的姿态表态与实际结果，并呼吁改革该体系。",
+          "en": "garrytan criticizes the gap between public posturing and outcomes in University of California admissions and calls for reform.",
+          "tweet_id": "2129650315402289607",
+          "url": "https://x.com/garrytan/status/2129650315402289607"
+        }
+      ],
+      "summary_en": "garrytan calls for University of California admissions reform",
+      "summary_zh": "garrytan 呼吁改革加州大学招生制度",
+      "slang": [
+        {
+          "term": "virtue signal",
+          "definition_en": "A public display of moral values, often criticized as performative.",
+          "definition_zh": "公开展示道德立场，常带有只做姿态的批评意味。"
+        },
+        {
+          "term": "red pill",
+          "definition_en": "Internet shorthand for accepting a supposedly uncomfortable truth.",
+          "definition_zh": "网络用语，指接受自认为不舒服的真相。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "Virtue signal",
+          "ipa": "",
+          "definition_zh": "是一种带贬义的说法，指用公开表态来展示自己的道德立场。",
+          "example_zh": "Garry 用这个说法批评他眼中的大学招生做法，认为其表态与实际成效有落差，并呼吁改革加州大学系统。"
+        },
+        {
+          "phrase": "Take the red pill",
+          "ipa": "",
+          "definition_zh": "源自《黑客帝国》的网络用语，表示抛开原有认知，接受说话者所认定的隐藏真相。",
+          "example_zh": "他在另一条推文中用这句祈使句给链接配文，以「醒悟过来」的口吻邀请读者点开，但没有在正文中说明所指的真相。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2129650315402289607",
+          "text": "Virtue signal and bad outcomes in college admissions looks like this\n\nReform the University of California system https://t.co/lxGY5tQG9Y",
+          "url": "https://x.com/garrytan/status/2129650315402289607",
+          "likes": 373,
+          "summary_en": null
+        },
+        {
+          "id": "2129646148705276412",
+          "text": "Take the red pill https://t.co/I7PnIBqmaj",
+          "url": "https://x.com/garrytan/status/2129646148705276412",
+          "likes": 158,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Matt Turck",
+      "handle": "mattturck",
+      "kind": "chatter",
+      "headline_zh": "mattturck 调侃非 AI 创业者参加风投活动",
+      "headline_en": "mattturck jokes about a non-AI founder at a VC event",
+      "points": [
+        {
+          "zh": "mattturck 用一则简短玩笑调侃非 AI 创业者参加风投活动的处境。",
+          "en": "mattturck makes a brief joke about a non-AI founder attending a venture capital event.",
+          "tweet_id": "2129641116244775281",
+          "url": "https://x.com/mattturck/status/2129641116244775281"
+        }
+      ],
+      "summary_en": "mattturck jokes about a non-AI founder at a VC event",
+      "summary_zh": "mattturck 调侃非 AI 创业者参加风投活动",
+      "slang": [
+        {
+          "term": "VC",
+          "definition_en": "Venture capital.",
+          "definition_zh": "风险投资。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "VC event",
+          "ipa": "",
+          "definition_zh": "指风险投资圈的活动，VC 是 venture capital 的缩写。",
+          "example_zh": "短句把一位不做 AI 的创始人放在风投活动现场，笑点来自一种暗示：在人人关注 AI 的场合，这位创始人显得格外突出。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2129641116244775281",
+          "text": "Non-AI founder at a VC event  https://t.co/5F7mAhWfOf",
+          "url": "https://x.com/mattturck/status/2129641116244775281",
+          "likes": 755,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "kind": "opinion",
+      "headline_zh": "视频 AI 应改善真人画面，而非生成替身",
+      "headline_en": "Video AI should enhance real footage rather than generate an avatar",
+      "points": [
+        {
+          "zh": "zarazhangrui 更想用 AI 改善视频中的发型、光线和背景，而不是生成看起来不真实的画面或虚拟分身。",
+          "en": "zarazhangrui wants AI to improve hair, lighting, and backgrounds in real video, rather than generate artificial-looking footage or an avatar.",
+          "tweet_id": "2129636669037199598",
+          "url": "https://x.com/zarazhangrui/status/2129636669037199598"
+        }
+      ],
+      "summary_en": "Video AI should enhance real footage rather than generate an avatar",
+      "summary_zh": "视频 AI 应改善真人画面，而非生成替身",
+      "slang": [
+        {
+          "term": "avatar",
+          "definition_en": "A digital stand-in for a person.",
+          "definition_zh": "代表真人出镜的虚拟形象。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "enhancement",
+          "ipa": "/ɪnˈhænsmənt/",
+          "definition_zh": "在视频处理中指以已有画面为基础，改善其视觉效果。",
+          "example_zh": "她想保留真人出镜的素材，让 AI 修饰头发、改善光线和背景，这就是她说的「enhancement」。"
+        },
+        {
+          "phrase": "generation",
+          "ipa": "/ˌdʒenəˈreɪʃən/",
+          "definition_zh": "在 AI 视频语境中指由模型合成新的画面或视频内容。",
+          "example_zh": "她用这个词指 AI 生成视频画面的做法，并表示这类画面在她看来显得不自然。"
+        },
+        {
+          "phrase": "avatar",
+          "ipa": "/ˈævətɑr/",
+          "definition_zh": "指在数字环境中代表本人的虚拟形象。",
+          "example_zh": "这里的 avatar 指可以替她出镜的数字替身；她希望观众看到的仍是镜头拍下的本人。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2129636669037199598",
+          "text": "When it comes to video, personally I don't need AI to do the \"generation\"; it looks fake. I just need it to do \"enhancement\": just make my hair look good on bad hair days; make my lighting & background look good even when I don't have a professional environment\n\nAnd no I don't want an avatar, I still want to be me",
+          "url": "https://x.com/zarazhangrui/status/2129636669037199598",
+          "likes": 76,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "kind": "launch",
+      "headline_zh": "Nock 推出本地运行的创业融资材料点评工具",
+      "headline_en": "Nock offers local feedback on fundraising pitches",
+      "points": [
+        {
+          "zh": "nikunj 重新推出 Nock：上传融资演示稿或备忘录，即可在本地获得 AI 点评。早期已有六位创始人试用。",
+          "en": "nikunj reintroduces Nock, which gives locally run AI feedback on pitch decks and memos. Six founders have tried an early version.",
+          "tweet_id": "2129725398141542786",
+          "url": "https://x.com/nikunj/status/2129725398141542786"
+        },
+        {
+          "zh": "他建议创业者在新模型发布后继续动手构建，并每隔三到六个月重新评估目标和产品路线。",
+          "en": "He advises founders to keep building after new model releases and reassess their ambition and roadmap every three to six months.",
+          "tweet_id": "2129637345133732263",
+          "url": "https://x.com/nikunj/status/2129637345133732263"
+        }
+      ],
+      "summary_en": "Nock offers local feedback on fundraising pitches",
+      "summary_zh": "Nock 推出本地运行的创业融资材料点评工具",
+      "slang": [
+        {
+          "term": "deck",
+          "definition_en": "A slide presentation used to pitch a startup.",
+          "definition_zh": "用于介绍创业项目的融资演示稿。"
+        },
+        {
+          "term": "benchmarks",
+          "definition_en": "Standardized tests used to compare model performance.",
+          "definition_zh": "比较模型表现的标准化测试。"
+        },
+        {
+          "term": "roadmap",
+          "definition_en": "A plan for upcoming product work.",
+          "definition_zh": "产品后续开发计划。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "deck",
+          "ipa": "/dek/",
+          "definition_zh": "在创业融资语境中指向投资人介绍公司的路演幻灯片。",
+          "example_zh": "「Drop your deck or memo」是让创始人把路演幻灯片或融资备忘录交给 Nock，让它点评材料。"
+        },
+        {
+          "phrase": "fully local to your setup",
+          "ipa": "",
+          "definition_zh": "指整个处理过程都在使用者自己的计算环境中运行。",
+          "example_zh": "Nikunj 用这句话说明 Nock 在哪里分析融资材料：生成反馈的工作就在创始人自己的设备或本地环境中完成。"
+        },
+        {
+          "phrase": "roast",
+          "ipa": "/roʊst/",
+          "definition_zh": "在网络口语中指用尖锐、常带玩笑意味的方式吐槽或挑毛病。",
+          "example_zh": "他请大家试用 Nock 后尽管「roast」，意思是欢迎直说产品哪里做得差，语气比普通的「give feedback」更随意。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2129725398141542786",
+          "text": "I unfortunately don’t have time to help everyone with their pitches, and heard the fundraising experts charge an arm and leg, so decided to put Neon, Astra and Fable to work..\n\n(Re) introducing Nock. Drop your deck or memo, get human-like feedback, fully local to your setup.\n\nHad so much fun grading a LOT of outputs over the last two weeks and having each model continuously neg each other. \n\nIt’s not perfect by any means but early feedback is positive from the six founders that I sent this to. \n\nTry it and roast / give feedback! \n\nhttps://t.co/MKLOY13b5Q",
+          "url": "https://x.com/nikunj/status/2129725398141542786",
+          "likes": 123,
+          "summary_en": "Nock runs locally and gives founders feedback on pitch decks and fundraising memos. Six founders who tried it gave positive early feedback."
+        },
+        {
+          "id": "2129637345133732263",
+          "text": "The greatest antidote to ANY psychosis is to build.. every day, consistently. \n\nTalking to builders, they feel a lot of anxiety and uncertainty, but then the best ones have gotten used to the following cycle:\n\n> new model comes out with insane benchmarks\n\n> you think it’s so over\n\n> you build using the model and realize “well there are so many shapes it can’t do yet”*\n\n> you carry on and keep selling to your audience (developers, company etc)\n\n> they continue to need more help and you continue to print. \n\n> rinse and repeat\n\n* the only caveat here is your ambition needs to continue to be high and you’re constantly staying ahead of the models. this is what’s different about this era that every 3-6 months you’re reassessing your ambition and roadmap. it’s uncomfortable for a LOT of people.",
+          "url": "https://x.com/nikunj/status/2129637345133732263",
+          "likes": 71,
+          "summary_en": "Building with each new model can ease the anxiety its benchmarks provoke by revealing what it still cannot do and where customers still need help. Staying ahead means reassessing ambitions and product plans every three to six months."
+        }
+      ]
+    },
+    {
+      "name": "Sam Altman",
+      "handle": "sama",
+      "kind": "opinion",
+      "headline_zh": "sama 建议用 ChatGPT 寻找可省下的开支",
+      "headline_en": "sama suggests using ChatGPT to find savings",
+      "points": [
+        {
+          "zh": "sama 建议 Plus 用户让 ChatGPT 查找闲置订阅、可申请的退款和可协商的账单；他认为省下的钱有机会超过订阅费。",
+          "en": "sama suggests asking ChatGPT Plus to find unused subscriptions, eligible refunds, and negotiable bills. He thinks the savings could exceed the subscription cost.",
+          "tweet_id": "2129644484980085159",
+          "url": "https://x.com/sama/status/2129644484980085159"
+        }
+      ],
+      "summary_en": "sama suggests using ChatGPT to find savings",
+      "summary_zh": "sama 建议用 ChatGPT 寻找可省下的开支",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "eligible refunds",
+          "ipa": "",
+          "definition_zh": "指按相关条款有资格申请的退款。",
+          "example_zh": "他建议让 ChatGPT 帮忙找出哪些已付款项符合退款条件，把可能追回的钱算作订阅带来的节省。"
+        },
+        {
+          "phrase": "negotiate lower rates",
+          "ipa": "",
+          "definition_zh": "指与收费方协商，争取调低服务费率。",
+          "example_zh": "他把协商降价列为一种省钱方式：即使保留某项服务，也可能通过谈低费率来减少后续支出。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2129644484980085159",
+          "text": "If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc) I think you will have a good chance of saving more money than the cost of ChatGPT!",
+          "url": "https://x.com/sama/status/2129644484980085159",
+          "likes": 20429,
+          "summary_en": null
+        }
+      ]
+    }
+  ],
+  "podcasts": [
+    {
+      "name": "Latent Space",
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "url": "https://www.youtube.com/watch?v=w-qJVSKI0zk",
+      "summary_en": "The discussion points to renewed interest in model pre-training after a period of focus on reinforcement learning. It also notes that agents have become much better at writing computational kernels.",
+      "summary_zh": "模型预训练正重新受到关注，此前业界更聚焦强化学习。节目还提到，AI 代理编写底层计算程序的能力比去年明显提升。"
+    }
+  ],
+  "blogs": [],
+  "vocab": [
+    {
+      "word": "bottleneck",
+      "ipa": "/ˈbɑːtəlnek/",
+      "pos": "noun",
+      "definition_en": "The part of a process that limits how quickly the whole process can move.",
+      "definition_zh": "瓶颈；限制整个流程速度的环节。",
+      "synonyms": [
+        "limiting factor",
+        "constraint"
+      ],
+      "example_en": "The model writes code in seconds, but reviewing its changes is still the bottleneck.",
+      "example_zh": "模型几秒钟就能写出代码，但审核它所做的改动仍然是瓶颈。"
+    },
+    {
+      "word": "unserious",
+      "ipa": "/ʌnˈsɪriəs/",
+      "pos": "adj",
+      "definition_en": "Showing too little thought or care to deserve serious consideration.",
+      "definition_zh": "不够严肃认真的；形容言论或做法欠缺审慎思考。",
+      "synonyms": [
+        "flippant",
+        "frivolous"
+      ],
+      "example_en": "Calling software a solved problem sounds unserious to the engineers fixing outages at midnight.",
+      "example_zh": "在那些半夜还在抢修故障的工程师听来，说软件开发已经没有难题了，未免太轻率。"
+    },
+    {
+      "word": "credibility",
+      "ipa": "/ˌkredəˈbɪləti/",
+      "pos": "noun",
+      "definition_en": "The quality that makes a person, claim, or field worthy of trust.",
+      "definition_zh": "可信度；一个人、一项说法或一个领域值得信任的程度。",
+      "synonyms": [
+        "trustworthiness",
+        "believability"
+      ],
+      "example_en": "The team earned credibility by publishing its failed experiments alongside its successes.",
+      "example_zh": "团队把失败和成功的实验一并公布，赢得了大家的信任。"
+    },
+    {
+      "word": "disillusioned",
+      "ipa": "/ˌdɪsɪˈluːʒənd/",
+      "pos": "adj",
+      "definition_en": "Disappointed after discovering that someone or something falls short of what you once believed.",
+      "definition_zh": "因看清现实而失望的；对曾经信任的人或事不再抱有幻想的。",
+      "synonyms": [
+        "disenchanted",
+        "let down"
+      ],
+      "example_en": "Riders grew disillusioned with officials who kept promising safer trains without saying what they would change.",
+      "example_zh": "官员们一再承诺会让列车更安全，却始终说不出具体要改什么，乘客们渐渐对他们失去了信心。"
+    },
+    {
+      "word": "opportunity cost",
+      "ipa": "/ˌɑːpɚˈtuːnəti kɔːst/",
+      "pos": "noun",
+      "definition_en": "The value of the best alternative you give up when you make a choice.",
+      "definition_zh": "机会成本；做出选择时，所放弃的最佳替代方案的价值。",
+      "synonyms": [
+        "value of the next-best alternative",
+        "forgone benefit"
+      ],
+      "example_en": "If a smaller AI budget delays the launch, the opportunity cost could exceed the money saved.",
+      "example_zh": "如果削减 AI 预算导致产品推迟上线，错过提前上市的机会所带来的损失可能超过省下的钱。"
+    },
+    {
+      "word": "deploy",
+      "ipa": "/dɪˈplɔɪ/",
+      "pos": "verb",
+      "definition_en": "To put a resource to use for a particular purpose.",
+      "definition_zh": "调配、运用；指将资金、人员等资源投入某项用途。",
+      "synonyms": [
+        "put to use",
+        "bring into play"
+      ],
+      "example_en": "Where could we deploy another week of engineering time most effectively?",
+      "example_zh": "如果能再投入一周的工程开发时间，用在哪儿最有效？"
+    },
+    {
+      "word": "entrust",
+      "ipa": "/ɪnˈtrʌst/",
+      "pos": "verb",
+      "definition_en": "To give someone responsibility for a person or thing you value.",
+      "definition_zh": "托付；因信任某人而将重要的人或事交给对方照管。",
+      "synonyms": [
+        "place in someone's care",
+        "give responsibility for"
+      ],
+      "example_en": "Users entrust us with their work every time they save a project on our platform.",
+      "example_zh": "用户每次在我们的平台上保存项目，都是把自己的劳动成果托付给我们。"
+    }
+  ],
+  "quote": {
+    "text_en": "A bold claim can start a conversation. A careful test can change your mind.",
+    "text_zh": "大胆的主张能开启讨论，严谨的实验能让你改变看法。",
+    "author": "Original wording for this digest"
+  },
+  "slang_glossary": [
+    {
+      "term": "software is solved",
+      "definition_en": "A provocative tech slogan suggesting that AI has already handled the hard parts of making software.",
+      "definition_zh": "科技圈的一句挑衅性口号，意指 AI 已经解决了软件开发中的主要难题。"
+    },
+    {
+      "term": "taste",
+      "definition_en": "In product and design work, judgment about what is worth building and which details make it good.",
+      "definition_zh": "产品或设计语境中的「品位」或「判断力」，指能看出什么值得做、哪些细节影响品质。"
+    },
+    {
+      "term": "bottleneck",
+      "definition_en": "In engineering, the stage or resource that limits overall performance.",
+      "definition_zh": "工程上的「瓶颈」，即限制整体性能的环节或资源。"
+    },
+    {
+      "term": "skill",
+      "definition_en": "In AI tooling, a reusable set of instructions, sometimes bundled with code, for a particular task.",
+      "definition_zh": "AI 工具中的「技能」，指为完成某类任务而封装的一组可复用指令，有时还包含代码。"
+    },
+    {
+      "term": "AI engineering",
+      "definition_en": "The work of building, testing, and operating applications that use AI models.",
+      "definition_zh": "AI 工程，即构建、测试和运行使用 AI 模型的应用。"
+    },
+    {
+      "term": "AI systems engineering",
+      "definition_en": "An approach to AI engineering that treats the model, data, software, and people using them as parts of one system.",
+      "definition_zh": "AI 系统工程，把模型、数据、软件和使用者作为一个整体来设计和评估。"
+    },
+    {
+      "term": "systems approach",
+      "definition_en": "A way of solving problems by studying how parts interact and affect the whole.",
+      "definition_zh": "系统方法，着眼于各部分如何相互作用，以及这些作用如何影响整体结果。"
+    },
+    {
+      "term": "ML engineering",
+      "definition_en": "Machine learning engineering, the work of building and maintaining systems that train or run machine learning models.",
+      "definition_zh": "机器学习工程，指构建和维护用来训练或运行机器学习模型的系统。"
+    },
+    {
+      "term": "livestream",
+      "definition_en": "To broadcast audio or video online as an event happens.",
+      "definition_zh": "通过互联网实时播出活动的声音或画面，即「直播」。"
+    },
+    {
+      "term": "Aussie",
+      "definition_en": "An informal word for an Australian person or for something Australian.",
+      "definition_zh": "「澳大利亚人」或「澳大利亚的」的口语说法。"
+    },
+    {
+      "term": "does not disappoint",
+      "definition_en": "An understated way to praise something for living up to expectations.",
+      "definition_zh": "用较克制的语气表示称赞，相当于「果然没让人失望」。"
+    },
+    {
+      "term": "along the lines of",
+      "definition_en": "Similar in wording or general meaning to the example that follows.",
+      "definition_zh": "引出一个大致的说法，相当于「大意是」或「类似于」。"
+    },
+    {
+      "term": "my heart goes out to",
+      "definition_en": "A conventional way to express deep sympathy for someone facing loss or hardship.",
+      "definition_zh": "向遭遇不幸的人表达深切同情，相当于「我由衷地同情……」。"
+    },
+    {
+      "term": "thoughts and prayers",
+      "definition_en": "A conventional expression of sympathy after a tragedy, sometimes criticized when it takes the place of action.",
+      "definition_zh": "悲剧发生后表达牵挂与祈祷的惯用语；如果说完便没有行动，也可能招致批评。"
+    },
+    {
+      "term": "tokens",
+      "definition_en": "Units of text a language model processes, often also used to measure and bill for usage. A token can be part of a word.",
+      "definition_zh": "语言模型处理文本的基本单位，也常用于统计用量和计费。一个 token 可能只是单词的一部分。"
+    },
+    {
+      "term": "ROI",
+      "definition_en": "Return on investment. In business conversation, it can also mean the practical payoff from spending money or effort.",
+      "definition_zh": "投资回报率；在商业对话中也可泛指一笔钱或一番努力换来了多大收益。"
+    },
+    {
+      "term": "opportunity cost",
+      "definition_en": "The value of the next-best option forgone when choosing how to use resources.",
+      "definition_zh": "机会成本，即选择一种资源用途时放弃的最佳替代用途的价值。"
+    },
+    {
+      "term": "superhuman AI",
+      "definition_en": "AI that performs a specified task better than humans. In the game discussion, the speaker leaves the task unspecified.",
+      "definition_zh": "在特定任务上表现超过人类的 AI；谈到游戏时，发言者没有说明具体是哪项能力。"
+    },
+    {
+      "term": "level",
+      "definition_en": "In gaming, a playable stage, mission, or area.",
+      "definition_zh": "游戏中的「关卡」，指可游玩的一段任务或区域。"
+    },
+    {
+      "term": "insane",
+      "definition_en": "In enthusiastic slang, extraordinarily impressive or exciting.",
+      "definition_zh": "在兴奋的口语评价中表示「太绝了」或「强得离谱」。"
+    },
+    {
+      "term": "respect to",
+      "definition_en": "An informal way to publicly acknowledge someone's work or achievement.",
+      "definition_zh": "公开认可他人付出或成绩的口语表达，相当于「向……致敬」或「佩服……」。"
+    },
+    {
+      "term": "async",
+      "definition_en": "Short for asynchronous. In teamwork, it means people can contribute at different times. In software, it describes work that can proceed without waiting for an operation to finish.",
+      "definition_zh": "asynchronous 的简称，即「异步」。用于协作时指无需同时在线；用于软件时指一项操作尚未结束，其他工作仍可继续。"
+    },
+    {
+      "term": "model agnostic",
+      "definition_en": "Able to work with different AI models without depending on one particular model.",
+      "definition_zh": "不依赖某个特定模型，可适配多种 AI 模型。"
+    },
+    {
+      "term": "FDE",
+      "definition_en": "Forward-deployed engineer, an engineer who works directly with customers to adapt and implement a product in their environment.",
+      "definition_zh": "前线部署工程师，直接与客户合作，让产品适配客户的实际环境并落地。"
+    },
+    {
+      "term": "virtue signal",
+      "definition_en": "To express a moral stance publicly in a way a critic sees as mainly intended to win approval.",
+      "definition_zh": "带贬义的「美德展示」，指批评者认为某人公开表明道德立场主要是为了赢得赞许。"
+    },
+    {
+      "term": "red pill",
+      "definition_en": "An internet metaphor for a supposed awakening to a hidden truth. What counts as that truth depends on the speaker and community.",
+      "definition_zh": "网络用语「红药丸」，比喻自认为看清了先前被掩盖的真相；具体指什么取决于说话者和社群。"
+    },
+    {
+      "term": "VC",
+      "definition_en": "Venture capital, or a venture capitalist who invests in startups.",
+      "definition_zh": "可指「风险投资」，也可指投资初创企业的「风险投资人」。"
+    },
+    {
+      "term": "avatar",
+      "definition_en": "A digital image or character that represents a person in a game or online space.",
+      "definition_zh": "在游戏或网络空间中代表用户的数字形象，可以是头像或可操控的角色。"
+    },
+    {
+      "term": "deck",
+      "definition_en": "A set of presentation slides, often used by a startup to pitch its business to investors.",
+      "definition_zh": "一套演示幻灯片；在创业语境中常指向投资人介绍业务的融资演示材料。"
+    },
+    {
+      "term": "benchmarks",
+      "definition_en": "Standardized tests or reference measurements used to compare the performance of models, products, or systems.",
+      "definition_zh": "基准测试或参照指标，用来比较模型、产品或系统的表现。"
+    },
+    {
+      "term": "roadmap",
+      "definition_en": "A high-level plan showing a product's intended direction, priorities, and sequence of work.",
+      "definition_zh": "产品路线图，概述产品的发展方向、优先事项和大致的推进顺序。"
+    }
+  ],
+  "stats": {
+    "builders": 10,
+    "podcasts": 1,
+    "blogs": 0,
+    "totalTweets": 19,
+    "feedGeneratedAt": "2026-12-07T06:39:35.422Z"
+  }
+}
