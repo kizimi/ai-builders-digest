@@ -1,0 +1,977 @@
+{
+  "date": "2026-12-08",
+  "builders": [
+    {
+      "name": "Swyx",
+      "handle": "swyx",
+      "kind": "opinion",
+      "headline_zh": "Codex 停报日增长数据，Antigravity 用户数达500万",
+      "headline_en": "Codex stopped sharing daily growth figures as Antigravity reached 5 million users",
+      "points": [
+        {
+          "zh": "swyx 指出，Codex 已停止公布日增长数据，而 Antigravity 报告用户数达到500万，约相当于 Codex 今年5月的规模。",
+          "en": "swyx notes that Codex stopped reporting daily growth, while Antigravity reports 5 million users, roughly where Codex stood in May.",
+          "tweet_id": "2130149628951793938",
+          "url": "https://x.com/swyx/status/2130149628951793938"
+        }
+      ],
+      "summary_en": "Codex stopped sharing daily growth figures as Antigravity reached 5 million users",
+      "summary_zh": "Codex 停报日增长数据，Antigravity 用户数达500万",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "daily growth numbers",
+          "ipa": "",
+          "definition_zh": "指每天披露的增长数据，具体衡量什么取决于统计口径。",
+          "example_zh": "swyx 注意到 Codex 悄悄停报了这组数据，似乎也没人追问。他随后提到 Antigravity 的用户总数已达 500 万，但推文没有说明 Codex 此前每天公布的是新增用户数还是累计用户数。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2130149628951793938",
+          "text": "i think it is interesting how codex suddenly stopped reporting daily growth numbers one day and nobody complained or missed it\n\nlast updated chart from @petergostev \n\nmeanwhile @_mohansolo now reports 5m antigravity users, where Codex was in May. https://t.co/LtwFo5tysl https://t.co/F9RFec8og9",
+          "url": "https://x.com/swyx/status/2130149628951793938",
+          "likes": 47,
+          "summary_en": null
+        },
+        {
+          "id": "2130162035245937082",
+          "text": "basically how @ScottWu46 recruits avengers https://t.co/oK5HoxmRsz https://t.co/ftuhrxJnct",
+          "url": "https://x.com/swyx/status/2130162035245937082",
+          "likes": 28,
+          "summary_en": null
+        },
+        {
+          "id": "2130027441737568402",
+          "text": "@pangram my keynote is about 20 mins in to the livestream https://t.co/Y0rIGYoml7",
+          "url": "https://x.com/swyx/status/2130027441737568402",
+          "likes": 8,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Josh Woodward",
+      "handle": "joshwoodward",
+      "kind": "launch",
+      "headline_zh": "Google Labs 的 Pomelli 可把商家照片剪成宣传短片",
+      "headline_en": "Google Labs' Pomelli turns business photos into promotional videos",
+      "points": [
+        {
+          "zh": "Pomelli 能用商家已有的照片和手机视频，生成符合品牌配色与字体的竖屏宣传片、精选集锦和循环短片。",
+          "en": "Pomelli uses a business's existing photos and phone clips to make vertical promos, highlight reels, and loops in its brand style.",
+          "tweet_id": "2130022205451026576",
+          "url": "https://x.com/joshwoodward/status/2130022205451026576"
+        },
+        {
+          "zh": "Google Labs 的 Pillowfort 支持从示例出发，通过 Remix（改编现有作品）制作新内容。",
+          "en": "Google Labs' Pillowfort lets users start with an example and remix it into something new.",
+          "tweet_id": "2130138895178506438",
+          "url": "https://x.com/joshwoodward/status/2130138895178506438"
+        }
+      ],
+      "summary_en": "Google Labs' Pomelli turns business photos into promotional videos",
+      "summary_zh": "Google Labs 的 Pomelli 可把商家照片剪成宣传短片",
+      "slang": [
+        {
+          "term": "Remix",
+          "definition_en": "Reworking an existing creation into a new one.",
+          "definition_zh": "在现有作品基础上改编出新内容。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "bottleneck",
+          "ipa": "/ˈbɑːtəlnek/",
+          "definition_zh": "指限制整个流程速度或产出的环节。",
+          "example_zh": "许多小商家手机里已经有照片和视频，卡在了剪辑这一步。Pomelli 帮它们把现成素材剪成宣传片。"
+        },
+        {
+          "phrase": "highlight reels",
+          "ipa": "",
+          "definition_zh": "指把最精彩或最有代表性的片段剪在一起的短片。",
+          "example_zh": "商家可以让 Pomelli 从已有素材中挑出亮点，剪成一条适合展示品牌的精华集锦。"
+        },
+        {
+          "phrase": "Easter eggs",
+          "ipa": "",
+          "definition_zh": "指开发者藏在软件或游戏里、留给用户偶然发现的小惊喜。",
+          "example_zh": "他说 Neon 开启了编程的新阶段，又特意提到「彩蛋」，暗示用户还有隐藏的乐趣可以发掘。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2129985085416042684",
+          "text": "Neon has unlocked a new era of coding, and Easter eggs. Fun awaits! :)",
+          "url": "https://x.com/joshwoodward/status/2129985085416042684",
+          "likes": 1982,
+          "summary_en": null
+        },
+        {
+          "id": "2130022205451026576",
+          "text": "Most small businesses already have the photos and phone clips. Editing is the bottleneck. Pomelli in @GoogleLabs now turns them into vertical promo videos, highlight reels, and looping clips in your brand's colors and fonts. Enjoy! https://t.co/1C91QUuvBJ",
+          "url": "https://x.com/joshwoodward/status/2130022205451026576",
+          "likes": 200,
+          "summary_en": null
+        },
+        {
+          "id": "2130138895178506438",
+          "text": "Most creative tools force you to start from zero. With Pillowfort by @GoogleLabs, you create from zero or can grab a fun example, hit Remix, and spin it into something new. Remix is popular for memes, videos, and games today, but we think it'll spread to a whole lot more over time!",
+          "url": "https://x.com/joshwoodward/status/2130138895178506438",
+          "likes": 73,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "kind": "opinion",
+      "headline_zh": "Spawn 创始人认为 AI 智能体能让上市公司团队缩至20人以下",
+      "headline_en": "Spawn's founder argues AI agents could enable a company to go public with fewer than 20 people",
+      "points": [
+        {
+          "zh": "petergyang 分享了 Spawn 创始人的判断：AI 智能体承担大量工作后，公司可能以不到20人的团队上市。",
+          "en": "petergyang shares Spawn's founder's view that AI agents could let a company reach an IPO with fewer than 20 employees.",
+          "tweet_id": "2130105107627102466",
+          "url": "https://x.com/petergyang/status/2130105107627102466"
+        }
+      ],
+      "summary_en": "Spawn's founder argues AI agents could enable a company to go public with fewer than 20 people",
+      "summary_zh": "Spawn 创始人认为 AI 智能体能让上市公司团队缩至20人以下",
+      "slang": [
+        {
+          "term": "agents",
+          "definition_en": "AI systems that carry out tasks on a user's behalf.",
+          "definition_zh": "能代人执行任务的 AI 智能体。"
+        },
+        {
+          "term": "IPO",
+          "definition_en": "A company's initial public offering of shares.",
+          "definition_zh": "公司首次公开发行股票并上市。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "IPOs",
+          "ipa": "/ˌaɪ piː ˈoʊz/",
+          "definition_zh": "这里把 IPO 当动词用，意思是公司首次公开发行股票并上市。",
+          "example_zh": "在「a company that IPOs」里，主语是单数的 company，所以动词加 s。Spawn 创始人认为，借助 AI 智能体，不到 20 人的公司也有可能上市。"
+        },
+        {
+          "phrase": "If anything",
+          "ipa": "",
+          "definition_zh": "用来修正前面的说法，表示「真要说有什么变化的话，反倒是……」。",
+          "example_zh": "他仍然相信不到 20 人的公司可以上市，接着用这句话把判断再推进一步：如今看来，所需人数可能更少。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2130132842059534504",
+          "text": "Still can't believe a f'ing 12-year-old jumped in the air and stomped on the head and neck of Jacky while he was already down. Honestly am still angry about this.",
+          "url": "https://x.com/petergyang/status/2130132842059534504",
+          "likes": 1072,
+          "summary_en": null
+        },
+        {
+          "id": "2130105107627102466",
+          "text": "\"We will never hire a thousand people.\"\n\nFrom @jsnnsa at @spawn:\n\n\"This is mostly because agents can now do about a thousand people's worth of work.\n\nIn 2024, when I started Spawn, I tweeted something like, I think it's possible to build a company that IPOs with less than 20 people.\n\nThis view hasn't changed. If anything, I think it's fewer people.\"\n\n📌 Watch our full episode here: https://t.co/DQer8P4J21",
+          "url": "https://x.com/petergyang/status/2130105107627102466",
+          "likes": 16,
+          "summary_en": "Spawn expects AI agents to do work that once took roughly a thousand people. Its founder now thinks a company could go public with even fewer employees than the under-20 team he envisioned in 2024."
+        },
+        {
+          "id": "2130101382900510794",
+          "text": "@ahuja_karan @grok what are the top 5 questions people want to know",
+          "url": "https://x.com/petergyang/status/2130101382900510794",
+          "likes": 2,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Nan Yu",
+      "handle": "thenanyu",
+      "kind": "opinion",
+      "headline_zh": "屏蔽惹人烦的内容，也能改善信息获取",
+      "headline_en": "Muting irritating content can improve your information diet",
+      "points": [
+        {
+          "zh": "thenanyu 认为，主动屏蔽让自己烦躁的内容，是提升信息流质量的有效做法。",
+          "en": "thenanyu argues that muting content that irritates you can make your feed more useful.",
+          "tweet_id": "2129986998673068457",
+          "url": "https://x.com/thenanyu/status/2129986998673068457"
+        }
+      ],
+      "summary_en": "Muting irritating content can improve your information diet",
+      "summary_zh": "屏蔽惹人烦的内容，也能改善信息获取",
+      "slang": [
+        {
+          "term": "alpha",
+          "definition_en": "A useful edge or underappreciated insight.",
+          "definition_zh": "有实际价值、尚未被充分注意的诀窍。"
+        },
+        {
+          "term": "pyo",
+          "definition_en": "Short for 'piss you off'; to irritate you.",
+          "definition_zh": "惹你生气或烦躁的缩写。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "alpha",
+          "ipa": "/ˈælfə/",
+          "definition_zh": "原指投资中的超额收益，在科技圈也指别人容易忽略、却能让自己获益的做法或信息。",
+          "example_zh": "他把静音那些惹自己心烦的内容说成「有 alpha」，意思是这个小动作对改善自己的信息流很有价值。"
+        },
+        {
+          "phrase": "pyo",
+          "ipa": "",
+          "definition_zh": "是网络用语「piss you off」的缩写，语气较粗，意思是「惹你生气」。",
+          "example_zh": "「things that pyo」就是那些一看就让你来气的内容，也是他主张直接静音的对象。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2129986998673068457",
+          "text": "there's a lot of alpha in muting things that pyo https://t.co/Sw3FDxkvwE",
+          "url": "https://x.com/thenanyu/status/2129986998673068457",
+          "likes": 26,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Google Labs",
+      "handle": "GoogleLabs",
+      "kind": "launch",
+      "headline_zh": "Pomelli 新增三种商家宣传视频格式",
+      "headline_en": "Pomelli adds three promotional video formats for businesses",
+      "points": [
+        {
+          "zh": "Google Labs 为 Pomelli 新增多场景宣传片、精彩集锦和产品实操演示，可用相册素材制作商家视频。",
+          "en": "Google Labs added multi-scene promos, highlight reels, and hands-on product demos to Pomelli, using photos and clips from a business's camera roll.",
+          "tweet_id": "2129999575306187070",
+          "url": "https://x.com/GoogleLabs/status/2129999575306187070"
+        }
+      ],
+      "summary_en": "Pomelli adds three promotional video formats for businesses",
+      "summary_zh": "Pomelli 新增三种商家宣传视频格式",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "Hands-on product demos",
+          "ipa": "",
+          "definition_zh": "指通过实际操作来展示产品用法或效果的演示。",
+          "example_zh": "这是 Pomelli 新增的视频格式之一，适合商家用已有素材向顾客展示产品具体怎么用。"
+        },
+        {
+          "phrase": "Multi-scene promo videos",
+          "ipa": "",
+          "definition_zh": "指用多个场景串联起来介绍产品或品牌的宣传短片。",
+          "example_zh": "商家可以把手机相册里的素材交给 Pomelli，做成一条会在多个场景间切换的广告短片。"
+        },
+        {
+          "phrase": "Highlight reels",
+          "ipa": "",
+          "definition_zh": "指把一批素材中的精彩片段剪成的精华集锦。",
+          "example_zh": "Google Labs 把它列为一种独立的视频格式，供商家把相册中最值得展示的片段集中呈现。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2129999575306187070",
+          "text": "Turn your camera roll into promotional videos for your business 🤯\n\nStarting today, Pomelli is adding THREE new video formats:\n\n—Multi-scene promo videos\n—Highlight reels\n—Hands-on product demos\n\nTry it today: https://t.co/ocuo0qRaKy https://t.co/0HcFZ1YgjL",
+          "url": "https://x.com/GoogleLabs/status/2129999575306187070",
+          "likes": 811,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "kind": "opinion",
+      "headline_zh": "AI 定理证明走过70年，正接近早期愿景",
+      "headline_en": "AI theorem proving is approaching a vision set 70 years ago",
+      "points": [
+        {
+          "zh": "amasad 回顾：1956年 AI 领域起步时，自动定理证明就是重要应用；罗素当年预言机器能处理演绎逻辑，他认为这一愿景正逐渐实现。",
+          "en": "amasad recalls that automated theorem proving was an early AI application in 1956 and argues that Russell's vision for machine deduction is finally coming into view.",
+          "tweet_id": "2129955003079250084",
+          "url": "https://x.com/amasad/status/2129955003079250084"
+        },
+        {
+          "zh": "一本讨论用 Replit 进行企业 AI 辅助编程的书，登上日本一家大型书店的商业类畅销榜首。",
+          "en": "A book about enterprise AI-assisted coding with Replit topped the business bestseller list at a major Japanese bookstore.",
+          "tweet_id": "2130021644710396273",
+          "url": "https://x.com/amasad/status/2130021644710396273"
+        }
+      ],
+      "summary_en": "AI theorem proving is approaching a vision set 70 years ago",
+      "summary_zh": "AI 定理证明走过70年，正接近早期愿景",
+      "slang": [
+        {
+          "term": "vibe coding",
+          "definition_en": "Building software by describing the desired result to AI.",
+          "definition_zh": "通过向 AI 描述需求来编写软件。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "automated theorem prover",
+          "ipa": "",
+          "definition_zh": "指根据公理和推理规则自动寻找数学证明的程序。",
+          "example_zh": "作者用这个术语介绍早期 AI 的一项应用：让机器自己推导出证明。"
+        },
+        {
+          "phrase": "deductive logic",
+          "ipa": "",
+          "definition_zh": "演绎逻辑研究如何从给定前提推出必然成立的结论。",
+          "example_zh": "在作者引述的预言中，罗素看好机器完成演绎推理的能力；前面提到的定理证明就是一个具体例子。"
+        },
+        {
+          "phrase": "Vibe Coding",
+          "ipa": "",
+          "definition_zh": "指主要靠自然语言描述需求、让 AI 生成代码，再根据运行效果反复调整的编程方式。",
+          "example_zh": "这个词出现在一本介绍企业如何用 Replit 开发软件的书名里。作者提到，这本书登上了日本一家大型书店的商业类畅销榜榜首。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2129955003079250084",
+          "text": "In 1956, the year AI was established as a field, the first major application was an automated theorem prover.\n\nBertrand Russell, who had spent a decade working on Principia Mathematica, loved it and predicted that “everything in deductive logic can be done by a machine.”\n\nIt only took 70 years.",
+          "url": "https://x.com/amasad/status/2129955003079250084",
+          "likes": 334,
+          "summary_en": null
+        },
+        {
+          "id": "2130021644710396273",
+          "text": "Enterprise Vibe Coding with Replit is #1 business best seller in one of Japan’s largest bookstores. https://t.co/oadL8NUJku",
+          "url": "https://x.com/amasad/status/2130021644710396273",
+          "likes": 109,
+          "summary_en": null
+        },
+        {
+          "id": "2130156093502579165",
+          "text": "It’s great they’re paying engineers with Repetitive Stress Injury (RSI) well https://t.co/pN8msfOX1K",
+          "url": "https://x.com/amasad/status/2130156093502579165",
+          "likes": 75,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "kind": "research",
+      "headline_zh": "Vercel 每三个月新增部署量已超过早期十年总和",
+      "headline_en": "Vercel now adds more deployments every three months than in its first decade",
+      "points": [
+        {
+          "zh": "rauchg 称，Vercel 现在每三个月新增的部署量，超过公司最初十年的累计部署量。",
+          "en": "rauchg says Vercel now adds more deployments in three months than it did across its first ten years.",
+          "tweet_id": "2129983256737259716",
+          "url": "https://x.com/rauchg/status/2129983256737259716"
+        },
+        {
+          "zh": "Vercel Sandbox（隔离运行环境）现可用每秒120帧串流 VTA6。",
+          "en": "Vercel Sandbox can now stream VTA6 at 120 frames per second.",
+          "tweet_id": "2130002505111400901",
+          "url": "https://x.com/rauchg/status/2130002505111400901"
+        }
+      ],
+      "summary_en": "Vercel now adds more deployments every three months than in its first decade",
+      "summary_zh": "Vercel 每三个月新增部署量已超过早期十年总和",
+      "slang": [
+        {
+          "term": "deployment",
+          "definition_en": "Publishing an application or update so it can run.",
+          "definition_zh": "将应用或更新发布到可运行环境。"
+        },
+        {
+          "term": "Sandbox",
+          "definition_en": "An isolated environment for running code.",
+          "definition_zh": "隔离运行代码的环境。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "deployments",
+          "ipa": "/dɪˈplɔɪmənts/",
+          "definition_zh": "指把某个软件版本发布到运行环境中的一次次部署。",
+          "example_zh": "Vercel 如今每三个月新增的部署次数，就超过了公司头十年的总和。同一个项目可以反复部署。"
+        },
+        {
+          "phrase": "request for startups",
+          "ipa": "",
+          "definition_zh": "指公开列出希望有人创业解决的问题或值得创办公司的方向。",
+          "example_zh": "他本想发文号召创业者做能搭建自主运营公司的智能体，随后发现已经有人在做了。"
+        },
+        {
+          "phrase": "autonomous companies",
+          "ipa": "",
+          "definition_zh": "指设想中能由 AI 智能体承担日常决策和运营、很少需要人工介入的公司。",
+          "example_zh": "在他原本想发起的创业倡议里，智能体的任务是搭建一家能自主运转的公司。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2129983256737259716",
+          "text": "Every 3 months, Vercel is adding more deployments than the first 10 years of its existence combined https://t.co/qFbMHIFqph",
+          "url": "https://x.com/rauchg/status/2129983256737259716",
+          "likes": 1078,
+          "summary_en": null
+        },
+        {
+          "id": "2130009338416951585",
+          "text": "I was going to post a “request for startups” for agents that build autonomous companies. \n\nBut they’re already here. The future is happening so fast 😊 https://t.co/qyhxCJI7zt",
+          "url": "https://x.com/rauchg/status/2130009338416951585",
+          "likes": 878,
+          "summary_en": null
+        },
+        {
+          "id": "2130002505111400901",
+          "text": "Vercel Sandbox can now stream VTA6 at 120fps https://t.co/ynR5fqnFaC",
+          "url": "https://x.com/rauchg/status/2130002505111400901",
+          "likes": 172,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "kind": "opinion",
+      "headline_zh": "企业 AI 智能体的成效取决于能否获取可靠知识",
+      "headline_en": "Enterprise AI agents depend on access to reliable company knowledge",
+      "points": [
+        {
+          "zh": "levie 认为，智能体会以机器速度处理企业信息，因此过时或错误资料的影响也会被放大。企业需要持续整理、治理并连接内部知识，才能让智能体发挥作用。",
+          "en": "levie argues that agents process company information at machine speed, magnifying the cost of stale or wrong data. Firms must keep internal knowledge organized, governed, and connected.",
+          "tweet_id": "2130181274728046692",
+          "url": "https://x.com/levie/status/2130181274728046692"
+        }
+      ],
+      "summary_en": "Enterprise AI agents depend on access to reliable company knowledge",
+      "summary_zh": "企业 AI 智能体的成效取决于能否获取可靠知识",
+      "slang": [
+        {
+          "term": "agents",
+          "definition_en": "AI systems that carry out tasks on a user's behalf.",
+          "definition_zh": "能代人执行任务的 AI 智能体。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "Context",
+          "ipa": "/ˈkɑːntekst/",
+          "definition_zh": "在 AI 应用中，指智能体执行当前任务时能获得并参考的背景信息。",
+          "example_zh": "Levie 说智能体尤其需要上下文，随后举的例子是能否访问正确的公司数据。"
+        },
+        {
+          "phrase": "get real leverage from AI",
+          "ipa": "",
+          "definition_zh": "指借助 AI 切实放大团队的工作能力或产出。",
+          "example_zh": "他认为，公司能从 AI 得到多大助力，取决于智能体能否拿到完成工作所需的信息。"
+        },
+        {
+          "phrase": "Knowledge management",
+          "ipa": "",
+          "definition_zh": "指系统地整理、维护和共享组织内部知识，使人能找到可靠的信息。",
+          "example_zh": "他指出，企业知识库常因资料过期而失去价值。现在智能体也要依赖这些资料，持续更新就更重要了。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2130181274728046692",
+          "text": "Context is everything for agents, and will entirely determine whether companies can actually get real leverage from AI or not. If people need access to right data to be productive, agents need it 100X more.\n\nKnowledge management has been one of the most thankless categories of enterprise work for basically the entire history of IT. Now, suddenly it may become one of the most important. \n\nIn most enterprises these projects and programs fail because information becomes stale and out of date. The upside was quite limited because at best you may save employees an hour a day when they’re searching for information they need. Lots of maintenance work, limited upside.\n\nNow, enter Agents. Agents are the first time we have information that can be read and processed at machine speed. And at essentially infinite scale. This means the leverage on accessing the right information goes up dramatically, and the disasters with working with the wrong information are proportionally bad.\n\nThat context lives inside our enterprise information, and the way companies organize, govern, and connect it between people and agents will all but determine how fast they can go with AI. \n\nThis is a huge problem to solve in businesses of all sizes. Tons of opportunity for anyone that can build this out for enterprises today. None of it comes organically - it requires real discipline and effort, but the output gains become enormous.",
+          "url": "https://x.com/levie/status/2130181274728046692",
+          "likes": 61,
+          "summary_en": "AI agents raise the stakes for enterprise knowledge management because they can act on reliable information and propagate errors at machine speed. Companies that keep their data current, govern it well, and give agents access to it stand to gain the most."
+        }
+      ]
+    },
+    {
+      "name": "Ryo Lu",
+      "handle": "ryolu_",
+      "kind": "launch",
+      "headline_zh": "高信息密度界面 ryOS 已上架 App Store",
+      "headline_en": "High-density interface ryOS is now on the App Store",
+      "points": [
+        {
+          "zh": "ryOS 已在 App Store 上架，主打在手机上呈现高信息密度界面。",
+          "en": "ryOS is now on the App Store, bringing a high-density interface to phones.",
+          "tweet_id": "2129983077518922230",
+          "url": "https://x.com/ryolu_/status/2129983077518922230"
+        },
+        {
+          "zh": "ryolu_ 在台湾播客中谈到自己的经历，以及软件应替代人类工作，还是帮助人们创造更多价值。",
+          "en": "On a Taiwanese podcast, ryolu_ discussed his path to Taipei and whether software should replace human work or expand what people can create.",
+          "tweet_id": "2129929845006303729",
+          "url": "https://x.com/ryolu_/status/2129929845006303729"
+        }
+      ],
+      "summary_en": "High-density interface ryOS is now on the App Store",
+      "summary_zh": "高信息密度界面 ryOS 已上架 App Store",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "high density UI",
+          "ipa": "",
+          "definition_zh": "指在有限屏幕空间内集中呈现较多信息或操作控件的用户界面。",
+          "example_zh": "作者先抛出「高密度界面」这个设计概念，再揭晓它竟然用在手机上，以此介绍刚上架的 ryOS。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2129929845006303729",
+          "text": "went on a Taiwanese podcast where i shared my life story, how hot pot with @ivanhzhao and Grok @bot led me to Taipei, and a choice we face now: use software to replace humans, or unlock a new renaissance\n\nwatch on YouTube: https://t.co/zjROql0yTn",
+          "url": "https://x.com/ryolu_/status/2129929845006303729",
+          "likes": 364,
+          "summary_en": null
+        },
+        {
+          "id": "2129983077518922230",
+          "text": "how about high density UI… \non a phone?\n\nryOS now available on the App Store https://t.co/I619V7jNOe https://t.co/87v5Ekzyjo",
+          "url": "https://x.com/ryolu_/status/2129983077518922230",
+          "likes": 290,
+          "summary_en": null
+        },
+        {
+          "id": "2129983303457579247",
+          "text": "works on iPhone, iPad, iPhone Duo\nget it here:\n\nhttps://t.co/ylBy8Ms5gX",
+          "url": "https://x.com/ryolu_/status/2129983303457579247",
+          "likes": 5,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "kind": "opinion",
+      "headline_zh": "AI 让口头表达想法的人也能动手开发",
+      "headline_en": "AI lets people build by describing what they want",
+      "points": [
+        {
+          "zh": "garrytan 认为，AI 降低了开发门槛：能把想法说清楚的人，就有机会做出产品。",
+          "en": "garrytan argues that AI lowers the barrier to building: people who can describe an idea can turn it into a product.",
+          "tweet_id": "2130125584378528197",
+          "url": "https://x.com/garrytan/status/2130125584378528197"
+        },
+        {
+          "zh": "他认为 AI 已开始在医疗领域带来实际收益，潜力仍有待进一步发挥。",
+          "en": "He says AI is already delivering practical benefits in healthcare, with more potential ahead.",
+          "tweet_id": "2129937329930518559",
+          "url": "https://x.com/garrytan/status/2129937329930518559"
+        }
+      ],
+      "summary_en": "AI lets people build by describing what they want",
+      "summary_zh": "AI 让口头表达想法的人也能动手开发",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "if you can talk, you can build",
+          "ipa": "",
+          "definition_zh": "这里用一句口号表达一种想法：能用日常语言说清需求，就能借助 AI 把它做出来。",
+          "example_zh": "这里的「talk」强调表达想法的能力。Garry Tan 认为，AI 让这种能力也能成为开发产品的起点。"
+        },
+        {
+          "phrase": "scratching the surface",
+          "ipa": "",
+          "definition_zh": "比喻才刚开始探索，已经接触到的只是整个领域的一小部分。",
+          "example_zh": "他先说医疗领域已经显现 AI 的实际益处，再用这个短语表示，在他看来，还有许多应用尚待发掘。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2129937329930518559",
+          "text": "AI has real world benefits and we are seeing it in healthcare now \n\nJust scratching the surface https://t.co/TEif4FERvP",
+          "url": "https://x.com/garrytan/status/2129937329930518559",
+          "likes": 425,
+          "summary_en": null
+        },
+        {
+          "id": "2130125584378528197",
+          "text": "AI means if you can talk, you can build\n\nhttps://t.co/me2vJrhTih https://t.co/jzFf5nuE4R",
+          "url": "https://x.com/garrytan/status/2130125584378528197",
+          "likes": 249,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "kind": "opinion",
+      "headline_zh": "AI 让熟练创作者失落，也让更多人获得创造能力",
+      "headline_en": "AI unsettles skilled practitioners while giving more people the ability to create",
+      "points": [
+        {
+          "zh": "nikunj 观察到两种反应：长期钻研编程或数学的人担心技艺贬值；此前受技术门槛限制的人，则开始自己制作工具和产品。",
+          "en": "nikunj sees two reactions: longtime coders and mathematicians feel their craft losing value, while people previously blocked by technical barriers can build their own tools.",
+          "tweet_id": "2130134221817802837",
+          "url": "https://x.com/nikunj/status/2130134221817802837"
+        },
+        {
+          "zh": "日历里两场会议撞期，让多个读取日历的智能体同时发出提醒，成了智能体协作混乱的趣例。",
+          "en": "Two overlapping meetings prompted multiple calendar-reading agents to react at once, a comic example of agent coordination trouble.",
+          "tweet_id": "2129951697485328598",
+          "url": "https://x.com/nikunj/status/2129951697485328598"
+        }
+      ],
+      "summary_en": "AI unsettles skilled practitioners while giving more people the ability to create",
+      "summary_zh": "AI 让熟练创作者失落，也让更多人获得创造能力",
+      "slang": [
+        {
+          "term": "FUD",
+          "definition_en": "Fear, uncertainty, and doubt.",
+          "definition_zh": "恐惧、不确定和怀疑。"
+        },
+        {
+          "term": "agents",
+          "definition_en": "AI systems that carry out tasks on a user's behalf.",
+          "definition_zh": "能代人执行任务的 AI 智能体。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "the abstractions above it",
+          "ipa": "",
+          "definition_zh": "指比具体实现更高一层的概念或设计，例如系统要解决什么问题、各部分如何配合。",
+          "example_zh": "这里的「it」指手写代码这件事。作者认为，当 AI 能接手具体实现，程序员的判断就更多体现在上层设计上。"
+        },
+        {
+          "phrase": "there are two wolves",
+          "ipa": "",
+          "definition_zh": "化用「心中有两匹狼」的网络梗，表示两种相互拉扯的倾向或感受并存。",
+          "example_zh": "作者用这个梗引出 AI 带来的矛盾感，接着写到其中一面：一些程序员看到 AI 接手自己练了多年的技能，反而失去了写代码的兴致。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2130134221817802837",
+          "text": "Inside AI, there are two wolves..\n\nPeople who've spent their entire lives dedicated to a craft, suddenly feeling powerless. Imagine all the people who wrote code for five to ten years waking up to the possibility that they never have to write code again. Writing code by hand is not important anymore. It's more about the abstractions above it. A lot of my friends who have been coding are feeling that loss of \"I don't even want to code anymore.\" \n\nSame for the people who have been working on a math problem for 5 to 10 years, as experiment after experiment, like Navier-Stokes or the Riemann hypothesis, falls, done with AI. I have definitely seen a lot of FUD with mathematicians. As someone who's not in either of those fields, I have so much deep empathy for this. I'm by no means saying it's done. But you can feel a bit of apathy from them, like oh shit, what was I doing my entire life honing this craft? And it’s completely justified. \n\nAnd then there's the other side, where people are suddenly so free. Think about the average consumer or a product person like me. The people I end up talking to are more on that bright side, people with agency who are suddenly unshackled. Someone who has strong distribution or sales is finally able to build the product of their dreams. \n\nThe surgeon who was shackled with software has now built their own software to run things end to end. A friend's grandma, who discovered this just by chatting through Muse, can now set up a shop and build tools to teach. Those people are on cloud nine. They don't have to be limited to their knowledge of doing things. Just them and AI, with a lot of persistence and agency and asking deep, curious questions, are going to achieve something that was not even possible for me to think about in my lifetime. Their greatest barrier is just time and agency.\n\nIt's crazy that this is the bifurcated world we live in, where people are having either an existential crisis or bliss, with a huge valley in the middle. I don't think anybody wins per se. The abstraction levels will keep getting higher as recursive self-improvement from these models increases, and we need to be open to the mindset that the future is about continuing to be more ambitious, and it's us AND AI.",
+          "url": "https://x.com/nikunj/status/2130134221817802837",
+          "likes": 38,
+          "summary_en": "AI can leave programmers and mathematicians questioning the value of skills they spent years mastering. For people who have ideas but lack the technical skills to build them, the same tools can bring a new sense of independence."
+        },
+        {
+          "id": "2129951697485328598",
+          "text": "Fastest way to get your phone to panic is to have \n\na) two overlapping meetings and \n\nb) have agents reading that calendar\n\nMuse, Instinct, Wabi, Dots, Poke, Grok Bot all woke up and mass panicked 😅 https://t.co/q13DPx8k5Q",
+          "url": "https://x.com/nikunj/status/2129951697485328598",
+          "likes": 27,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Aditya Agarwal",
+      "handle": "adityaag",
+      "kind": "chatter",
+      "headline_zh": "称赞一位年轻人的数学表现",
+      "headline_en": "Praises a young person's mathematical ability",
+      "points": [
+        {
+          "zh": "adityaag 用「该拿菲尔兹奖了」来称赞一位年轻人。",
+          "en": "adityaag praises a young person by joking that they deserve a Fields Medal.",
+          "tweet_id": "2130122426575204644",
+          "url": "https://x.com/adityaag/status/2130122426575204644"
+        }
+      ],
+      "summary_en": "Praises a young person's mathematical ability",
+      "summary_zh": "称赞一位年轻人的数学表现",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "Fields Medal",
+          "ipa": "",
+          "definition_zh": "菲尔兹奖是表彰杰出数学成就的国际奖项。",
+          "example_zh": "作者喊话「快给这孩子颁个菲尔兹奖吧」，用夸张的口吻称赞对方展现出的数学才华。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2130122426575204644",
+          "text": "Give this kid a Fields Medal already. https://t.co/M46eA2mO7x",
+          "url": "https://x.com/adityaag/status/2130122426575204644",
+          "likes": 137,
+          "summary_en": null
+        }
+      ]
+    }
+  ],
+  "podcasts": [
+    {
+      "name": "Latent Space",
+      "title": "🔬 How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
+      "url": "https://www.youtube.com/watch?v=Ra9R_egIXLQ",
+      "summary_en": "Robot training has relied heavily on teleoperation: people use controllers to guide nearby robots through tasks, generating demonstrations the robots can learn from. Companies have raised substantial funding to build these human-operated data collection setups.",
+      "summary_zh": "机器人学习任务曾高度依赖遥操作：人用控制器带着机器人完成动作，留下可供训练的示范数据。围绕这种人工采集方式，一些公司筹资建设了专门场地。"
+    }
+  ],
+  "blogs": [],
+  "vocab": [
+    {
+      "word": "bottleneck",
+      "ipa": "/ˈbɑːtəlnek/",
+      "pos": "noun",
+      "definition_en": "The step that limits how quickly an entire process can move.",
+      "definition_zh": "瓶颈；限制整个流程速度的环节。",
+      "synonyms": [
+        "limiting factor",
+        "constraint"
+      ],
+      "example_en": "We can film ten clips in an afternoon, but editing is the bottleneck.",
+      "example_zh": "我们一下午能拍十段视频，但剪辑是瓶颈。"
+    },
+    {
+      "word": "keynote",
+      "ipa": "/ˈkiːnoʊt/",
+      "pos": "noun",
+      "definition_en": "The main talk at an event, usually introducing its central theme.",
+      "definition_zh": "主题演讲，通常用来点明一场活动的核心议题。",
+      "synonyms": [
+        "keynote address",
+        "main talk"
+      ],
+      "example_en": "Her keynote starts about twenty minutes into the recording.",
+      "example_zh": "她的主题演讲从录像大约第二十分钟开始。"
+    },
+    {
+      "word": "recruit",
+      "ipa": "/rɪˈkruːt/",
+      "pos": "verb",
+      "definition_en": "To find and persuade someone to join a team or organization.",
+      "definition_zh": "招募；物色合适的人并说服对方加入。",
+      "synonyms": [
+        "enlist",
+        "bring on board"
+      ],
+      "example_en": "She recruited two former teammates to help build the first version.",
+      "example_zh": "她招来了两位以前的队友，一起开发第一个版本。"
+    },
+    {
+      "word": "promotional",
+      "ipa": "/prəˈmoʊʃənəl/",
+      "pos": "adj",
+      "definition_en": "Intended to draw attention to a product, service, or event.",
+      "definition_zh": "用于宣传或推广的。",
+      "synonyms": [
+        "publicity-related",
+        "marketing-related"
+      ],
+      "example_en": "The bakery made a promotional video using footage from its morning shift.",
+      "example_zh": "这家面包店用早班时拍的素材做了一条宣传视频。"
+    },
+    {
+      "word": "looping",
+      "ipa": "/ˈluːpɪŋ/",
+      "pos": "adj",
+      "definition_en": "Playing repeatedly, with the end leading back to the beginning.",
+      "definition_zh": "循环播放的；每次播到结尾就回到开头。",
+      "synonyms": [
+        "repeating",
+        "on repeat"
+      ],
+      "example_en": "A looping clip shows the finished mug turning slowly on a stand.",
+      "example_zh": "一段循环播放的短片展示了做好的马克杯在展台上缓缓转动。"
+    },
+    {
+      "word": "hands-on",
+      "ipa": "/ˌhændzˈɑːn/",
+      "pos": "adj",
+      "definition_en": "Involving direct use of something or learning by doing.",
+      "definition_zh": "动手操作的；通过实际使用来体验或学习的。",
+      "synonyms": [
+        "practical",
+        "firsthand"
+      ],
+      "example_en": "In the hands-on demo, the designer uses the tool to edit a real video.",
+      "example_zh": "在实操演示中，设计师用这款工具实际剪辑了一段视频。"
+    },
+    {
+      "word": "mute",
+      "ipa": "/mjuːt/",
+      "pos": "verb",
+      "definition_en": "On a social platform, to hide posts or silence notifications from a source.",
+      "definition_zh": "在社交平台上屏蔽某个来源的帖子，或将相关通知静音。",
+      "synonyms": [
+        "silence",
+        "filter out"
+      ],
+      "example_en": "I muted the thread so I could finish editing without interruptions.",
+      "example_zh": "我把那条讨论的通知静音了，这样就能不受打扰地剪完视频。"
+    }
+  ],
+  "quote": {
+    "text_en": "What can you make from what you already have?",
+    "text_zh": "用手头已有的东西，你能创造出什么？",
+    "author": "Original reflection"
+  },
+  "slang_glossary": [
+    {
+      "term": "5m",
+      "definition_en": "Shorthand for five million when counting users or other items.",
+      "definition_zh": "表示数量时是「五百万」的简写，m 代表 million。"
+    },
+    {
+      "term": "growth numbers",
+      "definition_en": "Figures tracking growth in a measure such as user count, usage, or revenue.",
+      "definition_zh": "增长数据，可指用户数、使用量或收入等指标的增长情况。"
+    },
+    {
+      "term": "recruit Avengers",
+      "definition_en": "A playful superhero reference meaning to assemble a team of exceptionally capable people.",
+      "definition_zh": "借用「复仇者联盟」的说法，打趣某人把各路高手招到了一起。"
+    },
+    {
+      "term": "keynote",
+      "definition_en": "The featured talk that sets the theme of an event.",
+      "definition_zh": "活动的主题演讲。"
+    },
+    {
+      "term": "livestream",
+      "definition_en": "Video or audio broadcast online as an event happens.",
+      "definition_zh": "网络直播，指活动进行时同步播出的视频或音频。"
+    },
+    {
+      "term": "Easter egg",
+      "definition_en": "A hidden joke, feature, or reference left for people to discover.",
+      "definition_zh": "彩蛋，指创作者藏在软件、游戏或作品里，留给人们发现的惊喜。"
+    },
+    {
+      "term": "bottleneck",
+      "definition_en": "The part of a workflow that holds up the whole process.",
+      "definition_zh": "瓶颈，指拖慢整个流程的环节。"
+    },
+    {
+      "term": "clip",
+      "definition_en": "A short piece of video or audio. A phone clip here is a short video shot on a phone.",
+      "definition_zh": "一小段视频或音频。文中的 phone clips 指用手机拍的短视频。"
+    },
+    {
+      "term": "promo video",
+      "definition_en": "A promotional video made to publicize something. Promo is short for promotional.",
+      "definition_zh": "宣传视频；这里的 promo 是 promotional 的缩写。"
+    },
+    {
+      "term": "vertical video",
+      "definition_en": "Video framed taller than it is wide, often for viewing on a phone.",
+      "definition_zh": "竖屏视频，画面高度大于宽度，常用于手机观看。"
+    },
+    {
+      "term": "multi-scene promo video",
+      "definition_en": "A promotional video that combines several scenes.",
+      "definition_zh": "多场景宣传视频，把几个不同场景剪在一起。"
+    },
+    {
+      "term": "highlight reel",
+      "definition_en": "A short edit collecting the most memorable or important moments.",
+      "definition_zh": "精彩集锦，把最值得看的片段剪成一条短视频。"
+    },
+    {
+      "term": "looping clip",
+      "definition_en": "A short video that starts again each time it ends.",
+      "definition_zh": "循环短片，每次播完都会从头再播。"
+    },
+    {
+      "term": "start from zero",
+      "definition_en": "To begin without existing material or a template. Start from scratch is another common expression.",
+      "definition_zh": "从零开始，手上没有现成素材或模板。英语里也常说 start from scratch。"
+    },
+    {
+      "term": "Remix",
+      "definition_en": "To use an existing creation as the starting point for a new version. Here it is also a button label.",
+      "definition_zh": "以现有作品为基础进行二次创作。文中也是一个按钮的名称。"
+    },
+    {
+      "term": "spin something into something new",
+      "definition_en": "To creatively rework existing material into a different form.",
+      "definition_zh": "把现有素材改出新花样。"
+    },
+    {
+      "term": "meme",
+      "definition_en": "A recognizable joke, image, phrase, or format that people share and adapt online.",
+      "definition_zh": "网络梗，常以图片、句式或固定模板的形式被转发和改编。"
+    },
+    {
+      "term": "f'ing",
+      "definition_en": "A shortened spelling of fucking, used here as a vulgar intensifier expressing anger.",
+      "definition_zh": "粗口 fucking 的省写，这里用来加强愤怒的语气。"
+    },
+    {
+      "term": "agents",
+      "definition_en": "In AI, software systems that can carry out steps toward a goal, often by using tools.",
+      "definition_zh": "在人工智能语境中指「智能体」，即能围绕目标分步执行任务、调用工具的软件系统。"
+    },
+    {
+      "term": "IPO",
+      "definition_en": "Initial public offering, a company's first offering of shares to the public. The tweet uses it informally as a verb meaning to go public.",
+      "definition_zh": "首次公开募股。文中的 IPOs 是动词的第三人称单数形式，意思是「上市」。"
+    },
+    {
+      "term": "tweet",
+      "definition_en": "To publish a short post on Twitter, now called X. Also used as a noun for the post itself.",
+      "definition_zh": "在 Twitter（现名 X）上发帖；作名词时指发出的帖子。"
+    },
+    {
+      "term": "alpha",
+      "definition_en": "Originally an investing term for excess return relative to a benchmark. In online slang, it can mean valuable insight or a practical edge.",
+      "definition_zh": "原指投资中相对于基准的超额收益。网络俚语中可指有价值的见解或能带来优势的做法。"
+    },
+    {
+      "term": "mute",
+      "definition_en": "To filter posts or silence notifications from an account, topic, or conversation.",
+      "definition_zh": "把某个账号、话题或讨论的内容屏蔽，或将其通知静音。"
+    },
+    {
+      "term": "pyo",
+      "definition_en": "In this sentence, likely short for piss you off, meaning annoy or anger you. It can also mean put you on in other contexts.",
+      "definition_zh": "结合本句，很可能是 piss you off 的缩写，意思是「惹你生气」。在其他语境中也可能指 put you on，即「给你推荐好东西」。"
+    },
+    {
+      "term": "camera roll",
+      "definition_en": "The collection of photos and videos saved on a phone.",
+      "definition_zh": "手机相册，包含保存的照片和视频。"
+    },
+    {
+      "term": "🤯",
+      "definition_en": "The exploding-head emoji, used to say that something blows your mind or amazes you.",
+      "definition_zh": "「脑袋炸了」表情，表示某件事让人震惊或大开眼界。"
+    },
+    {
+      "term": "hands-on product demo",
+      "definition_en": "A demonstration that shows a product in actual use. Demo is short for demonstration.",
+      "definition_zh": "产品实操演示，展示产品实际用起来是什么样子。demo 是 demonstration 的缩写。"
+    },
+    {
+      "term": "vibe coding",
+      "definition_en": "An informal term for building software by describing what you want to AI and iterating on the result, often with little attention to the generated code.",
+      "definition_zh": "一种借助 AI 编程的方式，用自然语言描述需求，再根据运行效果反复调整，往往较少逐行查看生成的代码。"
+    },
+    {
+      "term": "deployment",
+      "definition_en": "The process of putting software into an environment where it can run.",
+      "definition_zh": "部署，把软件放到目标环境中，使其能够运行。"
+    },
+    {
+      "term": "sandbox",
+      "definition_en": "An isolated computing environment for running or testing code with restricted access to other resources.",
+      "definition_zh": "沙箱，用来运行或测试代码的隔离环境，其中的程序只能在限定范围内访问资源。"
+    },
+    {
+      "term": "FUD",
+      "definition_en": "Fear, uncertainty, and doubt. Calling a message FUD suggests the speaker thinks it is spreading distrust.",
+      "definition_zh": "fear, uncertainty, and doubt 的缩写，意为「恐惧、不确定和怀疑」。把某种说法称为 FUD，通常表示说话者认为它在制造疑虑。"
+    }
+  ],
+  "stats": {
+    "builders": 12,
+    "podcasts": 1,
+    "blogs": 0,
+    "totalTweets": 26,
+    "feedGeneratedAt": "2026-12-08T06:29:59.057Z"
+  }
+}
