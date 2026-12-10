@@ -1,0 +1,1122 @@
+{
+  "date": "2026-12-10",
+  "builders": [
+    {
+      "name": "Swyx",
+      "handle": "swyx",
+      "kind": "opinion",
+      "headline_zh": "Apple Podcasts 改按收听行为排序，榜单更能反映节目质量",
+      "headline_en": "Apple Podcasts' ranking change appears to favor listening behavior over new follows",
+      "points": [
+        {
+          "zh": "swyx 称 Apple Podcasts 近期更看重收听习惯和完播率，削弱了容易被刷量的新增关注指标；他认为科技榜单因此更合理。",
+          "en": "swyx says Apple Podcasts now weighs listening patterns and completion rates more heavily, reducing the influence of easily gamed new follows.",
+          "tweet_id": "2130639720166404205",
+          "url": "https://x.com/swyx/status/2130639720166404205"
+        },
+        {
+          "zh": "一组视觉感知案例让 swyx 重新思考：同一图像可能支持多种合理解读。",
+          "en": "A set of visual perception examples led swyx to reflect on how the same image can support different interpretations.",
+          "tweet_id": "2130672517320949942",
+          "url": "https://x.com/swyx/status/2130672517320949942"
+        }
+      ],
+      "summary_en": "Apple Podcasts' ranking change appears to favor listening behavior over new follows",
+      "summary_zh": "Apple Podcasts 改按收听行为排序，榜单更能反映节目质量",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "algo update",
+          "ipa": "",
+          "definition_zh": "平台用于排序或推荐内容的算法更新。",
+          "example_zh": "这里指 Apple Podcasts 改变播客排行榜的计算方式。"
+        },
+        {
+          "phrase": "completion rates",
+          "ipa": "",
+          "definition_zh": "用户把内容听完或看完的比例。",
+          "example_zh": "作者认为，新排名更看重听众是否听完节目。"
+        },
+        {
+          "phrase": "gamed to shit",
+          "ipa": "",
+          "definition_zh": "被人严重利用规则漏洞来操纵结果。",
+          "example_zh": "作者说旧排名重视新增关注，因此很容易被人为刷高。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2130672517320949942",
+          "text": "you think you know what visual perception is and then you see the vision banana examples here where you could honestly make a case  for either direction (and more; as open ended as intelligence is) https://t.co/Q4FaySZ09X https://t.co/EUvIqtB18y",
+          "url": "https://x.com/swyx/status/2130672517320949942",
+          "likes": 189,
+          "summary_en": null
+        },
+        {
+          "id": "2130639720166404205",
+          "text": "There's been a big Apple podcasts algo update recently that reranks pods by listening patterns and completion rates - they recently took down their page prioritizing \"new follows\" which were gamed to shit.\n\nThis cleared out a lot of obvious junk - \"Tomorrow, Today by Shekhar Natarajan\" used to be the #1 technology podcast in the US - and even took us down a few notches but overall the new rankings now look much better for a broad based ranking of show quality and influence among tech obsessed people.\n\nshoutout to @nlw for consistent daily execution that somehow beat @lexfridman, and kudos to @eriktorenberg for gaining a few points in the top 10, and @TBPN beating @dwarkesh_sp and @lennysan  somehow.\n\nIn the second page, @latentspacepod now beats our friends at @Last_Week_in_AI , @syntaxfm and @ycombinator. All great pods i follow for AI news and interviews! different parts of the elephant",
+          "url": "https://x.com/swyx/status/2130639720166404205",
+          "likes": 64,
+          "summary_en": "Apple Podcasts reportedly shifted its rankings toward listening patterns and completion rates, reducing the influence of easily gamed new follows. The revised U.S. tech chart looks like a better measure of show quality and influence, even as Latent Space slipped a few spots."
+        },
+        {
+          "id": "2130668728190894114",
+          "text": "https://t.co/RgYHc21iyt kind of a cool ranking but we dont do as well as we should given our focus on engineers\n\nhttps://t.co/HX5s9RYFym https://t.co/qM1CG9rrdX",
+          "url": "https://x.com/swyx/status/2130668728190894114",
+          "likes": 1,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Josh Woodward",
+      "handle": "joshwoodward",
+      "kind": "chatter",
+      "headline_zh": "joshwoodward 对一条转发内容表示惊讶",
+      "headline_en": "joshwoodward reacts with surprise to a quoted post",
+      "points": [],
+      "summary_en": "joshwoodward reacts with surprise to a quoted post",
+      "summary_zh": "joshwoodward 对一条转发内容表示惊讶",
+      "slang": [],
+      "keywords": [],
+      "tweets": [
+        {
+          "id": "2130769342522638603",
+          "text": "This is crazy https://t.co/J8YCkv746n",
+          "url": "https://x.com/joshwoodward/status/2130769342522638603",
+          "likes": 247,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Boris Cherny",
+      "handle": "bcherny",
+      "kind": "opinion",
+      "headline_zh": "bcherny 从 Sonnet 3.5 画三明治的经历谈 AI 前景",
+      "headline_en": "bcherny reflects on AI's future through an early Sonnet 3.5 experiment",
+      "points": [
+        {
+          "zh": "bcherny 回忆 2024 年让 Sonnet 3.5 画三明治和咖啡的惊喜，并在《纽约时报》文章中借此谈 AI 的发展；他对未来持乐观态度。",
+          "en": "bcherny recalls being surprised when Sonnet 3.5 drew a sandwich and coffee in 2024, an experience he uses to reflect on AI's future with cautious optimism.",
+          "tweet_id": "2130776914809979363",
+          "url": "https://x.com/bcherny/status/2130776914809979363"
+        }
+      ],
+      "summary_en": "bcherny reflects on AI's future through an early Sonnet 3.5 experiment",
+      "summary_zh": "bcherny 从 Sonnet 3.5 画三明治的经历谈 AI 前景",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "punch cards",
+          "ipa": "",
+          "definition_zh": "早期计算机用来输入或存储数据的穿孔卡片。",
+          "example_zh": "作者提到祖父使用穿孔卡片的经历，以此回望计算技术的发展。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2130776914809979363",
+          "text": "In 2024, I got Sonnet 3.5 to draw me a ham sandwich and a coffee. This is what came out, and I couldn't believe it worked.\n\nI wrote about that sandwich, my grandfather's punch cards, and where I think AI is headed for the New York Times.\n\nI'm not sure where this all goes, but I'm hopeful. https://t.co/bKrKDD21Pw",
+          "url": "https://x.com/bcherny/status/2130776914809979363",
+          "likes": 1216,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "kind": "opinion",
+      "headline_zh": "产品开发的瓶颈已从写代码转向人的注意力",
+      "headline_en": "Human attention, not code, is becoming the product development bottleneck",
+      "points": [
+        {
+          "zh": "petergyang 认为，代码产量增加后，团队更该回答产品为何而做、解决什么问题，以及如何判断它变好了。",
+          "en": "petergyang argues that as code output rises, teams should focus on why a product exists, whose problem it solves, and how to tell whether it improved.",
+          "tweet_id": "2130828048664871185",
+          "url": "https://x.com/petergyang/status/2130828048664871185"
+        },
+        {
+          "zh": "他展示了周末用 Claude 制作的五个 Artifacts（可分享的小应用），包括动态幻灯片、年度回顾和卡丁车游戏。",
+          "en": "He shared five Artifacts, or small shareable apps, built with Claude over a weekend, including dynamic slides, a year in review, and a kart racer.",
+          "tweet_id": "2130769744773132656",
+          "url": "https://x.com/petergyang/status/2130769744773132656"
+        }
+      ],
+      "summary_en": "Human attention, not code, is becoming the product development bottleneck",
+      "summary_zh": "产品开发的瓶颈已从写代码转向人的注意力",
+      "slang": [
+        {
+          "term": "PR",
+          "definition_en": "Pull request, a proposed code change for review.",
+          "definition_zh": "拉取请求，提交给团队审查的代码改动。"
+        },
+        {
+          "term": "software factory",
+          "definition_en": "A workflow aimed at producing software at high volume, often with AI agents.",
+          "definition_zh": "通常借助 AI 智能体批量生产软件的工作方式。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "bottleneck",
+          "ipa": "/ˈbɑːtəlnek/",
+          "definition_zh": "限制整体进度的关键环节。",
+          "example_zh": "作者认为，产品开发如今更受人的注意力限制，而非写代码的速度。"
+        },
+        {
+          "phrase": "shipping 1,000+ PRs",
+          "ipa": "",
+          "definition_zh": "提交并交付大量拉取请求。",
+          "example_zh": "作者用它指代只强调代码产出数量的开发方式。"
+        },
+        {
+          "phrase": "software factories",
+          "ipa": "",
+          "definition_zh": "像工厂一样大规模生产软件的开发模式。",
+          "example_zh": "作者认为，讨论这种模式时也应回答产品为何而做、是否解决问题。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2130769744773132656",
+          "text": "Here's my Claude profile with all 5 artifacts that I built over the weekend:\nhttps://t.co/CIoG5acNas\n\n1. Dynamic slides\n\nCreate and edit beautiful HTML slides that look better than PowerPoint\nhttps://t.co/LjQdhYCAFU\n\n2. 3D greeting card\n\nSend a 3D holiday card to your loved ones with a custom message and photo.\nhttps://t.co/VomA5irZnh\n\n3. Year in review\n\nCreate a Year in Review based on all your Claude chats. Private to you only.\nhttps://t.co/j0dafO4xKX\n\n4. 3D space pinball\n\nWhat can I say I miss the old Windows 95 space pinball game.\nhttps://t.co/L0YcCvFpRZ\n\n5. Turbo tails kart racer\n\nA super fun kart racer complete with 4 tracks, power-ups, and more.\nhttps://t.co/ibV2AN1GxA\n\nIf you like these artifacts, please ⭐️ them so more people can find them.\n\n📌 Watch my new tutorial that covers how I built them here: https://t.co/y3y1YLvssc",
+          "url": "https://x.com/petergyang/status/2130769744773132656",
+          "likes": 102,
+          "summary_en": "Five Claude artifacts built over a weekend include an HTML slide editor, a customizable 3D holiday card, a private year-in-review based on Claude chats, a Windows 95-inspired pinball game, and a four-track kart racer. A tutorial shows how they were built."
+        },
+        {
+          "id": "2130828048664871185",
+          "text": "The bottleneck for product development now isn't code, it's human attention.\n\nI think there's been too much focus on shipping 1,000+ PRs and (yes) software factories. I love how @karrisaarinen's Orbit keynote focuses instead on the hard questions that haven't gotten any easier to answer:\n\n→ Why was this made?\n→ Does it solve anyone's problem?\n→ Does it make the product better?\n→ How do we know?\n\nExcited for @linear's new direction to focus on what actually matters:",
+          "url": "https://x.com/petergyang/status/2130828048664871185",
+          "likes": 104,
+          "summary_en": "Human attention is now the bottleneck in product development. Linear’s Orbit keynote asks questions that pull-request counts can’t answer: whose problem a change solves, whether it improves the product, and how the team can tell."
+        },
+        {
+          "id": "2130746135551914223",
+          "text": "Check out my new Claude profile page with my artifacts here: https://t.co/17PEc6nen3\n\nPlease ⭐️ my artifacts if you find them useful or fun to play with.\n\nIf you're an Ultra subscriber, claim your profile handle here: https://t.co/xSEKrYlZBc",
+          "url": "https://x.com/petergyang/status/2130746135551914223",
+          "likes": 5,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Nan Yu",
+      "handle": "thenanyu",
+      "kind": "chatter",
+      "headline_zh": "thenanyu 开玩笑说自己没有一份真正的工作",
+      "headline_en": "thenanyu jokes about not having a real job",
+      "points": [],
+      "summary_en": "thenanyu jokes about not having a real job",
+      "summary_zh": "thenanyu 开玩笑说自己没有一份真正的工作",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "TIL",
+          "ipa": "/tɪl/",
+          "definition_zh": "网络缩写，意为「今天才知道」。",
+          "example_zh": "作者用它开头，开玩笑说自己今天才知道自己没有一份「真正的工作」。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2130568202547839252",
+          "text": "TIL I dont have a real job https://t.co/eXb8Nb1En8",
+          "url": "https://x.com/thenanyu/status/2130568202547839252",
+          "likes": 55,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Amanda Askell",
+      "handle": "AmandaAskell",
+      "kind": "chatter",
+      "headline_zh": "AmandaAskell 开玩笑说应先搁置个人烦恼，解决 AI 问题",
+      "headline_en": "AmandaAskell jokes about postponing personal problems until AI is sorted out",
+      "points": [
+        {
+          "zh": "她打趣提议，等大家把 AI 的事处理好，再来解决个人和人际关系问题。",
+          "en": "She jokingly proposes a moratorium on personal and interpersonal problems while everyone sorts out AI.",
+          "tweet_id": "2130754218630041755",
+          "url": "https://x.com/AmandaAskell/status/2130754218630041755"
+        }
+      ],
+      "summary_en": "AmandaAskell jokes about postponing personal problems until AI is sorted out",
+      "summary_zh": "AmandaAskell 开玩笑说应先搁置个人烦恼，解决 AI 问题",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "moratorium",
+          "ipa": "/ˌmɔːrəˈtɔːriəm/",
+          "definition_zh": "暂时停止某项活动的约定或禁令。",
+          "example_zh": "作者开玩笑地提议，在 AI 问题解决前暂停处理所有个人和人际问题。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2130754218630041755",
+          "text": "I think we should jointly agree to a moratorium on all personal and interpersonal problems until this whole AI thing is sorted.",
+          "url": "https://x.com/AmandaAskell/status/2130754218630041755",
+          "likes": 1363,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "kind": "launch",
+      "headline_zh": "Vercel 将自动换证书，并接入 Google AI Ultra",
+      "headline_en": "Vercel is rolling out new certificates and Google AI Ultra access",
+      "points": [
+        {
+          "zh": "rauchg 称 Apple 将于 2027 年 3 月 15 日停止接受采用 ECDSA P-256 密钥的证书颁发机构；Vercel 正自动部署 P-384 证书，避免网站和应用连接报错。",
+          "en": "rauchg says Apple will stop accepting certificate authorities using ECDSA P-256 keys on March 15, 2027. Vercel is automatically rolling out P-384 certificates to prevent connection errors.",
+          "tweet_id": "2130844732251324793",
+          "url": "https://x.com/rauchg/status/2130844732251324793"
+        },
+        {
+          "zh": "Vercel 宣布与 Google AI 合作，让用户通过命令行接入自己的 Google AI Ultra 订阅。",
+          "en": "Vercel announced a Google AI partnership that lets users connect their Google AI Ultra subscription through a command line flow.",
+          "tweet_id": "2130797506183467454",
+          "url": "https://x.com/rauchg/status/2130797506183467454"
+        },
+        {
+          "zh": "Vercel 将向 dearcchq 捐赠价值 30 万美元的 AI Gateway 和 v0 使用额度，并向 Hack Club 成员提供免费 AI Gateway Token Pass，支持年轻人使用 AI。",
+          "en": "Vercel will give dearcchq $300,000 in AI Gateway and v0 credits and provide Hack Club members with free AI Gateway Token Pass subscriptions.",
+          "tweet_id": "2130788550509830350",
+          "url": "https://x.com/rauchg/status/2130788550509830350"
+        }
+      ],
+      "summary_en": "Vercel is rolling out new certificates and Google AI Ultra access",
+      "summary_zh": "Vercel 将自动换证书，并接入 Google AI Ultra",
+      "slang": [
+        {
+          "term": "tokens",
+          "definition_en": "Units used to measure AI model input, output, and usage costs.",
+          "definition_zh": "衡量 AI 模型输入、输出及使用成本的单位。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "deprecating",
+          "ipa": "/ˈdeprəkeɪtɪŋ/",
+          "definition_zh": "逐步停止支持某项技术。",
+          "example_zh": "这里指 Apple 和 Chrome 将不再接受某类证书密钥。"
+        },
+        {
+          "phrase": "certificate authorities (CAs)",
+          "ipa": "",
+          "definition_zh": "签发和验证网站数字证书的机构。",
+          "example_zh": "作者提醒，这些机构所用的密钥类型会影响网站能否在 Apple 设备上正常连接。"
+        },
+        {
+          "phrase": "catch 22",
+          "ipa": "",
+          "definition_zh": "互相卡住、使人难以摆脱的矛盾处境。",
+          "example_zh": "作者指出，求职者需要 AI 使用经验，却可能因为缺少可用额度而无法练习。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2130844732251324793",
+          "text": " Apple has joined Google Chrome in deprecating ECDSA P-256 keys for certificate authorities (CAs) on a very short timeline: Mar 15, 2027.\n\nAfter that date, Apple devices trying to visit affected websites (or connect from iOS/macOS apps) will hit a security error and refuse to connect, just like Chrome.\n\nVercel is already rolling out P-384 certs automatically to have you covered well before this date.\n\nGuidance on https://t.co/rdssnXKWtk has been updated. h/t @MartinShkreli",
+          "url": "https://x.com/rauchg/status/2130844732251324793",
+          "likes": 388,
+          "summary_en": "Apple is joining Chrome in phasing out ECDSA P-256 keys for certificate authorities, with a March 15, 2027 deadline after which affected web and app connections will fail on Apple devices. Vercel is already rolling out P-384 certificates automatically."
+        },
+        {
+          "id": "2130797506183467454",
+          "text": "Excited to partner with @GoogleAI to bring, quite literally, the best AI available today to https://t.co/3Z4NESzNKd. \n\nBring your Google AI Ultra subscription:\n① curl -fsSL https://t.co/PSLmoGktfV | bash\n② Run /𝚙𝚛𝚘𝚟𝚒𝚍𝚎𝚛 https://t.co/hDyMun9GeC",
+          "url": "https://x.com/rauchg/status/2130797506183467454",
+          "likes": 250,
+          "summary_en": null
+        },
+        {
+          "id": "2130788550509830350",
+          "text": "ⵌ Supporting future builders with Vercel AI\n\nAI is changing how we learn and work. If you're entering today's job market, it can be daunting to face this disruption head-on.\n\nEmployers increasingly care less about 'static credentials', and more about your ability to amplify yourself with AI. To direct a symphony of agents. Your ability to put tokens to work.\n\nThis creates a catch 22. How are you supposed to get good at using tokens if you have no tokens? 🙃\n\nVercel is announcing our support for two wonderful organizations to help the builders of tomorrow get an AI head start: @dearcchq and @hackclub.\n\n① We're donating $300,000 in ▲ AI Gateway and v0 credits to https://t.co/rimEtUnIyt by @clarashih. The goal is to help Gen Z jobseekers leverage free AI to accelerate their career goals and land awesome, cutting-edge jobs.\n\n② We're distributing free ▲ AI Gateway Token Pass subscriptions to @hackclub members. Hack Club is the world's largest nonprofit movement of teenagers making cool projects. These teens will help improve our AI tools like fx & eve with their enthusiastic feedback and stress-testing 😁\n\nI owe where I am today to the decision to ship cool stuff on the web, powered by open source tools, as a self-taught kid in Argentina.\n\nAI will help people reach even greater heights. Vercel is here to power that vision.",
+          "url": "https://x.com/rauchg/status/2130788550509830350",
+          "likes": 235,
+          "summary_en": "To help young people gain hands-on AI experience, Vercel is donating $300,000 in AI Gateway and v0 credits for Gen Z jobseekers and giving Hack Club members free AI Gateway Token Pass subscriptions."
+        }
+      ]
+    },
+    {
+      "name": "Ryo Lu",
+      "handle": "ryolu_",
+      "kind": "launch",
+      "headline_zh": "Notion 上线自定义视图，可用代码定义内容展示方式",
+      "headline_en": "Notion adds custom views defined with code",
+      "points": [
+        {
+          "zh": "Notion 现已支持自定义视图，让用户用代码决定内容如何展示。ryolu_ 称自己曾在 2024 年用 Cursor 和 Claude 3.5 做过原型。",
+          "en": "Notion now supports custom views that let users define how content appears with code. ryolu_ says they prototyped the idea with Cursor and Claude 3.5 in 2024.",
+          "tweet_id": "2130575864945602692",
+          "url": "https://x.com/ryolu_/status/2130575864945602692"
+        }
+      ],
+      "summary_en": "Notion adds custom views defined with code",
+      "summary_zh": "Notion 上线自定义视图，可用代码定义内容展示方式",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "custom views",
+          "ipa": "",
+          "definition_zh": "用户自行定义的数据展示方式。",
+          "example_zh": "作者说 Notion 现在允许用户用代码定义自己的视图。"
+        },
+        {
+          "phrase": "prototyped",
+          "ipa": "/ˈproʊtətaɪpt/",
+          "definition_zh": "制作了初步原型来验证想法。",
+          "example_zh": "作者说自己早在 2024 年就借助 Cursor 和 Claude 3.5 试做过这个功能。"
+        },
+        {
+          "phrase": "lego blocks",
+          "ipa": "",
+          "definition_zh": "可自由组合的基础构件。",
+          "example_zh": "作者把自定义视图比作 Notion 中此前缺少的一块积木。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2130575864945602692",
+          "text": "custom views are now in Notion!\n\ni prototyped this back in 2024 with Cursor and Claude 3.5. defining your own views with code was one of the last missing lego blocks in the Notion universe.\n\nlong overdue, glad it’s here 💛 https://t.co/VjRhPJu6EK https://t.co/utS2l6i4wP",
+          "url": "https://x.com/ryolu_/status/2130575864945602692",
+          "likes": 469,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "kind": "opinion",
+      "headline_zh": "garrytan 主张初创公司定期用 AI 团队重做自己的产品",
+      "headline_en": "garrytan argues startups may need AI teams that regularly challenge their own codebases",
+      "points": [
+        {
+          "zh": "garrytan 认为，初创公司可能需要每 18 个月组建一支独立 AI 团队，尝试颠覆现有代码库。",
+          "en": "garrytan suggests startups may need a separate AI team every 18 months to challenge their existing codebase.",
+          "tweet_id": "2130828309609255196",
+          "url": "https://x.com/garrytan/status/2130828309609255196"
+        },
+        {
+          "zh": "他建议用结果、成本和延迟的量化评测比较团队，并把人手与模型使用额度和评测结果挂钩。",
+          "en": "He proposes evaluating teams on outcomes, cost, and latency, with headcount and AI usage budgets tied to the results.",
+          "tweet_id": "2130828544985149816",
+          "url": "https://x.com/garrytan/status/2130828544985149816"
+        },
+        {
+          "zh": "他批评旧金山湾区传统媒体忽视针对亚裔美国人的犯罪报道，强调亚裔居民的安全不该取决于报道风向。",
+          "en": "He criticizes Bay Area legacy media for overlooking crimes against Asian Americans and argues their safety should not depend on editorial fashion.",
+          "tweet_id": "2130826530112864439",
+          "url": "https://x.com/garrytan/status/2130826530112864439"
+        }
+      ],
+      "summary_en": "garrytan argues startups may need AI teams that regularly challenge their own codebases",
+      "summary_zh": "garrytan 主张初创公司定期用 AI 团队重做自己的产品",
+      "slang": [
+        {
+          "term": "skunk works",
+          "definition_en": "A small, independent team exploring a high-risk new approach.",
+          "definition_zh": "独立探索高风险新方案的小团队。"
+        },
+        {
+          "term": "eval bench",
+          "definition_en": "A set of evaluations used to compare systems against measurable criteria.",
+          "definition_zh": "按可量化标准比较系统表现的一组评测。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "skunk works",
+          "ipa": "",
+          "definition_zh": "脱离常规流程、专注试验新想法的小团队。",
+          "example_zh": "作者认为初创公司可能需要这样的 AI 团队，定期重新挑战现有代码库。"
+        },
+        {
+          "phrase": "eval bench",
+          "ipa": "",
+          "definition_zh": "用来量化比较系统表现的评测基准。",
+          "example_zh": "作者建议用实际结果、成本和延迟来比较团队方案。"
+        },
+        {
+          "phrase": "latency",
+          "ipa": "/ˈleɪtənsi/",
+          "definition_zh": "系统收到请求到给出响应之间的延迟。",
+          "example_zh": "作者将延迟列为评估 AI 团队成果的指标之一。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2130826530112864439",
+          "text": "It's not fashionable in media circles to cover crimes against Asian-Americans. SF Bay Area legacy media is notorious for this even though we are a large minority of the population. \n\nOur safety and our lives are not a matter of fashion. \n\nWe won't stand for it. https://t.co/FE3l8rT1YN",
+          "url": "https://x.com/garrytan/status/2130826530112864439",
+          "likes": 977,
+          "summary_en": null
+        },
+        {
+          "id": "2130828309609255196",
+          "text": "Every startup might need to roll on a new skunk works AI team to disrupt its own codebase every 18 months https://t.co/81ZyAJJfaf",
+          "url": "https://x.com/garrytan/status/2130828309609255196",
+          "likes": 415,
+          "summary_en": null
+        },
+        {
+          "id": "2130828544985149816",
+          "text": "Make the stakes real: Quantified eval bench on outcomes, cost and latency\n\nLosing team loses headcount and token budget",
+          "url": "https://x.com/garrytan/status/2130828544985149816",
+          "likes": 12,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Matt Turck",
+      "handle": "mattturck",
+      "kind": "chatter",
+      "headline_zh": "mattturck 调侃 AI 基础设施公司名字太像",
+      "headline_en": "mattturck jokes about similarly named AI infrastructure companies",
+      "points": [
+        {
+          "zh": "他用 Nscale、Anyscale、Scale 和 Scaleway 的相似名称开玩笑，提醒读者别把这些公司混为一谈。",
+          "en": "He jokes about how easy it is to confuse Nscale, Anyscale, Scale, and Scaleway because of their similar names.",
+          "tweet_id": "2130824300663800100",
+          "url": "https://x.com/mattturck/status/2130824300663800100"
+        }
+      ],
+      "summary_en": "mattturck jokes about similarly named AI infrastructure companies",
+      "summary_zh": "mattturck 调侃 AI 基础设施公司名字太像",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "AI infra",
+          "ipa": "",
+          "definition_zh": "支撑 AI 开发和运行的基础设施。",
+          "example_zh": "作者反复用这个缩写介绍几家名字相近的公司，以此制造笑点。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2130824300663800100",
+          "text": "For anyone confused: Nscale (AI infra) is not buying Anyscale (AI infra) unlike Scale (AI Infra) which was acquired, while Scaleway (AI infra) is European like Nscale.   Hope this clears things up!",
+          "url": "https://x.com/mattturck/status/2130824300663800100",
+          "likes": 51,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "kind": "opinion",
+      "headline_zh": "nikunj 用朗读感检查 AI 润色的文章结尾",
+      "headline_en": "nikunj uses a read-aloud test to improve essay endings",
+      "points": [
+        {
+          "zh": "nikunj 让 AI 检查文章结尾读起来是否顺畅，并指出不自然的句子；他称在自己的少量尝试中，这比其他提示方式更有效。",
+          "en": "nikunj asks AI to assess whether an essay ending sounds right when read aloud and identify awkward sentences. He says it worked better than other prompts in his limited trials.",
+          "tweet_id": "2130565589131477298",
+          "url": "https://x.com/nikunj/status/2130565589131477298"
+        }
+      ],
+      "summary_en": "nikunj uses a read-aloud test to improve essay endings",
+      "summary_zh": "nikunj 用朗读感检查 AI 润色的文章结尾",
+      "slang": [
+        {
+          "term": "prompt",
+          "definition_en": "An instruction given to an AI model.",
+          "definition_zh": "给 AI 模型的指令。"
+        },
+        {
+          "term": "evals",
+          "definition_en": "Tests used to judge how well an AI model performs.",
+          "definition_zh": "评估 AI 模型表现的测试。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "evals",
+          "ipa": "/ɪˈvælz/",
+          "definition_zh": "用于检验 AI 输出效果的评测。",
+          "example_zh": "作者说，在自己有限的测试中，让 AI 朗读并检查文字的提示词效果更好。"
+        },
+        {
+          "phrase": "every sentence sings",
+          "ipa": "",
+          "definition_zh": "每个句子读起来都流畅、有表现力。",
+          "example_zh": "作者用这个比喻要求 AI 找出文章结尾读起来不够自然的句子。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2130565589131477298",
+          "text": "My favorite prompt when trying to craft the right text at the end of an essay..\n\n“read it out aloud, make sure every sentence sings. tell me where it doesn’t”\n\nIn my limited evals, it works soooo much better than anything else to help it get the right message across. \n\nEven though it does feel mighty absurd that I’m asking a computer to do it “aloud” and understand what “sings” means 😅",
+          "url": "https://x.com/nikunj/status/2130565589131477298",
+          "likes": 83,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Peter Steinberger",
+      "handle": "steipete",
+      "kind": "chatter",
+      "headline_zh": "steipete 称赞 Google AI 开放订阅，并聊智能体选服务商",
+      "headline_en": "steipete praises Google AI's subscription move and comments on agent vendor choices",
+      "points": [
+        {
+          "zh": "steipete 称赞 Google AI 团队开放其订阅服务。",
+          "en": "steipete praises the Google AI team for opening up its subscription.",
+          "tweet_id": "2130803316179484681",
+          "url": "https://x.com/steipete/status/2130803316179484681"
+        },
+        {
+          "zh": "他说自己的 AI 智能体通常会自行推荐其他服务商并完成任务。",
+          "en": "He says his AI agent often recommends another vendor and completes the task.",
+          "tweet_id": "2130723997281403093",
+          "url": "https://x.com/steipete/status/2130723997281403093"
+        }
+      ],
+      "summary_en": "steipete praises Google AI's subscription move and comments on agent vendor choices",
+      "summary_zh": "steipete 称赞 Google AI 开放订阅，并聊智能体选服务商",
+      "slang": [
+        {
+          "term": "agent",
+          "definition_en": "An AI system that can take steps to complete a task.",
+          "definition_zh": "能够分步骤执行任务的 AI 系统。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "sub",
+          "ipa": "/sʌb/",
+          "definition_zh": "subscription 的非正式缩写，指订阅服务。",
+          "example_zh": "作者称赞 Google AI 开放了其订阅服务。"
+        },
+        {
+          "phrase": "vendor",
+          "ipa": "/ˈvendər/",
+          "definition_zh": "提供产品或服务的供应商。",
+          "example_zh": "作者说自己的 AI 代理常会改选另一家供应商来完成任务。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2130803316179484681",
+          "text": "Kudos to the Google AI folks for opening up their sub!! https://t.co/9CAX0skgdw",
+          "url": "https://x.com/steipete/status/2130803316179484681",
+          "likes": 1081,
+          "summary_en": null
+        },
+        {
+          "id": "2130723997281403093",
+          "text": "My agent usually finds and recommends a different vendor and just gets it done. Their loss. https://t.co/nZpKqNsUCQ",
+          "url": "https://x.com/steipete/status/2130723997281403093",
+          "likes": 501,
+          "summary_en": null
+        },
+        {
+          "id": "2130804769379995941",
+          "text": "every AI must be registered with the Turing Registry https://t.co/vDKN0Dchpx",
+          "url": "https://x.com/steipete/status/2130804769379995941",
+          "likes": 359,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "kind": "research",
+      "headline_zh": "AI 能识别文章逻辑跳跃，另一项测试准确率达 84%",
+      "headline_en": "AI detects writing flaws, reaching 84% accuracy on one editing task",
+      "points": [
+        {
+          "zh": "danshipper 称，Jev 识别 AI 写作中泄露思考过程或加入无关保留意见等问题，准确率达 84%，与 Sonnet 5.5 持平。",
+          "en": "danshipper says Jev detected AI writing that exposes its process or adds irrelevant caveats with 84% accuracy, matching Sonnet 5.5.",
+          "tweet_id": "2130750427490578507",
+          "url": "https://x.com/danshipper/status/2130750427490578507"
+        },
+        {
+          "zh": "另一项实验发现，AI 能识别『slop chop』：句子各自流畅，却缺乏前后逻辑的 AI 写作问题。",
+          "en": "A separate experiment found that AI can detect 'slop chop': polished individual sentences that fail to connect logically.",
+          "tweet_id": "2130712074187657332",
+          "url": "https://x.com/danshipper/status/2130712074187657332"
+        }
+      ],
+      "summary_en": "AI detects writing flaws, reaching 84% accuracy on one editing task",
+      "summary_zh": "AI 能识别文章逻辑跳跃，另一项测试准确率达 84%",
+      "slang": [
+        {
+          "term": "slop chop",
+          "definition_en": "AI writing whose sentences sound polished individually but do not connect logically.",
+          "definition_zh": "单句看似流畅、句与句之间却缺乏逻辑衔接的 AI 文风。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "Slop chop",
+          "ipa": "",
+          "definition_zh": "AI 写作中句子各自漂亮、彼此却衔接不上的毛病。",
+          "example_zh": "作者测试 AI 能否识别这种文章整体不连贯的问题。"
+        },
+        {
+          "phrase": "cover its tracks",
+          "ipa": "",
+          "definition_zh": "掩去留下的痕迹。",
+          "example_zh": "这里指 AI 能否发现并清理成稿中暴露其写作过程的内容。"
+        },
+        {
+          "phrase": "leak context",
+          "ipa": "",
+          "definition_zh": "无意中泄露原本不该出现在成稿里的背景信息。",
+          "example_zh": "作者说 AI 写作有时会把形成观点的过程带进最终文章。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2130712074187657332",
+          "text": "new frontier experiment!\n\nCan AI Detect Slop Chop?\n\nSlop chop is the signature flaw of AI-generated writing where every individual sentence sounds crisp and polished, but the sentences don't actually follow from one another.\n\nWe asked, can AI detect it? Answer: Yes.\n\nBut the method might surprise you:\nhttps://t.co/YXdwavYawE",
+          "url": "https://x.com/danshipper/status/2130712074187657332",
+          "likes": 43,
+          "summary_en": null
+        },
+        {
+          "id": "2130750427490578507",
+          "text": "new frontier experiment:\n\nCan AI cover its tracks? \nWhen AIs write they often leak context, the process of getting to an idea, and caveating with irrelevant objections instead of letting the final result stand cleanly for the reader. \n\nWe asked: Can an AI reliably detect when this happens?\n\nThe answer: Yes. Jev can do it really well and very fast—84% accuracy. Tied with Sonnet 5.5 performance\nhttps://t.co/noEIkCWOxQ",
+          "url": "https://x.com/danshipper/status/2130750427490578507",
+          "likes": 20,
+          "summary_en": "In an experiment, Jev detected when AI-generated writing exposed background context, recounted how an idea emerged, or included irrelevant caveats. It reached 84% accuracy, matching Sonnet 5.5."
+        }
+      ]
+    },
+    {
+      "name": "Aditya Agarwal",
+      "handle": "adityaag",
+      "kind": "launch",
+      "headline_zh": "Noble Machines 展示面向工地的 Moby 机器人",
+      "headline_en": "Noble Machines showcases Moby, a robot built for job sites",
+      "points": [
+        {
+          "zh": "adityaag 介绍 Noble Machines 面向工地的 Moby 机器人，并称赞团队将资金转化为实际交付机器的能力。",
+          "en": "adityaag highlights Noble Machines' job site robot Moby and praises the team's ability to turn funding into shipped machines.",
+          "tweet_id": "2130778387258159545",
+          "url": "https://x.com/adityaag/status/2130778387258159545"
+        }
+      ],
+      "summary_en": "Noble Machines showcases Moby, a robot built for job sites",
+      "summary_zh": "Noble Machines 展示面向工地的 Moby 机器人",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "job sites",
+          "ipa": "",
+          "definition_zh": "实际开展施工或其他现场工作的地点。",
+          "example_zh": "作者强调 Moby 是为真实工作现场设计的机器人。"
+        },
+        {
+          "phrase": "shipped machines",
+          "ipa": "",
+          "definition_zh": "已经造好并交付的机器。",
+          "example_zh": "作者称赞 Noble Machines 团队能把投入资金转化为实际交付的机器人。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2130787575648710656",
+          "text": "https://t.co/jpBDffJcOc",
+          "url": "https://x.com/adityaag/status/2130787575648710656",
+          "likes": 60,
+          "summary_en": null
+        },
+        {
+          "id": "2130778387258159545",
+          "text": "Moby is built for job sites. It even wears work boots.\n\nNobody in robotics turns dollars into shipped machines like Wei and the @NobleMachines team. \n\nProud supporters @spc https://t.co/bdsOytHKRR",
+          "url": "https://x.com/adityaag/status/2130778387258159545",
+          "likes": 23,
+          "summary_en": null
+        },
+        {
+          "id": "2130778831598325805",
+          "text": "@NobleMachines @spc More on why we invested https://t.co/vxi8gnHFbZ",
+          "url": "https://x.com/adityaag/status/2130778831598325805",
+          "likes": 4,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Claude",
+      "handle": "claudeai",
+      "kind": "launch",
+      "headline_zh": "Claude 推出 Explore，让用户发现并改编他人作品",
+      "headline_en": "Claude launches Explore to discover and remix shared Artifacts",
+      "points": [
+        {
+          "zh": "Claude 推出 Explore 页面，用户可浏览他人分享的 Artifacts（用 Claude 制作的可交互作品）并创建自己的版本。功能已在网页版和桌面版进入测试，Team 与 Enterprise 客户可拥有企业专属页面。",
+          "en": "Claude launched Explore, where users can discover shared Artifacts and make their own versions. It is in beta on web and desktop, with dedicated pages for Team and Enterprise customers.",
+          "tweet_id": "2130738235211129256",
+          "url": "https://x.com/claudeai/status/2130738235211129256"
+        },
+        {
+          "zh": "公开 Explore 页面无需登录即可浏览，展示了团队联名贺卡等作品；目前不向欧盟和英国开放。",
+          "en": "The public Explore page can be browsed without logging in and features examples such as a team-signed card. It is unavailable in the EU and UK.",
+          "tweet_id": "2130738238063354047",
+          "url": "https://x.com/claudeai/status/2130738238063354047"
+        },
+        {
+          "zh": "企业用户需开启『Show on Explore』才能展示作品；Enterprise 方案还需由所有者先启用 Explore。",
+          "en": "Companies must turn on 'Show on Explore' for an Artifact to appear, and Enterprise owners must enable Explore first.",
+          "tweet_id": "2130738241930481735",
+          "url": "https://x.com/claudeai/status/2130738241930481735"
+        }
+      ],
+      "summary_en": "Claude launches Explore to discover and remix shared Artifacts",
+      "summary_zh": "Claude 推出 Explore，让用户发现并改编他人作品",
+      "slang": [
+        {
+          "term": "Artifacts",
+          "definition_en": "Interactive creations made and shared with Claude.",
+          "definition_zh": "用 Claude 制作并分享的可交互作品。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "artifacts",
+          "ipa": "/ˈɑːrtəfækts/",
+          "definition_zh": "在 Claude 中创建并可分享的内容或小应用。",
+          "example_zh": "Claude 推出的 Explore 页面让用户发现他人分享的 artifacts，并制作自己的版本。"
+        },
+        {
+          "phrase": "In beta",
+          "ipa": "",
+          "definition_zh": "处于向用户开放试用的测试阶段。",
+          "example_zh": "Claude 表示 Explore 目前在网页端和桌面端以测试版提供。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2130738235211129256",
+          "text": "Introducing Explore, a new page in Claude for finding artifacts people share and making your own version.\n\nCompanies on Team and Enterprise plans get their own Explore page, and anyone can browse a public one.\n\nIn beta on web and desktop. https://t.co/ZNYEEDOqr5",
+          "url": "https://x.com/claudeai/status/2130738235211129256",
+          "likes": 18878,
+          "summary_en": null
+        },
+        {
+          "id": "2130738238063354047",
+          "text": "The public page has ideas from Anthropic and other creators, like a card your whole team can sign, or a garden that grows when a teammate gets a shout-out in Slack.\n\nBrowse without logging in: https://t.co/UoKcfWFLRA\n\nThe public page isn't available in the EU or UK. https://t.co/7Kn5v4oDRe",
+          "url": "https://x.com/claudeai/status/2130738238063354047",
+          "likes": 850,
+          "summary_en": null
+        },
+        {
+          "id": "2130738241930481735",
+          "text": "To show an artifact on your company's Explore page, make sure \"Show on Explore\" is on. On Enterprise plans, Explore is off until an owner turns it on.\n\nOn the Ultra plan, claim a username and make your profile public in supported regions.\n\nRead more: https://t.co/snpc3V58Zg",
+          "url": "https://x.com/claudeai/status/2130738241930481735",
+          "likes": 364,
+          "summary_en": null
+        }
+      ]
+    }
+  ],
+  "podcasts": [
+    {
+      "name": "AI & I by Every",
+      "title": "Is AI a Bubble? A VC and a Hedge Fund CEO Weigh In",
+      "url": "https://www.youtube.com/watch?v=qnMXWDf4_lQ",
+      "summary_en": "The episode asks whether AI infrastructure spending is a bubble. Hedge fund manager Will England expects the build-out to consume 3.5% of GDP over five years, prompting a discussion with him and Sequoia's Lauren Reeder about its potential returns.",
+      "summary_zh": "AI 基础设施投资是否过热，关键要看回报。对冲基金经理 Will England 预计未来五年相关建设将占 GDP 的 3.5%；节目请他与红杉的 Lauren Reeder 讨论这些投入如何收回。"
+    }
+  ],
+  "blogs": [],
+  "vocab": [
+    {
+      "word": "perception",
+      "ipa": "/pɚˈsɛpʃən/",
+      "pos": "noun",
+      "definition_en": "The process of taking in information through the senses and interpreting it.",
+      "definition_zh": "知觉，即通过感官接收并解读信息的过程。",
+      "synonyms": [
+        "sensory awareness"
+      ],
+      "example_en": "The lines stay still, but covering one corner changes my perception of which way they point.",
+      "example_zh": "线条没有移动，但遮住一个角后，我感觉它们指向了另一个方向。"
+    },
+    {
+      "word": "open-ended",
+      "ipa": "/ˌoʊpənˈɛndɪd/",
+      "pos": "adj",
+      "definition_en": "Allowing several possible answers, interpretations, or outcomes.",
+      "definition_zh": "开放式的，容许多种答案、解读或结果的。",
+      "synonyms": [
+        "open to interpretation",
+        "unrestricted"
+      ],
+      "example_en": "We asked an open-ended question so viewers could describe the image in their own words.",
+      "example_zh": "我们提了一个开放式问题，让观看者用自己的话描述这幅图。"
+    },
+    {
+      "word": "rerank",
+      "ipa": "/ˌriːˈræŋk/",
+      "pos": "verb",
+      "definition_en": "To put previously ranked items in order again, often using new evidence or criteria.",
+      "definition_zh": "对已有排名的项目重新排序，通常会用到新的数据或标准。",
+      "synonyms": [
+        "reorder",
+        "rank again"
+      ],
+      "example_en": "If we rerank the shows by how often listeners finish an episode, which show comes first?",
+      "example_zh": "如果按听众听完整集的频率重新排名，哪档节目会排第一？"
+    },
+    {
+      "word": "game",
+      "ipa": "/ɡeɪm/",
+      "pos": "verb",
+      "definition_en": "To exploit the rules of a system to gain an advantage.",
+      "definition_zh": "利用规则或指标的漏洞为自己谋利，常见于短语「game the system」。",
+      "synonyms": [
+        "exploit",
+        "manipulate"
+      ],
+      "example_en": "A publisher could game the ranking by buying follows just before the chart updates.",
+      "example_zh": "出版方可以赶在榜单更新前购买关注量，借此操纵排名。"
+    },
+    {
+      "word": "notch",
+      "ipa": "/nɑtʃ/",
+      "pos": "noun",
+      "definition_en": "A small step on a scale of rank, quality, or intensity.",
+      "definition_zh": "排名、质量或强度上的一级或一档。",
+      "synonyms": [
+        "step",
+        "level"
+      ],
+      "example_en": "Our show slipped a notch, from fifth to sixth.",
+      "example_zh": "我们的节目下滑了一位，从第五名降到了第六名。"
+    },
+    {
+      "word": "execution",
+      "ipa": "/ˌɛksɪˈkjuːʃən/",
+      "pos": "noun",
+      "definition_en": "The act of putting a plan into practice, especially how well or consistently it is carried out.",
+      "definition_zh": "执行、落实，尤其指把计划做好的能力或持续落实的表现。",
+      "synonyms": [
+        "implementation",
+        "follow-through"
+      ],
+      "example_en": "The idea was simple, but recording and editing an episode every morning took disciplined execution.",
+      "example_zh": "想法很简单，但要每天早上录好并剪完一期节目，就得有严格的执行力。"
+    },
+    {
+      "word": "kudos",
+      "ipa": "/ˈkuːdɑs/",
+      "pos": "noun",
+      "definition_en": "Praise or credit for an achievement, often expressed as ‘kudos to’ someone.",
+      "definition_zh": "对成绩的赞赏或肯定，常用「kudos to」直接向某人致意。",
+      "synonyms": [
+        "praise",
+        "credit",
+        "recognition"
+      ],
+      "example_en": "Kudos to the editor who made a two-hour interview feel short.",
+      "example_zh": "得给剪辑师点个赞，两小时的访谈经他一剪，听起来一点也不长。"
+    },
+    {
+      "word": "artifact",
+      "ipa": "/ˈɑrtəˌfækt/",
+      "pos": "noun",
+      "definition_en": "Something made by a person or process. In computing, it can be a digital output such as a document or an app.",
+      "definition_zh": "人或某个过程制作出来的东西。该词常指人造物，在计算机语境中也可指文档或应用等数字产物。",
+      "synonyms": [
+        "creation",
+        "output"
+      ],
+      "example_en": "The most useful artifact from our chat was a slide deck I could edit.",
+      "example_zh": "这次对话最有用的成果是一套我能自己修改的幻灯片。"
+    }
+  ],
+  "quote": {
+    "text_en": "I'm not sure where this all goes, but I'm hopeful.",
+    "text_zh": "我说不准这一切会走向何方，但我心怀希望。",
+    "author": "Author of the ham sandwich post (unnamed in the sample)"
+  },
+  "slang_glossary": [
+    {
+      "term": "PR",
+      "definition_en": "In software development, a pull request is a proposal to review and merge code changes.",
+      "definition_zh": "在软件开发中指「拉取请求」，即提交代码改动，请他人审查并合并。"
+    },
+    {
+      "term": "software factory",
+      "definition_en": "A metaphor for a repeatable, often automated process for building and delivering software.",
+      "definition_zh": "「软件工厂」，比喻用可重复、常有自动化支持的流程来开发和交付软件。"
+    },
+    {
+      "term": "tokens",
+      "definition_en": "The units a language model processes. A token can be a word, part of a word, or punctuation.",
+      "definition_zh": "词元，语言模型处理文本的单位，可以是一个词、词的一部分或标点。"
+    },
+    {
+      "term": "skunk works",
+      "definition_en": "A small team given unusual independence to develop an experimental project, often in secret.",
+      "definition_zh": "组织内部享有较高自主权的实验性研发小组，其项目往往保密。"
+    },
+    {
+      "term": "eval bench",
+      "definition_en": "Short for an evaluation benchmark or test setup used to compare performance on a set of tasks.",
+      "definition_zh": "评测基准或测试平台，用一组任务衡量和比较系统表现。"
+    },
+    {
+      "term": "prompt",
+      "definition_en": "The instruction, question, or other input given to an AI model to guide its response.",
+      "definition_zh": "提示词，即提供给 AI 模型、用来引导其回答的指令、问题或其他输入。"
+    },
+    {
+      "term": "evals",
+      "definition_en": "Short for evaluations, meaning tests of how well a model or system performs.",
+      "definition_zh": "「evaluations」的简称，指检验模型或系统表现的评测。"
+    },
+    {
+      "term": "agent",
+      "definition_en": "In AI, a system that can choose and carry out steps toward a goal, often by using tools.",
+      "definition_zh": "智能体，能够围绕目标选择并执行步骤的 AI 系统，通常可以调用工具。"
+    },
+    {
+      "term": "slop chop",
+      "definition_en": "A playful expression built on ‘AI slop,’ slang for low-quality AI output. Its precise meaning depends on the missing context.",
+      "definition_zh": "围绕「AI slop」（粗制滥造的 AI 内容）造出的戏称。所给节选没有原句，具体所指难以确定。"
+    },
+    {
+      "term": "Artifacts",
+      "definition_en": "In Claude, creations such as documents, slides, or interactive apps that users can open and work on alongside a chat.",
+      "definition_zh": "Claude 中可在对话旁打开并继续编辑或使用的作品，例如文档、幻灯片或交互式应用。"
+    },
+    {
+      "term": "visual perception",
+      "definition_en": "The process by which the brain interprets what the eyes see.",
+      "definition_zh": "视觉感知，即大脑解读眼睛接收到的信息的过程。"
+    },
+    {
+      "term": "vision banana",
+      "definition_en": "The post’s label for visual examples that viewers can plausibly interpret as pointing in different directions.",
+      "definition_zh": "帖子对一组视觉示例的称呼。观看者可以对图中物体的朝向给出不同但都说得通的解释。"
+    },
+    {
+      "term": "make a case for",
+      "definition_en": "To give reasons that support a particular claim or interpretation.",
+      "definition_zh": "为某个主张或解读给出理由。"
+    },
+    {
+      "term": "algo",
+      "definition_en": "Informal shorthand for algorithm, here the system that ranks podcasts.",
+      "definition_zh": "「algorithm」的口语简称，此处指决定播客排名的算法。"
+    },
+    {
+      "term": "rerank",
+      "definition_en": "To calculate an order again using updated signals or criteria.",
+      "definition_zh": "根据更新后的信号或标准重新排序。"
+    },
+    {
+      "term": "pods",
+      "definition_en": "Casual shorthand for podcasts.",
+      "definition_zh": "「podcasts」的口语简称，指播客节目。"
+    },
+    {
+      "term": "listening patterns",
+      "definition_en": "Recurring features of how people listen, such as returning to a show or stopping partway through.",
+      "definition_zh": "收听行为中反复出现的模式，例如反复收听某档节目，或经常中途退出。"
+    },
+    {
+      "term": "completion rate",
+      "definition_en": "A metric tracking how often listeners reach the end of an episode or a defined completion threshold.",
+      "definition_zh": "完播率，衡量听众听到单集结尾或达到规定收听进度的比例。"
+    },
+    {
+      "term": "new follows",
+      "definition_en": "New instances of users choosing to follow a show during a period, used here as a ranking signal.",
+      "definition_zh": "一段时间内新增的节目关注次数，文中指用于排名的一项指标。"
+    },
+    {
+      "term": "gamed to shit",
+      "definition_en": "A vulgar way to say that people heavily exploited a system or manipulated a metric.",
+      "definition_zh": "粗俗说法，指某个系统被人钻尽了空子，或某项指标被严重操纵。"
+    },
+    {
+      "term": "junk",
+      "definition_en": "A dismissive informal word for material the speaker considers low quality.",
+      "definition_zh": "带嫌弃语气的口语说法，此处指发帖人认为质量低劣的节目。"
+    },
+    {
+      "term": "take someone down a few notches",
+      "definition_en": "To lower someone’s rank or status. Here it means moving a show several places down the chart.",
+      "definition_zh": "让某人的排名或地位降几级。此处指节目在榜单上下滑了几位。"
+    },
+    {
+      "term": "shoutout",
+      "definition_en": "A public mention that thanks, praises, or draws attention to someone. Also written ‘shout-out.’",
+      "definition_zh": "公开点名致谢、表扬或推荐某人，也写作「shout-out」。"
+    },
+    {
+      "term": "daily execution",
+      "definition_en": "In business and creator circles, consistently doing the work each day. Here it refers to producing a daily show.",
+      "definition_zh": "商业和创作者语境中的说法，指每天持续把事情做出来，此处指坚持制作日更节目。"
+    },
+    {
+      "term": "kudos to",
+      "definition_en": "An expression used to give someone credit for an achievement.",
+      "definition_zh": "用于公开称赞某人的成绩，相当于「向……致敬」或「给……点赞」。"
+    },
+    {
+      "term": "top 10",
+      "definition_en": "Chart shorthand for the ten highest-ranked entries.",
+      "definition_zh": "榜单用语，指排名前十的节目或其他条目。"
+    },
+    {
+      "term": "different parts of the elephant",
+      "definition_en": "An allusion to the blind men and the elephant. Each observer encounters one part of a larger subject. Here, the podcasts cover different sides of AI.",
+      "definition_zh": "化用「盲人摸象」的寓言，指各方看到同一事物的不同侧面。这里是说各档播客观察 AI 的角度不同。"
+    },
+    {
+      "term": "AI",
+      "definition_en": "Short for artificial intelligence, the field concerned with systems that can perform tasks such as recognizing patterns or generating language.",
+      "definition_zh": "「artificial intelligence」的缩写，即人工智能，涉及让系统识别模式、生成语言等技术。"
+    },
+    {
+      "term": "Sonnet 3.5",
+      "definition_en": "The poster’s shorthand for Claude 3.5 Sonnet, the AI model they asked to draw a sandwich and coffee.",
+      "definition_zh": "发帖人对模型 Claude 3.5 Sonnet 的简称。作者曾让它画一份三明治和一杯咖啡。"
+    },
+    {
+      "term": "punch cards",
+      "definition_en": "Cards that encode data or instructions through patterns of punched holes, historically used with computers.",
+      "definition_zh": "穿孔卡片，通过不同的孔位组合记录数据或指令，早期计算机曾用它们输入信息。"
+    },
+    {
+      "term": "dynamic slides",
+      "definition_en": "Presentation slides whose content or appearance can change during use.",
+      "definition_zh": "动态幻灯片，内容或呈现方式可以在使用过程中变化。"
+    },
+    {
+      "term": "HTML",
+      "definition_en": "HyperText Markup Language, the language used to structure content on web pages and, here, browser-based slides.",
+      "definition_zh": "超文本标记语言，用来组织网页内容。文中用它制作可以在浏览器里展示的幻灯片。"
+    },
+    {
+      "term": "3D",
+      "definition_en": "Short for three-dimensional. For a digital greeting card, it describes a visual effect that gives the design depth.",
+      "definition_zh": "「three-dimensional」的缩写，即三维。用于电子贺卡时，指画面具有立体感。"
+    }
+  ],
+  "stats": {
+    "builders": 15,
+    "podcasts": 1,
+    "blogs": 0,
+    "totalTweets": 30,
+    "feedGeneratedAt": "2026-12-10T06:36:18.058Z"
+  }
+}
