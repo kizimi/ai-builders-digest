@@ -1,0 +1,1229 @@
+{
+  "date": "2026-12-11",
+  "builders": [
+    {
+      "name": "Swyx",
+      "handle": "swyx",
+      "kind": "chatter",
+      "headline_zh": "swyx 想在旧金山承办 NeurIPS 2027 卫星活动",
+      "headline_en": "swyx offers to host a NeurIPS 2027 satellite event in San Francisco",
+      "points": [
+        {
+          "zh": "swyx 表示愿意在旧金山承办 NeurIPS（机器学习会议）2027 年的卫星活动。",
+          "en": "swyx offered to host a San Francisco satellite event for NeurIPS 2027.",
+          "tweet_id": "2131082118365319305",
+          "url": "https://x.com/swyx/status/2131082118365319305"
+        }
+      ],
+      "summary_en": "swyx offers to host a NeurIPS 2027 satellite event in San Francisco",
+      "summary_zh": "swyx 想在旧金山承办 NeurIPS 2027 卫星活动",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "satellite",
+          "ipa": "/ˈsætəlaɪt/",
+          "definition_zh": "在会议语境里，指围绕主会另行举办的配套活动。",
+          "example_zh": "swyx 想在旧金山承办一场 NeurIPS 2027 的卫星活动，于是打听该联系谁。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2131082118365319305",
+          "text": "ok who do i gotta ask to host NeurIPS 2027 satellite in SF?\n\nwe host good conferences https://t.co/t94UzxRJmP",
+          "url": "https://x.com/swyx/status/2131082118365319305",
+          "likes": 118,
+          "summary_en": null
+        },
+        {
+          "id": "2131084461878235156",
+          "text": "@sanmikoyejo and @LesterMackey and @mark_riedl i'd be happy to put us at https://t.co/wePnOvERaw forward to host neurips in sf",
+          "url": "https://x.com/swyx/status/2131084461878235156",
+          "likes": 4,
+          "summary_en": null
+        },
+        {
+          "id": "2131065225428529346",
+          "text": "@pangram https://t.co/YhkkFbIv6J",
+          "url": "https://x.com/swyx/status/2131065225428529346",
+          "likes": 2,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Josh Woodward",
+      "handle": "joshwoodward",
+      "kind": "launch",
+      "headline_zh": "一款智能眼镜开售，支持实时翻译 70 多种语言",
+      "headline_en": "Smart glasses go on sale with live translation in over 70 languages",
+      "points": [
+        {
+          "zh": "这款眼镜重 41 克，单次充电最长使用 9 小时，支持实时翻译 70 多种语言，并配有实体关闭开关。",
+          "en": "The glasses weigh 41 grams, last up to nine hours per charge, translate more than 70 languages live, and have a physical off switch.",
+          "tweet_id": "2131074439009947711",
+          "url": "https://x.com/joshwoodward/status/2131074439009947711"
+        }
+      ],
+      "summary_en": "Smart glasses go on sale with live translation in over 70 languages",
+      "summary_zh": "一款智能眼镜开售，支持实时翻译 70 多种语言",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "translate 70+ languages live",
+          "ipa": "",
+          "definition_zh": "指在说话的同时进行翻译，支持至少七十种语言。",
+          "example_zh": "介绍智能眼镜时，Josh 把 live 放在短语末尾作副词，强调佩戴者在交谈当下就能获得翻译。"
+        },
+        {
+          "phrase": "physical off switch",
+          "ipa": "",
+          "definition_zh": "指用户可以用手直接操作的硬件关闭开关。",
+          "example_zh": "Josh 特意提到眼镜上有实体开关，用户伸手就能操作。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2131074439009947711",
+          "text": "Get your glasses, starting today! They weigh 41g, last up to 9 hours on a single charge, translate 70+ languages live, and have a physical off switch. The audio is great - so good for phone calls on the go or listening to music. https://t.co/8kdSgSrBxB",
+          "url": "https://x.com/joshwoodward/status/2131074439009947711",
+          "likes": 352,
+          "summary_en": null
+        },
+        {
+          "id": "2131063669878616302",
+          "text": "Glasses are out! https://t.co/JlGwGWrpPJ",
+          "url": "https://x.com/joshwoodward/status/2131063669878616302",
+          "likes": 216,
+          "summary_en": null
+        },
+        {
+          "id": "2131074440427688400",
+          "text": "https://t.co/adTKC3n5km",
+          "url": "https://x.com/joshwoodward/status/2131074440427688400",
+          "likes": 27,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Boris Cherny",
+      "handle": "bcherny",
+      "kind": "launch",
+      "headline_zh": "Claude Duet 扩大开放，可用语音交办任务并启动编程",
+      "headline_en": "Claude Duet expands access for voice-led work and coding",
+      "points": [
+        {
+          "zh": "Claude Duet（跨设备协调工作的助手）走出研究预览，已开放地区的 Pro、Max、Ultra 和 Team 用户无需候补。用户可在同一对话中交办任务、启动 Project 或 Claude Code 编程会话，并查看电脑上运行的任务。",
+          "en": "Claude Duet has left research preview, with no waitlist for eligible Pro, Max, Ultra, and Team users. A single conversation can start projects or Claude Code sessions and check work running on a computer.",
+          "tweet_id": "2131105499487887415",
+          "url": "https://x.com/bcherny/status/2131105499487887415"
+        }
+      ],
+      "summary_en": "Claude Duet expands access for voice-led work and coding",
+      "summary_zh": "Claude Duet 扩大开放，可用语音交办任务并启动编程",
+      "slang": [
+        {
+          "term": "PR",
+          "definition_en": "A pull request proposing code changes for review.",
+          "definition_zh": "提交代码变更供审核的拉取请求。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "working PR",
+          "ipa": "",
+          "definition_zh": "PR 是 pull request 的缩写，working PR 指已经包含可运行改动的代码合并请求。",
+          "example_zh": "他散步时把待办事项讲给 Duet，回来时 Claude 有时已经准备好一份可以审查的代码改动。"
+        },
+        {
+          "phrase": "landed",
+          "ipa": "/ˈlændɪd/",
+          "definition_zh": "在软件团队里，指代码改动已经合入目标分支。",
+          "example_zh": "有时他散步回来，改动已经走完合并这一步，他可以直接用上。"
+        },
+        {
+          "phrase": "research preview",
+          "ipa": "",
+          "definition_zh": "指产品仍处于探索阶段、先向部分用户开放试用的发布阶段。",
+          "example_zh": "他说 Duet 已经走出研究预览阶段，多个订阅方案的用户在已开放地区可以直接试用。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2131105499487887415",
+          "text": "I talk through my to-do list with Duet on walks, and by the time I’m back Claude either has a working PR or the code is already landed and ready for me to use. From the same thread, I can start a Project or a Claude Code session, or check on one that’s running on my computer.\n\nReally excited that it’s out of research preview and in many more places today. No waitlist on Pro, Max, Ultra and Team plans where it’s available. Try it and tell me what you’d change.",
+          "url": "https://x.com/bcherny/status/2131105499487887415",
+          "likes": 1870,
+          "summary_en": "Talking through a to-do list with Duet on a walk can yield a working pull request or merged code by the time you get back. The same thread can launch a Project or start or check a Claude Code session, and Duet is now out of research preview with no waitlist on supported Pro, Max, Ultra and Team plans."
+        }
+      ]
+    },
+    {
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "kind": "chatter",
+      "headline_zh": "thsottiaux 感叹 AI 正进入突破期，并征求改进建议",
+      "headline_en": "thsottiaux anticipates breakthroughs and asks for improvement ideas",
+      "points": [
+        {
+          "zh": "thsottiaux 认为 AI 正进入接连出现重大突破的阶段。",
+          "en": "thsottiaux says AI is entering an era of rapid breakthroughs.",
+          "tweet_id": "2131156698006159392",
+          "url": "https://x.com/thsottiaux/status/2131156698006159392"
+        }
+      ],
+      "summary_en": "thsottiaux anticipates breakthroughs and asks for improvement ideas",
+      "summary_zh": "thsottiaux 感叹 AI 正进入突破期，并征求改进建议",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "leaps and breakthroughs",
+          "ipa": "",
+          "definition_zh": "指进展出现大幅跃升，原先难以跨越的瓶颈接连被打破。",
+          "example_zh": "他用这组词形容自己预期的技术发展节奏，强调接下来会有跨越式进展。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2131156698006159392",
+          "text": "Entering an era of leaps and breakthroughs https://t.co/NT5pOKp8f9",
+          "url": "https://x.com/thsottiaux/status/2131156698006159392",
+          "likes": 2768,
+          "summary_en": null
+        },
+        {
+          "id": "2131157105940038072",
+          "text": "What else should we improvel? https://t.co/KntPA2mMe7",
+          "url": "https://x.com/thsottiaux/status/2131157105940038072",
+          "likes": 1872,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "kind": "opinion",
+      "headline_zh": "AI 灌水内容可能侵蚀社交平台的使用价值",
+      "headline_en": "AI-generated filler could erode the value of social platforms",
+      "points": [
+        {
+          "zh": "petergyang 抱怨 LinkedIn 充斥低质 AI 内容，认为若平台控制不住，社交媒体会失去吸引力。",
+          "en": "petergyang criticizes low-quality AI content on LinkedIn and argues that unchecked spam could drive people away from social media.",
+          "tweet_id": "2131199082932977989",
+          "url": "https://x.com/petergyang/status/2131199082932977989"
+        },
+        {
+          "zh": "他称 Antigravity 团队正改进 harness（驱动 AI 编程助手的工具与流程），但这只是他与团队成员交谈后的预期。",
+          "en": "After speaking with an Antigravity team member, he expects a substantial upgrade to its agent harness.",
+          "tweet_id": "2131183066236465495",
+          "url": "https://x.com/petergyang/status/2131183066236465495"
+        },
+        {
+          "zh": "他平时用 AI 代理处理邮件，但称一款新邮件应用的设计和上手流程让他想重新打开收件箱。",
+          "en": "He usually reads email through agents, but praised a new mail app's design and onboarding.",
+          "tweet_id": "2131165678736740736",
+          "url": "https://x.com/petergyang/status/2131165678736740736"
+        }
+      ],
+      "summary_en": "AI-generated filler could erode the value of social platforms",
+      "summary_zh": "AI 灌水内容可能侵蚀社交平台的使用价值",
+      "slang": [
+        {
+          "term": "AI slop",
+          "definition_en": "Low-quality, mass-produced AI content.",
+          "definition_zh": "批量生成的低质 AI 内容。"
+        },
+        {
+          "term": "harness",
+          "definition_en": "The tools and workflow around a model that help an agent complete tasks.",
+          "definition_zh": "帮助 AI 代理完成任务的工具与工作流程。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "AI slop",
+          "ipa": "",
+          "definition_zh": "是对粗制滥造、充斥信息流的 AI 生成内容的贬称。",
+          "example_zh": "Peter 用它抱怨 LinkedIn 的内容质量，还说自己让 Grok 帮忙屏蔽在 X 上发这类回复的人。"
+        },
+        {
+          "phrase": "cooking something",
+          "ipa": "",
+          "definition_zh": "在科技圈口语里，指团队正在酝酿某个让人期待、尚未公开的东西。",
+          "example_zh": "Peter 和 Antigravity 团队成员聊完后，用这句话暗示他们正在做一项值得期待的改进，但没有透露细节。"
+        },
+        {
+          "phrase": "harness",
+          "ipa": "/ˈhɑrnəs/",
+          "definition_zh": "在 AI 智能体语境里，指包在模型外、负责接入工具和管理任务执行的软件框架。",
+          "example_zh": "Peter 说团队正在改进 harness，并用模型换代来形容他预期的提升幅度。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2131183066236465495",
+          "text": "I had dinner with @kevinhou22 from the @antigravity team last night and naturally had to complain to him about various missing features and let's just say they're cooking something with the harness akin to the jump from Gemini 3.5 to Neon.",
+          "url": "https://x.com/petergyang/status/2131183066236465495",
+          "likes": 305,
+          "summary_en": null
+        },
+        {
+          "id": "2131199082932977989",
+          "text": "LinkedIn is so trash with the AI slop. \n\nAt least with X I can have my Grok @bot blocking all the AI slop reply douches. \n\nI swear we're going to see the death of social media if this doesn't come under control soon. https://t.co/9jKRd7vjW1",
+          "url": "https://x.com/petergyang/status/2131199082932977989",
+          "likes": 38,
+          "summary_en": null
+        },
+        {
+          "id": "2131165678736740736",
+          "text": "I basically only read my emails through my agents now but @rsg's app might just bring me back to visit my inbox.\n\nIt's beautifully designed and the onboarding is quite thoughtful as well. Check it out below for iOS/Android.\n\nNot a paid promo I just like the app 🙂 https://t.co/yCONaR6x6e https://t.co/dZWBGN9DGZ",
+          "url": "https://x.com/petergyang/status/2131165678736740736",
+          "likes": 30,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Nan Yu",
+      "handle": "thenanyu",
+      "kind": "launch",
+      "headline_zh": "Codex 应用简化设计，回应界面过于复杂的反馈",
+      "headline_en": "Codex simplifies its app after feedback that it had grown too complex",
+      "points": [
+        {
+          "zh": "Codex 团队针对应用过于复杂的反馈，完成了一轮较大幅度的设计简化，并表示会继续改善易用性。",
+          "en": "The Codex team made a broad round of design simplifications in response to complaints about complexity and says usability work will continue.",
+          "tweet_id": "2131080812401737931",
+          "url": "https://x.com/thenanyu/status/2131080812401737931"
+        }
+      ],
+      "summary_en": "Codex simplifies its app after feedback that it had grown too complex",
+      "summary_zh": "Codex 应用简化设计，回应界面过于复杂的反馈",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "push the quality and usability bar further",
+          "ipa": "",
+          "definition_zh": "指继续提高对产品质量和易用性的要求，其中 bar 比喻衡量表现的标准。",
+          "example_zh": "用户反映 Codex 越来越复杂，设计团队做了一轮简化，并表示还会继续提高易用性标准。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2131187733632803158",
+          "text": "product manager https://t.co/mipmcMw4ux",
+          "url": "https://x.com/thenanyu/status/2131187733632803158",
+          "likes": 1152,
+          "summary_en": null
+        },
+        {
+          "id": "2131080812401737931",
+          "text": "We've heard your feedback about the app becoming too complex and the design team has done a big round of simplification.\n\nThings are starting to feel much nicer in codex and we will continue to push the quality and usability bar further https://t.co/1qZtIGcSjt",
+          "url": "https://x.com/thenanyu/status/2131080812401737931",
+          "likes": 345,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Madhu Guru",
+      "handle": "realmadhuguru",
+      "kind": "chatter",
+      "headline_zh": "AI 突破太快，连网上装懂新成果都要跨学科了",
+      "headline_en": "AI breakthroughs are moving faster than online pundits can pretend to keep up",
+      "points": [
+        {
+          "zh": "realmadhuguru 调侃：网友刚学会对数学难题发表高见，接下来还得迅速对生物、医学和材料科学的突破形成观点。",
+          "en": "realmadhuguru jokes that people who feigned expertise on math breakthroughs will soon need instant opinions on biology, medicine, and materials science.",
+          "tweet_id": "2131193127457403283",
+          "url": "https://x.com/realmadhuguru/status/2131193127457403283"
+        }
+      ],
+      "summary_en": "AI breakthroughs are moving faster than online pundits can pretend to keep up",
+      "summary_zh": "AI 突破太快，连网上装懂新成果都要跨学科了",
+      "slang": [
+        {
+          "term": "larping",
+          "definition_en": "Playfully pretending to have a role or expertise one does not have.",
+          "definition_zh": "半开玩笑地扮演自己并不具备的身份或专家角色。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "larping",
+          "ipa": "/ˈlɑrpɪŋ/",
+          "definition_zh": "原指真人角色扮演，网络俚语里常指装出某种身份或行家的派头。",
+          "example_zh": "作者把自己也算进去，调侃大家一看到数学新闻，就摆出仿佛研究过这个问题一辈子的架势。"
+        },
+        {
+          "phrase": "generalize across domains",
+          "ipa": "",
+          "definition_zh": "在机器学习里，指在一个领域学到的能力到了其他领域也能奏效。",
+          "example_zh": "作者把模型术语套在人身上，开玩笑说网友得把「装数学专家」的本领迁移到生物、医学和材料科学。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2131193127457403283",
+          "text": "model intelligence is growing exponentially. can our larp game keep up ?\n\nit’s been a great year for larping on X -  we pretended to be mind blown over navier stokes and riemann hypothesis like we’ve been thinking about it our whole life, argued about what true math is and confidently posted about p = bqp .\n\nbut our larping needs to generalize across domains. \n\nsoon there will be breakthroughs in biology, medicine, and materials science. \n\nwe’ll need to develop strong opinions on all of them within hours.\n\nprepare.",
+          "url": "https://x.com/realmadhuguru/status/2131193127457403283",
+          "likes": 15,
+          "summary_en": "As AI breakthroughs spread beyond math, the joke is that X users will have only hours to become self-appointed experts in biology, medicine and materials science, too."
+        }
+      ]
+    },
+    {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "kind": "opinion",
+      "headline_zh": "Replit 创始人主张公开数据训练的基础模型应开放",
+      "headline_en": "Replit founder argues base models trained on public data should be open",
+      "points": [
+        {
+          "zh": "amasad 认为，用公开数据训练的 AI 应成为公共资源；至少预训练基础模型应开放，企业仍可保留用私有数据进一步训练的模型。",
+          "en": "amasad argues AI trained on public data should be a public good: pretrained base models should be open, while companies may keep models further trained on private data closed.",
+          "tweet_id": "2131273343470915880",
+          "url": "https://x.com/amasad/status/2131273343470915880"
+        },
+        {
+          "zh": "他把从 Hugging Face 下载的语言模型完整权重印在 T 恤上，借此呼应当年抗议加密技术限制的 RSA T 恤。",
+          "en": "He put a language model's full weights on a T-shirt, invoking the RSA shirts that protested restrictions on encryption.",
+          "tweet_id": "2131109776130252818",
+          "url": "https://x.com/amasad/status/2131109776130252818"
+        }
+      ],
+      "summary_en": "Replit founder argues base models trained on public data should be open",
+      "summary_zh": "Replit 创始人主张公开数据训练的基础模型应开放",
+      "slang": [
+        {
+          "term": "model weights",
+          "definition_en": "The learned numerical parameters that encode a model's behavior.",
+          "definition_zh": "决定模型行为的训练所得数值参数。"
+        },
+        {
+          "term": "base model",
+          "definition_en": "A pretrained model before further task-specific training.",
+          "definition_zh": "完成预训练、尚未针对具体用途进一步训练的模型。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "pretrained base models",
+          "ipa": "",
+          "definition_zh": "指已经完成预训练、可供后续专项训练的基础模型。",
+          "example_zh": "他主张，使用公共数据训练出来的模型，至少应公开预训练所得的基础版本。"
+        },
+        {
+          "phrase": "post-trained",
+          "ipa": "/ˌpoʊstˈtreɪnd/",
+          "definition_zh": "指模型完成预训练后，又接受了进一步训练。",
+          "example_zh": "他认为，公司可以保留利用私有数据和环境做过后训练的模型版本。"
+        },
+        {
+          "phrase": "public good",
+          "ipa": "",
+          "definition_zh": "指可由社会共同受益的公共物品，在这里强调公众应能共享训练成果。",
+          "example_zh": "他用这个词提出伦理主张，认为既然公共数据参与了模型训练，公众也应能使用其成果。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2131109776130252818",
+          "text": "In the spirit of the '90s RSA T-shirts that protested government restrictions on encryption, I made a T-shirt containing the full weight of a language model downloaded from Hugging Face.\n\nCOME AND TRACE IT. https://t.co/dZoUmMd8id",
+          "url": "https://x.com/amasad/status/2131109776130252818",
+          "likes": 1887,
+          "summary_en": null
+        },
+        {
+          "id": "2131273343470915880",
+          "text": "AI trained on public data should be a public good.\n\nAt Replit we were one of the first companies to train coding models back in 22-23, and to me it made obvious ethical sense that since the model was trained on open-source it had to be open-source.\n\nAt minimum pretrained base models should be public while companies can keep private models post-trained on private data and environments.",
+          "url": "https://x.com/amasad/status/2131273343470915880",
+          "likes": 62,
+          "summary_en": null
+        },
+        {
+          "id": "2131086456257167603",
+          "text": "Cool use case of Missions https://t.co/FM0LnIe3ga",
+          "url": "https://x.com/amasad/status/2131086456257167603",
+          "likes": 62,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "kind": "research",
+      "headline_zh": "Vercel 用更难的 Next.js 测试评估编程模型",
+      "headline_en": "Vercel tests coding models with harder Next.js problems",
+      "points": [
+        {
+          "zh": "Vercel 从内部真实缺陷设计了更难的 Next.js 隐藏测试。rauchg 称结果显示 Fable 能力最强，Neon 性价比最好；这些是他对该测试结果的判断。",
+          "en": "Vercel built harder, hidden Next.js evaluations from real internal defects. rauchg says the results favor Fable for capability and Neon for price-performance.",
+          "tweet_id": "2131082259918938388",
+          "url": "https://x.com/rauchg/status/2131082259918938388"
+        },
+        {
+          "zh": "rauchg 认为，未来工程师回看 AI 普及前的软件开发，会惊讶于当时有多少工作靠手工完成。",
+          "en": "rauchg predicts engineers will look back in surprise at how much pre-AI software work was done by hand.",
+          "tweet_id": "2131026567585521758",
+          "url": "https://x.com/rauchg/status/2131026567585521758"
+        }
+      ],
+      "summary_en": "Vercel tests coding models with harder Next.js problems",
+      "summary_zh": "Vercel 用更难的 Next.js 测试评估编程模型",
+      "slang": [
+        {
+          "term": "evals",
+          "definition_en": "Tests used to measure model or agent performance.",
+          "definition_zh": "衡量模型或 AI 代理表现的测试。"
+        },
+        {
+          "term": "DX",
+          "definition_en": "Developer experience: how easy tools are for developers to use.",
+          "definition_zh": "开发者体验，即开发工具的易用程度。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "evals",
+          "ipa": "/ɪˈvælz/",
+          "definition_zh": "是 evaluations 的业内简称，指用来衡量模型能力的评测任务或测试。",
+          "example_zh": "Vercel 团队把内部解决过的棘手 Next.js 问题做成更难的评测，用来比较编码模型。"
+        },
+        {
+          "phrase": "edge cases",
+          "ipa": "",
+          "definition_zh": "指偏离常见使用路径、容易被测试遗漏的边界情况。",
+          "example_zh": "他们选取的题目包括曾经引发产品缺陷的边界情况，检验模型能否处理这些细节。"
+        },
+        {
+          "phrase": "eval engineering",
+          "ipa": "",
+          "definition_zh": "指系统地设计评测任务和判定标准，以衡量并改进模型表现的工程工作。",
+          "example_zh": "他用这个词描述团队工作重心的变化，如今团队会把真实难题变成评测，借此改善编码智能体的表现。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2131026567585521758",
+          "text": "We’ll look back on our pre-AI software engineering and think: “we accomplished all of that by hand!?”",
+          "url": "https://x.com/rauchg/status/2131026567585521758",
+          "likes": 1668,
+          "summary_en": null
+        },
+        {
+          "id": "2131082259918938388",
+          "text": "We made much harder, stealth @nextjs evals with @harborframework (which powers terminal-bench).\n\nWe based them on the hardest internal problems we've solved in @vercel codebases, like subtle edge cases that led to product defects.\n\nThe data confirms the vibes. Fable is the smartest model in the world by IQ. Neon is the best price-performance, most effective model you can get today.\n\nBut models have a long way to go still. Our job has shifted from \"DX engineering\" to \"eval engineering,\" to get the agents to perform the best they can.",
+          "url": "https://x.com/rauchg/status/2131082259918938388",
+          "likes": 178,
+          "summary_en": "On harder Next.js evaluations drawn from real Vercel defects, Fable scored highest and Neon offered the best performance for the price. The gaps that remain are shifting Vercel’s engineering focus toward designing evaluations that help coding agents improve."
+        }
+      ]
+    },
+    {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "kind": "opinion",
+      "headline_zh": "企业跟不上 AI 迭代，为落地服务创造机会",
+      "headline_en": "The pace of AI change creates demand for enterprise implementation help",
+      "points": [
+        {
+          "zh": "levie 认为，新模型、代理工具和安全做法更新太快，企业既要跟进技术，也要重塑流程；能把前沿能力接入实际业务的团队因此有机会。",
+          "en": "levie argues that frequent changes in models, agent tools, and security practices make enterprise adoption difficult, creating opportunities for teams that connect new capabilities to real workflows.",
+          "tweet_id": "2130921538115469704",
+          "url": "https://x.com/levie/status/2130921538115469704"
+        }
+      ],
+      "summary_en": "The pace of AI change creates demand for enterprise implementation help",
+      "summary_zh": "企业跟不上 AI 迭代，为落地服务创造机会",
+      "slang": [
+        {
+          "term": "FDE",
+          "definition_en": "Forward-deployed engineer: an engineer who works closely with a customer to implement a product.",
+          "definition_zh": "前线部署工程师，深入客户现场推动产品落地。"
+        },
+        {
+          "term": "agent-native",
+          "definition_en": "Designed around AI agents as a core part of the workflow.",
+          "definition_zh": "从一开始就以 AI 代理为核心设计工作流程。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "arbitrage",
+          "ipa": "/ˈɑrbɪtrɑʒ/",
+          "definition_zh": "原指利用市场价差套利，这里借指利用能力或信息差创造商业价值的机会。",
+          "example_zh": "前沿 AI 的进步快过企业调整工作流程的速度，他认为能把新能力用到实际业务中的人可以从这个落差中获益。"
+        },
+        {
+          "phrase": "harness",
+          "ipa": "/ˈhɑrnəs/",
+          "definition_zh": "指为智能体提供工具、上下文和执行控制的软件框架。",
+          "example_zh": "Levie 说连这层框架的最佳实践都在频繁变化，企业实施 AI 时需要持续跟进。"
+        },
+        {
+          "phrase": "orchestrate agents",
+          "ipa": "",
+          "definition_zh": "指编排多个智能体的分工、执行顺序和协作方式。",
+          "example_zh": "他把智能体协作方式不断翻新列为一个例子，说明企业即使选好了模型，也还要跟进执行方式的变化。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2130921538115469704",
+          "text": "Whatever you want to call these roles, keeping up with the pace of change in AI is insanely hard which is why there’s substantial arbitrage in being able to bridge the frontier of AI with the the real work inside companies.\n\nImplementing AI in enterprises is often hard enough due to the technical and process change required, but the pace of change multiplies the complexity. Almost weekly there’s a new harness best practice, a new model, a new category of capability that’s been unlocked, a new security paradigm, an entirely new way to orchestrate agents, and so on. Some of the advancements build on prior ideas, other times new systems obliterate the old ones. Keeping track is which alone is insanely hard.\n\nThis is why there’s a ton of opportunity in the diffusion of AI. Every enterprise on the planet is going to struggle with keeping up, not just with the tech, but also evolving their processes to modernize in a way to use the tech. \n\nSo many opportunities in very vertical and segment across:\n\n1. AI and FDE roles inside companies to help them transform \n\n2. Deployment cos that help bring the best practices into companies \n\n3. Applied AI companies that deliver end-to-end solutions vs. horizontal building blocks \n\n4. Services firms that are agent-native that just deliver the full outcome to the customer so they don’t even worry about it",
+          "url": "https://x.com/levie/status/2130921538115469704",
+          "likes": 531,
+          "summary_en": "AI capabilities change faster than enterprises can adapt their workflows, creating an opportunity for people and companies that can put new capabilities to work. That includes in-house AI engineers, deployment specialists, industry-specific AI products and service firms that use agents to deliver the finished work."
+        }
+      ]
+    },
+    {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "kind": "opinion",
+      "headline_zh": "语音直连语音将推动多模态 AI 执行实际任务",
+      "headline_en": "Speech-to-speech could help multimodal AI do real work",
+      "points": [
+        {
+          "zh": "garrytan 认为，语音直接输入和输出对能处理文字、图像及声音的多模态模型执行实际任务很关键。",
+          "en": "garrytan argues direct speech input and output will matter for multimodal models doing practical work.",
+          "tweet_id": "2131100120309694571",
+          "url": "https://x.com/garrytan/status/2131100120309694571"
+        },
+        {
+          "zh": "他呼吁保留开放权重模型的合法地位，让模型参数能够公开提供。",
+          "en": "He calls for open-weight models to remain legal.",
+          "tweet_id": "2131265227027312837",
+          "url": "https://x.com/garrytan/status/2131265227027312837"
+        }
+      ],
+      "summary_en": "Speech-to-speech could help multimodal AI do real work",
+      "summary_zh": "语音直连语音将推动多模态 AI 执行实际任务",
+      "slang": [
+        {
+          "term": "open weights",
+          "definition_en": "Model parameters made available for others to download and use.",
+          "definition_zh": "允许他人下载和使用的公开模型参数。"
+        },
+        {
+          "term": "NIMBY",
+          "definition_en": "Opposition to a project being built nearby, even if it is supported in principle.",
+          "definition_zh": "原则上支持某项目，却反对它建在自己附近。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "Speech to speech",
+          "ipa": "",
+          "definition_zh": "指以语音作为输入、也以语音作为输出的交互方式。",
+          "example_zh": "Garry 看重的是用户能直接开口交代任务，并以语音接收模型的回应。"
+        },
+        {
+          "phrase": "multi-modal models",
+          "ipa": "",
+          "definition_zh": "指能够处理文本、图像、语音等多种信息形式的模型。",
+          "example_zh": "他认为，语音输入和语音输出对这类模型承担实际工作尤其重要。"
+        },
+        {
+          "phrase": "open weight models",
+          "ipa": "",
+          "definition_zh": "指公开训练所得权重、供他人获取和使用的模型。",
+          "example_zh": "Garry 呼吁让开放权重的模型继续保持合法，强调的是公众获取模型参数的权利。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2131100120309694571",
+          "text": "Speech to speech is a huge deal for multi-modal models doing real work https://t.co/kN0wN0ZXy1",
+          "url": "https://x.com/garrytan/status/2131100120309694571",
+          "likes": 372,
+          "summary_en": null
+        },
+        {
+          "id": "2131265227027312837",
+          "text": "Keep open weight models legal https://t.co/Rw7c40ApJx",
+          "url": "https://x.com/garrytan/status/2131265227027312837",
+          "likes": 225,
+          "summary_en": null
+        },
+        {
+          "id": "2131197890781679832",
+          "text": "NIMBYs gonna NIMBY https://t.co/O3ELpty0PW",
+          "url": "https://x.com/garrytan/status/2131197890781679832",
+          "likes": 39,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Matt Turck",
+      "handle": "mattturck",
+      "kind": "opinion",
+      "headline_zh": "数据基础设施厂商正不断进入彼此市场",
+      "headline_en": "Data infrastructure vendors are moving into one another's markets",
+      "points": [
+        {
+          "zh": "mattturck 指出，Datadog、ClickHouse、Databricks、Snowflake 和 Microsoft 的产品边界越来越重叠，竞争与合作关系交织。",
+          "en": "mattturck notes growing overlap among Datadog, ClickHouse, Databricks, Snowflake, and Microsoft, with firms competing and partnering at once.",
+          "tweet_id": "2131170165882773775",
+          "url": "https://x.com/mattturck/status/2131170165882773775"
+        },
+        {
+          "zh": "他与 Factory CEO 讨论 AI 代理持续改写软件的前景，以及代码审查、安全和长期运行任务面临的挑战。",
+          "en": "His conversation with Factory's CEO explores continuously rewritten software and the challenges of code review, security, and long-running agents.",
+          "tweet_id": "2131126601186189373",
+          "url": "https://x.com/mattturck/status/2131126601186189373"
+        }
+      ],
+      "summary_en": "Data infrastructure vendors are moving into one another's markets",
+      "summary_zh": "数据基础设施厂商正不断进入彼此市场",
+      "slang": [
+        {
+          "term": "context rot",
+          "definition_en": "A decline in an agent's effectiveness as a long task fills its working context.",
+          "definition_zh": "长任务中工作上下文不断累积，导致 AI 代理表现下降。"
+        },
+        {
+          "term": "model-agnostic",
+          "definition_en": "Designed to work with models from different providers.",
+          "definition_zh": "设计上可适配不同提供商的模型。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "turf",
+          "ipa": "/tɝf/",
+          "definition_zh": "在商业竞争中比喻一家公司原本占据或擅长的业务地盘。",
+          "example_zh": "Datadog 开始做数据库，进了 ClickHouse 的地盘，而 ClickHouse 也早已在向 Datadog 的业务领域扩张。"
+        },
+        {
+          "phrase": "data infra",
+          "ipa": "",
+          "definition_zh": "是 data infrastructure 的行业简称，指支撑数据存储、处理等工作的基础设施。",
+          "example_zh": "Matt 列完几家厂商交错的竞争与合作关系后，打趣地让大家关注他，继续听他「讲清楚」数据基础设施行业。"
+        },
+        {
+          "phrase": "needle-in-a-haystack work",
+          "ipa": "",
+          "definition_zh": "指需要从海量无关信息中找出一条关键线索的工作。",
+          "example_zh": "在访谈提纲中，他用这个说法概括一段讨论，主题是智能体为什么擅长做这种大海捞针式的排查。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2131170165882773775",
+          "text": "So Datadog built a database on ClickHouse's turf; ClickHouse had been building into Datadog's turf; everyone overlaps with Databricks, which overlaps with Snowflake &amp; ClickHouse, and Microsoft competes &amp; partners with all of them\n\nFollow for more helpful data infra clarification https://t.co/ky3Sz145kU",
+          "url": "https://x.com/mattturck/status/2131170165882773775",
+          "likes": 275,
+          "summary_en": null
+        },
+        {
+          "id": "2131126601186189373",
+          "text": "\"Every piece of software will need to be continuously rewritten\": my conversation with @matanSF, CEO of @factory \n\n0:58 AI vs. encryption: worry, but don't panic\n3:53 \"Haul ass\": how urgent is the migration?\n5:22 Factory shipped an open-source fix in 24 hours\n7:03 Why agents crush needle-in-a-haystack work\n10:16 Why engineers will become security engineers\n10:58 Are AI models too powerful to release fast?\n13:18 Why all software will be rewritten, nonstop\n15:30 Software factories: you already have one\n18:58 Why bragging about 50 agents misses the point\n22:17 The IDE isn't dead, but it's not the future\n29:09 Where enterprises start: cyber comes first\n32:15 More code, same output: the review bottleneck\n33:45 Why coding was never the hard part of software\n37:41 Agents that run for weeks: Missions, Workstreams\n40:48 Beating context rot in long-running agents\n42:46 Should agents approve other agents' code?\n44:11 Why model-agnostic harnesses perform better\n46:19 MCP tools or a sandbox? Give agents a computer\n47:29 Will the model labs swallow the harness?\n49:05 Do enterprises actually use open models? \n51:00 Open vs. closed: how enterprises really choose\n55:39 In parts of Factory, 70% of code is AI-written\n56:42 A foot in both worlds: frontier and enterprise\n58:41 Think 2x, not 10%: who wins with agents\n1:00:58 \"Live every moment to the point of tears\"",
+          "url": "https://x.com/mattturck/status/2131126601186189373",
+          "likes": 74,
+          "summary_en": "Factory’s CEO predicts that AI agents will make software rewrites continuous. As agents generate more code, review can limit how much actually ships, and security becomes a larger part of every engineer’s job."
+        },
+        {
+          "id": "2131126602989760644",
+          "text": "This conversation with the excellent @matanSF on AI vs encryption, software factories and self-writing code is also available on Spotify, Apple Podcasts and here on YouTube:\n\nhttps://t.co/45YbXNnKpW",
+          "url": "https://x.com/mattturck/status/2131126602989760644",
+          "likes": 2,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "kind": "chatter",
+      "headline_zh": "nikunj 乘机返回艾哈迈达巴德，用 Starlink 发帖",
+      "headline_en": "nikunj posts via Starlink while flying home to Ahmedabad",
+      "points": [
+        {
+          "zh": "nikunj 久别后返回家乡艾哈迈达巴德，并通过飞机上的 Starlink 卫星网络发帖。",
+          "en": "nikunj is flying home to Ahmedabad after a long absence and posted using Starlink on the plane.",
+          "tweet_id": "2131236854351704359",
+          "url": "https://x.com/nikunj/status/2131236854351704359"
+        }
+      ],
+      "summary_en": "nikunj posts via Starlink while flying home to Ahmedabad",
+      "summary_zh": "nikunj 乘机返回艾哈迈达巴德，用 Starlink 发帖",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "after what seems like an eon",
+          "ipa": "",
+          "definition_zh": "是一种夸张说法，表示主观上感觉已经过了极其漫长的一段时间。",
+          "example_zh": "Nikunj 用它表达终于要回艾哈迈达巴德的兴奋，强调自己感觉离家很久了。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2131236854351704359",
+          "text": "Excited to head home (Ahmedabad) after what seems like an eon. \n\n(Sent in the ✈️ courtesy @Starlink) https://t.co/WdvJeGRqHe",
+          "url": "https://x.com/nikunj/status/2131236854351704359",
+          "likes": 167,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Peter Steinberger",
+      "handle": "steipete",
+      "kind": "opinion",
+      "headline_zh": "steipete 批评高下载量软件忽视安全报告",
+      "headline_en": "steipete criticizes a heavily downloaded product for ignoring security reports",
+      "points": [
+        {
+          "zh": "steipete 批评一款每月下载量达 2.38 亿次的软件持续发布版本，却忽视安全报告。",
+          "en": "steipete criticizes a product with 238 million monthly downloads for continuing to release updates while ignoring security reports.",
+          "tweet_id": "2131220746634695036",
+          "url": "https://x.com/steipete/status/2131220746634695036"
+        }
+      ],
+      "summary_en": "steipete criticizes a heavily downloaded product for ignoring security reports",
+      "summary_zh": "steipete 批评高下载量软件忽视安全报告",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "Pushing releases",
+          "ipa": "",
+          "definition_zh": "在软件开发里，指把新版本发布出去，交付给用户。",
+          "example_zh": "他批评一个每月下载量达 2.38 亿的软件项目仍在发新版，却一直忽视收到的安全报告。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2131220746634695036",
+          "text": "Pushing releases while ignoring security reports is pretty wild. \n238 million downloads per month. https://t.co/qLikiy4HvO",
+          "url": "https://x.com/steipete/status/2131220746634695036",
+          "likes": 114,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "kind": "opinion",
+      "headline_zh": "danshipper 认为每家公司都需要追踪前沿 AI 的团队",
+      "headline_en": "danshipper says every company needs a frontier AI team",
+      "points": [
+        {
+          "zh": "danshipper 主张，每家公司都需要一个跟进和应用前沿 AI 能力的团队。",
+          "en": "danshipper argues every company needs a team focused on emerging AI capabilities.",
+          "tweet_id": "2131080867108069781",
+          "url": "https://x.com/danshipper/status/2131080867108069781"
+        }
+      ],
+      "summary_en": "danshipper says every company needs a frontier AI team",
+      "summary_zh": "danshipper 认为每家公司都需要追踪前沿 AI 的团队",
+      "slang": [
+        {
+          "term": "frontier team",
+          "definition_en": "A team that tracks and applies the latest AI capabilities.",
+          "definition_zh": "追踪并应用最新 AI 能力的团队。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "frontier team",
+          "ipa": "",
+          "definition_zh": "在这里指专门探索前沿 AI 能力及其应用的团队。",
+          "example_zh": "Dan 主张每家公司都需要有人专门探索最新 AI 能做什么，并把这群人称为 frontier team。"
+        },
+        {
+          "phrase": "killing it",
+          "ipa": "",
+          "definition_zh": "是称赞某人表现非常出色的口语说法。",
+          "example_zh": "Dan 提到自己的公司是早期投资者，随后用这句话为 Nicole 的表现喝彩。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2131059703350210770",
+          "text": "proud that @every is a small early investor \n\nNicole is killing it!! https://t.co/ESSM5AgYqc",
+          "url": "https://x.com/danshipper/status/2131059703350210770",
+          "likes": 65,
+          "summary_en": null
+        },
+        {
+          "id": "2131080867108069781",
+          "text": "every company needs a frontier team 🎯 https://t.co/aLkyUqDC5N",
+          "url": "https://x.com/danshipper/status/2131080867108069781",
+          "likes": 21,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Claude",
+      "handle": "claudeai",
+      "kind": "launch",
+      "headline_zh": "Claude Duet 扩展至四个平台，减少日常任务确认次数",
+      "headline_en": "Claude Duet reaches four platforms and asks less often before routine tasks",
+      "points": [
+        {
+          "zh": "Claude Duet（跨 Claude 协调工作的助手）现已登陆 iOS、Android、Mac 和网页；企业套餐可申请私测。",
+          "en": "Claude Duet, an app for coordinating work across Claude, is available on iOS, Android, Mac, and web. Enterprise customers can request private beta access.",
+          "tweet_id": "2131090980371575010",
+          "url": "https://x.com/claudeai/status/2131090980371575010"
+        },
+        {
+          "zh": "Duet 开始处理邮件、日历和文档任务前的询问次数减少约三分之一；用户还能一次性设定可直接执行的步骤，付款和删除等高风险操作仍需批准。",
+          "en": "Duet asks about a third less often before email, calendar, and document work. Users can preauthorize steps, while payments and deletions still require approval.",
+          "tweet_id": "2131090975585914994",
+          "url": "https://x.com/claudeai/status/2131090975585914994"
+        },
+        {
+          "zh": "用户可从 Duet 启动 Project 或 Claude Code 编程会话，并选择它能读取和操作的内容。",
+          "en": "Users can start a Project or Claude Code session from Duet and control what it may read and act on.",
+          "tweet_id": "2131090978971033981",
+          "url": "https://x.com/claudeai/status/2131090978971033981"
+        }
+      ],
+      "summary_en": "Claude Duet reaches four platforms and asks less often before routine tasks",
+      "summary_zh": "Claude Duet 扩展至四个平台，减少日常任务确认次数",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "private beta access",
+          "ipa": "",
+          "definition_zh": "指在产品面向更广泛用户开放前，获准参加限定范围测试的资格。",
+          "example_zh": "Claude 宣布企业套餐客户可以联系销售团队，申请参加 Duet 的非公开测试。"
+        },
+        {
+          "phrase": "about a third less often",
+          "ipa": "",
+          "definition_zh": "表示某件事的发生频率比原先下降了大约三分之一。",
+          "example_zh": "如果过去处理同等工作量的邮件、日历和文档任务前要询问约三十次，按这个降幅，现在大约会问二十次。"
+        },
+        {
+          "phrase": "act on",
+          "ipa": "",
+          "definition_zh": "在智能体权限语境里，指对指定对象采取实际操作。",
+          "example_zh": "从 Duet 启动项目或 Claude Code 会话时，用户可以指定它能读取哪些内容，以及能对哪些内容执行操作。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2131090980371575010",
+          "text": "Claude Duet is on iOS, Android, Mac, and web. Enterprise plans can request private beta access through our sales team, and we're working to bring it to the EEA, the UK, and Switzerland next.\n\nGet the app: https://t.co/kNwzHHeqCg\nRead more: https://t.co/Y2v5T3fI9o",
+          "url": "https://x.com/claudeai/status/2131090980371575010",
+          "likes": 870,
+          "summary_en": null
+        },
+        {
+          "id": "2131090975585914994",
+          "text": "Claude Duet now asks about a third less often before starting email, calendar, and document-related work. You can also tell it once which steps it can take without asking.\n\nIt's still designed to ask for your approval before higher-risk actions like payments and deletions. https://t.co/SCvqsFdNpy",
+          "url": "https://x.com/claudeai/status/2131090975585914994",
+          "likes": 894,
+          "summary_en": null
+        },
+        {
+          "id": "2131090978971033981",
+          "text": "Many early users enjoy having a separate app that's built for coordinating their work across Claude.\n\nYou can start a project or Claude Code session from Claude Duet, and choose what it can read and act on.",
+          "url": "https://x.com/claudeai/status/2131090978971033981",
+          "likes": 604,
+          "summary_en": null
+        }
+      ]
+    }
+  ],
+  "podcasts": [
+    {
+      "name": "Latent Space",
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+      "url": "https://www.youtube.com/watch?v=BSh9_j5MtOA",
+      "summary_en": "Lovable began with the ambition to build software that could create all other software. Its founder says that vision has not quite worked out as imagined.",
+      "summary_zh": "Lovable 最初想打造能生成其他所有软件的产品；创始人坦言，这一愿景尚未按设想实现。"
+    }
+  ],
+  "blogs": [],
+  "vocab": [
+    {
+      "word": "satellite",
+      "ipa": "/ˈsætəlaɪt/",
+      "pos": "noun",
+      "definition_en": "An event held in a different location and linked to a main conference.",
+      "definition_zh": "卫星会场或配套活动，与主会议有关联，在其他地点举办。",
+      "synonyms": [
+        "satellite event",
+        "satellite meeting"
+      ],
+      "example_en": "Our lab offered to host a satellite so local researchers could take part without flying to the main conference.",
+      "example_zh": "我们实验室提出承办卫星会场，让本地研究人员不用坐飞机赶赴主会场也能参会。"
+    },
+    {
+      "word": "put forward",
+      "ipa": "/pʊt ˈfɔrwɚd/",
+      "pos": "phrasal verb",
+      "definition_en": "To suggest a person, group, or idea for others to consider.",
+      "definition_zh": "提名某人或某个团队，或提出想法，供他人考虑。",
+      "synonyms": [
+        "propose",
+        "nominate"
+      ],
+      "example_en": "I'd like to put our team forward to host next year's conference.",
+      "example_zh": "我想推荐我们团队承办明年的大会。"
+    },
+    {
+      "word": "talk through",
+      "ipa": "/tɔk ˈθruː/",
+      "pos": "phrasal verb",
+      "definition_en": "To go over something aloud, one detail or step at a time.",
+      "definition_zh": "开口逐项梳理一件事，或一步步向别人讲解。",
+      "synonyms": [
+        "go over",
+        "walk through"
+      ],
+      "example_en": "On my walk, I talked through each task with the assistant and decided which one to tackle first.",
+      "example_zh": "散步时，我和助手逐项梳理了待办事项，决定先着手做哪一件。"
+    },
+    {
+      "word": "land",
+      "ipa": "/lænd/",
+      "pos": "verb",
+      "definition_en": "In software development, to get a code change accepted into the target branch of a project.",
+      "definition_zh": "在软件开发中，指让代码改动合入项目的目标分支。",
+      "synonyms": [
+        "merge",
+        "integrate"
+      ],
+      "example_en": "We landed the fix this morning, and users will get it in the next release.",
+      "example_zh": "我们今天上午合入了修复代码，用户将在下一个版本中收到这项更新。"
+    },
+    {
+      "word": "akin",
+      "ipa": "/əˈkɪn/",
+      "pos": "adj",
+      "definition_en": "Similar in nature or character to something else. Usually used in the phrase “akin to.”",
+      "definition_zh": "在性质或特点上相似，通常与 to 连用，意为「类似于」。",
+      "synonyms": [
+        "similar",
+        "comparable"
+      ],
+      "example_en": "Using the voice assistant felt akin to thinking out loud with a colleague.",
+      "example_zh": "用这个语音助手，感觉就像跟同事一起边想边说。"
+    },
+    {
+      "word": "onboarding",
+      "ipa": "/ˈɑnˌbɔrdɪŋ/",
+      "pos": "noun",
+      "definition_en": "The process of helping a new user get set up and learn how to use a product.",
+      "definition_zh": "新用户引导，帮助用户完成初始设置并学会使用产品的过程。",
+      "synonyms": [
+        "user orientation",
+        "getting-started process"
+      ],
+      "example_en": "During onboarding, the app showed me how to organize my inbox using one of my own emails.",
+      "example_zh": "在新手引导环节，这款应用用我的一封邮件示范了如何整理收件箱。"
+    },
+    {
+      "word": "thoughtful",
+      "ipa": "/ˈθɔtfəl/",
+      "pos": "adj",
+      "definition_en": "Showing care and attention to what someone might need.",
+      "definition_zh": "体贴的，考虑周到的。形容产品设计时，指设计者细心考虑了用户的需求。",
+      "synonyms": [
+        "considerate",
+        "well-considered"
+      ],
+      "example_en": "Letting me try the app before asking for access to my contacts was a thoughtful touch.",
+      "example_zh": "这款应用先让我试用，再询问能否读取通讯录，这个细节很贴心。"
+    }
+  ],
+  "quote": {
+    "text_en": "Build something that gives people the freedom to focus on what only they can do.",
+    "text_zh": "做出一种工具，让人们能把心思放在只有自己才能做的事上。",
+    "author": "Original quote for this digest"
+  },
+  "slang_glossary": [
+    {
+      "term": "gotta",
+      "definition_en": "An informal spelling of “got to.” In “who do I gotta ask?” it means “who do I have to ask?”",
+      "definition_zh": "「got to」的口语拼写。原句是在问「我得找谁问这事？」。"
+    },
+    {
+      "term": "NeurIPS",
+      "definition_en": "Short name for the Conference on Neural Information Processing Systems, a machine learning research conference.",
+      "definition_zh": "神经信息处理系统大会的简称，是机器学习领域的学术会议。"
+    },
+    {
+      "term": "satellite",
+      "definition_en": "Conference shorthand for a linked event held away from the main venue.",
+      "definition_zh": "会议用语，指在主会场以外举办的关联活动或卫星会场。"
+    },
+    {
+      "term": "SF",
+      "definition_en": "A common abbreviation for San Francisco.",
+      "definition_zh": "旧金山的常见简称。"
+    },
+    {
+      "term": "on the go",
+      "definition_en": "While moving around or away from your usual place.",
+      "definition_zh": "在路上、外出时。"
+    },
+    {
+      "term": "out",
+      "definition_en": "In a product announcement such as “Glasses are out!”, released and available.",
+      "definition_zh": "在产品发布语境中表示「已经推出」或「已经开卖」。"
+    },
+    {
+      "term": "PR",
+      "definition_en": "Short for pull request, a proposal to review and merge code changes into a target branch.",
+      "definition_zh": "「pull request」的简称，即请求审查代码改动并将其合入目标分支。"
+    },
+    {
+      "term": "land code",
+      "definition_en": "To integrate a change into the project's target branch. Developers also say that a fix “landed.”",
+      "definition_zh": "把代码改动合入项目的目标分支。说某项修复「landed」，就是指它已经合入。"
+    },
+    {
+      "term": "thread",
+      "definition_en": "A connected sequence of messages or replies in one conversation.",
+      "definition_zh": "围绕同一对话串联起来的一组消息或回复。"
+    },
+    {
+      "term": "session",
+      "definition_en": "One run of a tool, such as a coding assistant, with its own ongoing work and context.",
+      "definition_zh": "工具的一次会话或运行过程，可包含当前任务及其上下文。"
+    },
+    {
+      "term": "research preview",
+      "definition_en": "An early release that lets people try a feature while its developers are still evaluating it.",
+      "definition_zh": "研究预览版，开发团队仍在评估功能时先开放给用户试用的版本。"
+    },
+    {
+      "term": "waitlist",
+      "definition_en": "A sign-up list for people waiting to gain access to a product or feature.",
+      "definition_zh": "产品或功能的候补名单，登记后等待获得使用资格。"
+    },
+    {
+      "term": "let's just say",
+      "definition_en": "A conversational way to hint at something while leaving some details unsaid.",
+      "definition_zh": "口语表达，相当于「这么说吧」，常用来暗示某件事，同时保留部分细节。"
+    },
+    {
+      "term": "they're cooking",
+      "definition_en": "Slang suggesting that a person or team is working on something promising, often before the details are public.",
+      "definition_zh": "俚语，指某人或团队正在酝酿值得期待的东西，类似「他们在憋大招」。"
+    },
+    {
+      "term": "harness",
+      "definition_en": "In agent development, the surrounding software that gives a model tools and manages how it carries out tasks.",
+      "definition_zh": "在智能体开发中，指给模型接入工具、管理任务执行过程的外围软件。"
+    },
+    {
+      "term": "trash",
+      "definition_en": "A blunt, informal way to call something very bad.",
+      "definition_zh": "语气很重的口语贬义词，用来评价某样东西「烂透了」。"
+    },
+    {
+      "term": "AI slop",
+      "definition_en": "A dismissive term for low-quality, often mass-produced AI-generated content.",
+      "definition_zh": "贬义说法，指质量低劣、往往批量生成的 AI 内容。"
+    },
+    {
+      "term": "bot",
+      "definition_en": "A program or automated account that performs tasks, such as replying to posts or blocking accounts.",
+      "definition_zh": "自动执行任务的程序或账号，例如自动回帖或屏蔽账号。"
+    },
+    {
+      "term": "reply douches",
+      "definition_en": "A vulgar, insulting phrase for people who post obnoxious replies.",
+      "definition_zh": "粗鲁的骂人说法，指那些在评论区发讨厌回复的人。"
+    },
+    {
+      "term": "agent",
+      "definition_en": "In AI, a software system that uses a model to choose and carry out steps toward a goal, often through tools.",
+      "definition_zh": "AI 智能体，利用模型决定并执行任务步骤的软件系统，通常可以调用工具。"
+    },
+    {
+      "term": "onboarding",
+      "definition_en": "In product design, the steps that help someone start using a product successfully.",
+      "definition_zh": "产品设计中的「新用户引导」，指帮助用户顺利上手的一系列步骤。"
+    },
+    {
+      "term": "paid promo",
+      "definition_en": "Informal shorthand for a paid promotion, where someone receives compensation to publicize a product.",
+      "definition_zh": "「付费推广」的口语简称，指收取报酬后为产品做宣传。"
+    },
+    {
+      "term": "product manager",
+      "definition_en": "A person who identifies user needs and helps a team decide what to build and which work to prioritize.",
+      "definition_zh": "产品经理，负责理解用户需求，并帮助团队决定开发什么以及先做什么。"
+    },
+    {
+      "term": "larping",
+      "definition_en": "Originally live-action role-playing. Online, it often means pretending to have an identity or expertise one lacks.",
+      "definition_zh": "原指真人实景角色扮演。在网络语境中常用来讽刺某人装内行或假扮某种身份。"
+    },
+    {
+      "term": "model weights",
+      "definition_en": "Numerical parameters learned during training that shape how a model responds to input.",
+      "definition_zh": "模型权重，指模型在训练中学到的数值参数，会影响模型如何响应输入。"
+    },
+    {
+      "term": "base model",
+      "definition_en": "A pretrained model that serves as a starting point for further training, such as instruction tuning.",
+      "definition_zh": "基座模型，指完成预训练、可作为指令微调等后续训练起点的模型。"
+    },
+    {
+      "term": "evals",
+      "definition_en": "Shorthand for evaluations, the tests or assessments used to measure a model or system's performance.",
+      "definition_zh": "「evaluations」的简称，指用来衡量模型或系统表现的测试或评估。"
+    },
+    {
+      "term": "DX",
+      "definition_en": "Short for developer experience, meaning what it is like for developers to work with a tool, platform, or codebase.",
+      "definition_zh": "「developer experience」的简称，即开发者使用工具、平台或代码库时的体验。"
+    },
+    {
+      "term": "FDE",
+      "definition_en": "Short for forward-deployed engineer, an engineer who works closely with customers to adapt and deploy a product in their environment.",
+      "definition_zh": "「forward-deployed engineer」的简称，即深入客户业务环境、协助适配和部署产品的工程师。"
+    },
+    {
+      "term": "agent-native",
+      "definition_en": "Designed from the outset for AI agents to use or to perform a central part of the workflow.",
+      "definition_zh": "从设计之初就考虑让 AI 智能体使用，或让智能体承担核心工作流程。"
+    },
+    {
+      "term": "open weights",
+      "definition_en": "Model parameters made publicly available to download. The license determines how people may use or redistribute them.",
+      "definition_zh": "公开提供下载的模型权重，具体使用和再分发条件由许可证规定。"
+    },
+    {
+      "term": "NIMBY",
+      "definition_en": "Short for “not in my backyard,” describing opposition to a development near one's own home, often despite accepting it elsewhere.",
+      "definition_zh": "源自「别建在我家后院」，指有人可以接受某项设施建在别处，却反对它落在自己住处附近，即「邻避」。"
+    },
+    {
+      "term": "context rot",
+      "definition_en": "An informal term for declining model performance as its input context grows longer or fills with distracting information.",
+      "definition_zh": "非正式 AI 术语，指随着上下文变长或干扰信息增多，模型利用相关信息、完成任务的表现变差。"
+    },
+    {
+      "term": "model-agnostic",
+      "definition_en": "Designed to work with multiple models without depending on a particular one.",
+      "definition_zh": "不依赖某个特定模型，可以配合多种模型使用。"
+    },
+    {
+      "term": "frontier team",
+      "definition_en": "In AI, a team working on models or capabilities near the leading edge of the field.",
+      "definition_zh": "在 AI 领域，指研发前沿模型或探索顶尖技术能力的团队。"
+    }
+  ],
+  "stats": {
+    "builders": 16,
+    "podcasts": 1,
+    "blogs": 0,
+    "totalTweets": 34,
+    "feedGeneratedAt": "2026-12-11T06:35:26.175Z"
+  }
+}
