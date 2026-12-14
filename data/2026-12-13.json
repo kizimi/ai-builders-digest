@@ -1,0 +1,1057 @@
+{
+  "date": "2026-12-13",
+  "builders": [
+    {
+      "name": "Swyx",
+      "handle": "swyx",
+      "kind": "opinion",
+      "headline_zh": "swyx 推荐搜索类应用采用 Bramus 的组件",
+      "headline_en": "swyx recommends Bramus's component for apps with search",
+      "points": [
+        {
+          "zh": "他建议所有带搜索功能的应用都加入 Bramus 的组件。",
+          "en": "He recommends adding Bramus's component to any app with search.",
+          "tweet_id": "2131660072971342019",
+          "url": "https://x.com/swyx/status/2131660072971342019"
+        }
+      ],
+      "summary_en": "swyx recommends Bramus's component for apps with search",
+      "summary_zh": "swyx 推荐搜索类应用采用 Bramus 的组件",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "drop in",
+          "ipa": "",
+          "definition_zh": "在软件开发中指直接接入现成的组件，通常无需大量修改。",
+          "example_zh": "swyx 建议所有带搜索功能的应用都直接接入 Bramus 的组件，暗示集成起来很方便。"
+        },
+        {
+          "phrase": "component",
+          "ipa": "/kəmˈpoʊnənt/",
+          "definition_zh": "软件中封装特定功能、可以独立复用的组件。",
+          "example_zh": "这里指 Bramus 开发的、可供其他应用集成的搜索相关组件。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2131660072971342019",
+          "text": "anyone building any app with search at all should drop in @bramus' https://t.co/qfRQGcTRR9 component immediately. https://t.co/GydmDkcnJM https://t.co/tMRcgN5o4z",
+          "url": "https://x.com/swyx/status/2131660072971342019",
+          "likes": 529,
+          "summary_en": null
+        },
+        {
+          "id": "2131898680370516135",
+          "text": "https://t.co/qiIIhiYB06 https://t.co/p1xkuslcm7",
+          "url": "https://x.com/swyx/status/2131898680370516135",
+          "likes": 4,
+          "summary_en": null
+        },
+        {
+          "id": "2131853860335694292",
+          "text": "@bramus try here https://t.co/RkerFc9lFW https://t.co/A4VCpvwfoX",
+          "url": "https://x.com/swyx/status/2131853860335694292",
+          "likes": 3,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Josh Woodward",
+      "handle": "joshwoodward",
+      "kind": "chatter",
+      "headline_zh": "应用首页的香蕉累计被点出 5 亿个",
+      "headline_en": "Users have spawned 500 million bananas on the home screen",
+      "points": [
+        {
+          "zh": "用户通过点击或轻触，在首页累计生成了 5 亿个香蕉；他邀请大家分享清理方法。",
+          "en": "Users have spawned 500 million bananas by clicking or tapping the home screen; he asks whether anyone has found how to clear them.",
+          "tweet_id": "2131796260906803644",
+          "url": "https://x.com/joshwoodward/status/2131796260906803644"
+        }
+      ],
+      "summary_en": "Users have spawned 500 million bananas on the home screen",
+      "summary_zh": "应用首页的香蕉累计被点出 5 亿个",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "spawned",
+          "ipa": "/spɔːnd/",
+          "definition_zh": "游戏和交互设计中指触发虚拟对象的生成或出现。",
+          "example_zh": "用户通过点击或触屏操作，已经在主屏幕上累计生成了五亿根虚拟香蕉。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2131796260906803644",
+          "text": "Fun fact: some eager clickers/tappers out there have spawned 500M bananas on the home screen as of yesterday! But not sure I've seen anyone post a video (yet) of how to clean them all up! Have you found it? https://t.co/4eGcC4UeHq",
+          "url": "https://x.com/joshwoodward/status/2131796260906803644",
+          "likes": 258,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "kind": "launch",
+      "headline_zh": "GPT-6.3 Astra 开放试用，另送出 500 个 Pro 100 月卡",
+      "headline_en": "GPT-6.3 Astra is available to try, with 500 Pro 100 monthly passes offered",
+      "points": [
+        {
+          "zh": "他表示可赠送 500 个 Pro 100 一个月试用码，让订阅层级不合适的用户体验 GPT-6.3 Astra。",
+          "en": "He offers 500 one-month Pro 100 trial codes so people on other subscription tiers can try GPT-6.3 Astra.",
+          "tweet_id": "2131982894872789205",
+          "url": "https://x.com/thsottiaux/status/2131982894872789205"
+        },
+        {
+          "zh": "他表示运行速度已回到目标范围。",
+          "en": "He says speeds are back within target.",
+          "tweet_id": "2131869234397696476",
+          "url": "https://x.com/thsottiaux/status/2131869234397696476"
+        },
+        {
+          "zh": "他让 Astra 从帖子中挑选 10 个不同类型的案例，剪成配乐视频，并避开游戏和动画案例。",
+          "en": "He asked Astra to select 10 varied examples from a thread and turn them into a music-backed video, excluding games and animation.",
+          "tweet_id": "2131944016975696273",
+          "url": "https://x.com/thsottiaux/status/2131944016975696273"
+        }
+      ],
+      "summary_en": "GPT-6.3 Astra is available to try, with 500 Pro 100 monthly passes offered",
+      "summary_zh": "GPT-6.3 Astra 开放试用，另送出 500 个 Pro 100 月卡",
+      "slang": [
+        {
+          "term": "FOMO",
+          "definition_en": "Fear of missing out.",
+          "definition_zh": "害怕错过新产品或机会的焦虑。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "FOMO",
+          "ipa": "/ˈfoʊmoʊ/",
+          "definition_zh": "Fear of Missing Out 的缩写，指害怕错过新鲜事物或机会的焦虑感。",
+          "example_zh": "他调侃那些因为订阅档位不合适、担心错过 Astra 新模型体验的用户，并提供免费试用机会。"
+        },
+        {
+          "phrase": "within target",
+          "ipa": "",
+          "definition_zh": "指实际表现处于预先设定的目标范围内。",
+          "example_zh": "他表示模型运行速度已经恢复到预期水平，大家可以放心使用了。"
+        },
+        {
+          "phrase": "Go wild",
+          "ipa": "",
+          "definition_zh": "口语中表示尽情尝试、放开手脚去做。",
+          "example_zh": "模型速度恢复后，他用这句话鼓励用户大胆测试各种玩法。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2131982894872789205",
+          "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
+          "url": "https://x.com/thsottiaux/status/2131982894872789205",
+          "likes": 6404,
+          "summary_en": null
+        },
+        {
+          "id": "2131869234397696476",
+          "text": "Speeds are back within target. Go wild. https://t.co/eP713RGAkg",
+          "url": "https://x.com/thsottiaux/status/2131869234397696476",
+          "likes": 5589,
+          "summary_en": null
+        },
+        {
+          "id": "2131944016975696273",
+          "text": "Asked Astra to pick 10 things from the thread and make an edit.\n\n\"Look through https://t.co/V4ec9oRSxo and find 10 impressive and diverse examples and make a video with music to post back on x. Visual, but don't make the underlying examples about games or animation, people have seen a lot of it and understand it's super good at it already.\"",
+          "url": "https://x.com/thsottiaux/status/2131944016975696273",
+          "likes": 1579,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "kind": "opinion",
+      "headline_zh": "GTA 6 的双主角与抢劫任务最出彩，反派塑造偏弱",
+      "headline_en": "GTA 6 shines in its dual leads and heists, but its villains feel thin",
+      "points": [
+        {
+          "zh": "通关 70 小时后，他认为 Jason 与 Lucia 的互动、银行抢劫的筹备和意外最精彩；反派戏份和第五章剧情则偏弱。",
+          "en": "After 70 hours, he praises Jason and Lucia's chemistry and the bank heists' planning and surprises, while finding the villains and chapter five weaker.",
+          "tweet_id": "2131891791440019772",
+          "url": "https://x.com/petergyang/status/2131891791440019772"
+        },
+        {
+          "zh": "他让 GPT-6.3 Astra 和 Gemini 4 Neon 各写一篇讽刺 AI 博主炒作新模型的文章，并做成竞猜视频。",
+          "en": "He had GPT-6.3 Astra and Gemini 4 Neon each write a satire of an AI influencer hyping a model launch, then made a guessing video.",
+          "tweet_id": "2131856665037418497",
+          "url": "https://x.com/petergyang/status/2131856665037418497"
+        }
+      ],
+      "summary_en": "GTA 6 shines in its dual leads and heists, but its villains feel thin",
+      "summary_zh": "GTA 6 的双主角与抢劫任务最出彩，反派塑造偏弱",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "banter",
+          "ipa": "/ˈbæntɚ/",
+          "definition_zh": "指熟人之间轻松、机智且带有调侃意味的对话。",
+          "example_zh": "他认为 Jason 和 Lucia 之间的互相打趣是游戏的灵魂，也是他喜欢让两人一起行动的原因。"
+        },
+        {
+          "phrase": "heist",
+          "ipa": "/haɪst/",
+          "definition_zh": "指经过精心策划、通常涉及高价值目标的大型盗抢行动。",
+          "example_zh": "他用这个词描述游戏中的银行劫案任务，尤其喜欢前期筹划和意外状况带来的刺激感。"
+        },
+        {
+          "phrase": "hyping up",
+          "ipa": "",
+          "definition_zh": "指通过大力宣传或夸张吹捧来制造期待和热度。",
+          "example_zh": "他让两个模型写讽刺文章，模仿 AI 网红在新模型发布时卖力造势的样子。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2131891791440019772",
+          "text": "My review of GTA 6 after beating the game in 70 hours:\n\n1. Jason and Lucia's banter is the heart of the game. I played them together whenever I could. I love how the characters are motivated to start a new life beyond crime and how that forces you to choose where to spend your money (e.g., on family savings or new cars and guns).\n\n2. Planning a bank heist is always thrilling. I loved how some prep helped you rob the bank vaults easier (e.g., stashing a car in a nearby garage for a quick change) but I also love how crazy things can get when a robbery goes wrong. For example, I escaped a 4-star wanted level as Lucia by fleeing into the swamp and then almost got eaten by an alligator. Had to wait with almost 0 health for Jason to come save me.\n\n3. The best moments are the final missions of each chapter. A tip is to ask AI for a spoiler-free list of chapters so you can save right before them and replay them. My favorites are the end of chapter 1 for how surprising it is and the end of chapter 3 for the skill it takes to pull off the heist perfectly. These missions are more thrilling than 99% of blockbuster movies.\n\n4. The story isn't perfect. The main villains could've had more presence throughout instead of barely getting any screen time. Chapter 5 also semi-jumps the shark with new characters I couldn't care less about and outlandish missions. But the ending was poignant and even surprising, maybe because I got the best ending 🙂 Lucia's voice actress, Manni, deserves all the flowers.\n\n5. The music from Justice is incredible. The original songs are straight bangers and play at the right moments. I love Go Easy by Dua Lipa,  it's my go-to workout song now :)\n\n6. I have no self-control with games, so I only jump in for masterpieces like Baldur's Gate 3, Cyberpunk 2077, and now GTA 6. This and Cyberpunk's Phantom Liberty are the best story-driven open world games I've played. I have no regrets spending 70 hours and plan to finish the rest of the side missions.\n\n7. It's clear that every corner of this game was handcrafted because someone cared about every NPC line, random event, and little detail. I don't think any AI is capable of generating anything close to this without human guidance. I'm looking forward to more masterpieces from game devs who care about craft AND can wield the best AI tools to make their dreams a reality VS one-shot slop.\n\ntl;dr It's the best open world love story ever made, go play it.",
+          "url": "https://x.com/petergyang/status/2131891791440019772",
+          "likes": 185,
+          "summary_en": "A 70-hour GTA 6 playthrough highlights Jason and Lucia’s chemistry, unpredictable heists, cinematic chapter finales, and Justice’s soundtrack. Despite underdeveloped villains and an uneven fifth chapter, the ending delivers an emotional payoff."
+        },
+        {
+          "id": "2131902599259681186",
+          "text": "Justice for Jacky https://t.co/aM3fboMNF2",
+          "url": "https://x.com/petergyang/status/2131902599259681186",
+          "likes": 162,
+          "summary_en": null
+        },
+        {
+          "id": "2131856665037418497",
+          "text": "I asked GPT-6.3 Astra and Gemini 4 Neon to generate a satirical essay of an AI influencer hyping up a new model launch.\n\nCan you guess which one is Neon and which one is Astra?\n\n📌 Watch my video to find out: https://t.co/GP7mmodBwX https://t.co/UKvR2NtBEJ https://t.co/hCOQOX0k2X",
+          "url": "https://x.com/petergyang/status/2131856665037418497",
+          "likes": 12,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Nan Yu",
+      "handle": "thenanyu",
+      "kind": "chatter",
+      "headline_zh": "thenanyu 简短回应并附上链接",
+      "headline_en": "thenanyu replies briefly with links",
+      "points": [],
+      "summary_en": "thenanyu replies briefly with links",
+      "summary_zh": "thenanyu 简短回应并附上链接",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "Gotchu",
+          "ipa": "/ˈɡɑːtʃuː/",
+          "definition_zh": "「Got you」的非正式连读写法，可表示「懂你」或「交给我」。",
+          "example_zh": "他用这个词简短回应对方并附上几个链接，语气接近「给你，安排上了」。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2131950127984291859",
+          "text": "Gotchu\n\nhttps://t.co/wHuMLommYf https://t.co/e3kmpDaisj https://t.co/H1tz5dU4me",
+          "url": "https://x.com/thenanyu/status/2131950127984291859",
+          "likes": 5,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Madhu Guru",
+      "handle": "realmadhuguru",
+      "kind": "chatter",
+      "headline_zh": "用 Lean 给幼儿的争论写形式化证明，依然说服不了她",
+      "headline_en": "Formal proofs in Lean fail to persuade a toddler",
+      "points": [
+        {
+          "zh": "他开玩笑说，把孩子一周来的说法写进 Lean（形式化证明工具）并给出可验证证明，仍然无法说服她。",
+          "en": "He jokes that formalizing a week's worth of his toddler's claims in Lean and presenting verifiable proofs still failed to persuade her.",
+          "tweet_id": "2131799173200855454",
+          "url": "https://x.com/realmadhuguru/status/2131799173200855454"
+        }
+      ],
+      "summary_en": "Formal proofs in Lean fail to persuade a toddler",
+      "summary_zh": "用 Lean 给幼儿的争论写形式化证明，依然说服不了她",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "Lean",
+          "ipa": "/liːn/",
+          "definition_zh": "一种用于形式化数学推理和机器验证证明的编程语言及定理证明助手。",
+          "example_zh": "他开玩笑说自己把幼儿过去一周的言论都写进 Lean，试图用严格的数学证明说服她。"
+        },
+        {
+          "phrase": "formalized",
+          "ipa": "/ˈfɔːrməlaɪzd/",
+          "definition_zh": "将自然语言中的陈述或推理转换为具有严格定义的形式化表达。",
+          "example_zh": "他把孩子日常争辩中的说法转换成 Lean 可以处理的逻辑命题，制造出学术严谨与育儿现实之间的反差。"
+        },
+        {
+          "phrase": "talk some sense into her",
+          "ipa": "",
+          "definition_zh": "通过劝说让她恢复理智或接受合理的看法。",
+          "example_zh": "连数学证明都说服不了孩子，他只好戏谑地请别人来给她讲讲道理。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2131799173200855454",
+          "text": "I got sick of my toddler's illogical arguments so I formalized all her statements from the last 1 week into Lean and presented her with mathematically verifiable proofs.\n\nholy shit she still doesn’t get it.\n\nsomeone talk some sense into her.",
+          "url": "https://x.com/realmadhuguru/status/2131799173200855454",
+          "likes": 31,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Thariq",
+      "handle": "trq212",
+      "kind": "opinion",
+      "headline_zh": "高质量短游戏有市场：玩 30 到 60 分钟愿付 5 美元",
+      "headline_en": "High-quality short games could earn $5 for 30 to 60 minutes of play",
+      "points": [
+        {
+          "zh": "他希望有更多高质量短游戏，表示愿为 30 分钟至 1 小时的体验付 5 美元。",
+          "en": "He wants more high-quality short games and says he would pay $5 for 30 to 60 minutes of play.",
+          "tweet_id": "2131839966821163019",
+          "url": "https://x.com/trq212/status/2131839966821163019"
+        }
+      ],
+      "summary_en": "High-quality short games could earn $5 for 30 to 60 minutes of play",
+      "summary_zh": "高质量短游戏有市场：玩 30 到 60 分钟愿付 5 美元",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "short form",
+          "ipa": "",
+          "definition_zh": "指内容篇幅较短、可以在较少时间内完成体验的形式。",
+          "example_zh": "他把常用于短视频等内容的概念延伸到游戏，希望用五美元购买一款半小时到一小时就能玩完的精品游戏。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2131839966821163019",
+          "text": "I would love more high quality “short form” games- like I’d play for 30 min to 1 hour and pay $5 https://t.co/hNnSmcjR1s",
+          "url": "https://x.com/trq212/status/2131839966821163019",
+          "likes": 1992,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "kind": "chatter",
+      "headline_zh": "rauchg 称赞一项云服务进展",
+      "headline_en": "rauchg praises a cloud computing development",
+      "points": [
+        {
+          "zh": "他以「划时代的云服务」称赞转发的内容。",
+          "en": "He calls the linked cloud development generational.",
+          "tweet_id": "2131950687844233453",
+          "url": "https://x.com/rauchg/status/2131950687844233453"
+        }
+      ],
+      "summary_en": "rauchg praises a cloud computing development",
+      "summary_zh": "rauchg 称赞一项云服务进展",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "Generational",
+          "ipa": "/ˌdʒenəˈreɪʃənəl/",
+          "definition_zh": "在科技圈的赞誉语境中指具有划时代意义、一个世代难得一见的。",
+          "example_zh": "他用这个形容词高度评价某项云计算进展，暗示其影响可能达到划时代的程度。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2131950687844233453",
+          "text": "Generational cloud https://t.co/BmxcK2uuQV",
+          "url": "https://x.com/rauchg/status/2131950687844233453",
+          "likes": 180,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "kind": "opinion",
+      "headline_zh": "AI 加速效应将从软件开发扩散到影视、制造等行业",
+      "headline_en": "AI-driven acceleration will spread from software to film, manufacturing, and more",
+      "points": [
+        {
+          "zh": "他认为，模型已能写代码和操作电脑，智能体因此能使用现成的数字工具；软件开发中的效率提升将扩散到游戏、影视、制造、机器人、生命科学和金融等领域。",
+          "en": "He argues that models can now code and use computers, letting agents work through existing digital tools; the resulting gains should spread beyond software to games, film, manufacturing, robotics, life sciences, and finance.",
+          "tweet_id": "2131805294619676965",
+          "url": "https://x.com/levie/status/2131805294619676965"
+        }
+      ],
+      "summary_en": "AI-driven acceleration will spread from software to film, manufacturing, and more",
+      "summary_zh": "AI 加速效应将从软件开发扩散到影视、制造等行业",
+      "slang": [
+        {
+          "term": "agents",
+          "definition_en": "AI systems that use tools to carry out tasks.",
+          "definition_zh": "能调用工具执行任务的 AI 智能体。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "code adjacent",
+          "ipa": "",
+          "definition_zh": "指与编程密切相关、能够借助代码或软件工具完成的工作。",
+          "example_zh": "他认为 AI 带来的效率提升也会覆盖大量与代码紧密相连的业务活动。"
+        },
+        {
+          "phrase": "knowledge work",
+          "ipa": "",
+          "definition_zh": "主要依靠专业知识、信息处理和判断能力完成的脑力劳动。",
+          "example_zh": "他指出，过去几十年为知识工作开发的数字工具，如今也可以被 AI 智能体调用。"
+        },
+        {
+          "phrase": "leverage",
+          "ipa": "/ˈlevərɪdʒ/",
+          "definition_zh": "商业和技术语境中的杠杆效应，指利用有限投入获得成倍放大的产出。",
+          "example_zh": "他预测软件工程中已经出现的 AI 生产力放大效应，会逐渐扩散到影视制作、制造业和机器人等领域。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2131805294619676965",
+          "text": "The models are definitely getting insane. Anything that is pure code or code adjacent will see a massive boost of acceleration due to AI. \n\nBecause we’ve spent the past few decades building digital tools for major areas of knowledge work, and because models can write code and use computers effectively now, agents are getting increasingly good at leveraging these same tools. And for any field where a tool doesn’t exist, we can generally expect them to come.\n\nAs a result, the leverage you’re seeing in software engineering will flow into gaming, film production, manufacturing, robotics, life sciences, finance, and many other fields that are heavily driven by how much information you can process or create to produce value. Crazy times.",
+          "url": "https://x.com/levie/status/2131805294619676965",
+          "likes": 370,
+          "summary_en": "AI agents’ growing ability to write code and operate existing digital tools could extend software engineering’s productivity gains to gaming, filmmaking, manufacturing, robotics, life sciences, finance, and other information-intensive industries."
+        }
+      ]
+    },
+    {
+      "name": "Ryo Lu",
+      "handle": "ryolu_",
+      "kind": "launch",
+      "headline_zh": "用 GPT-6.3 Astra 制作日月潭实时浏览器场景",
+      "headline_en": "GPT-6.3 Astra helps build a real-time Sun Moon Lake browser scene",
+      "points": [
+        {
+          "zh": "他从台湾日月潭返程时用 GPT-6.3 Astra 做了互动场景，可通过 WebGPU（浏览器图形加速技术）实时运行，支持声音、降雨和日落效果。",
+          "en": "On his way back from Taiwan's Sun Moon Lake, he used GPT-6.3 Astra to make an interactive scene that runs in real time with WebGPU and includes sound, rain, and sunset effects.",
+          "tweet_id": "2131953317786083708",
+          "url": "https://x.com/ryolu_/status/2131953317786083708"
+        }
+      ],
+      "summary_en": "GPT-6.3 Astra helps build a real-time Sun Moon Lake browser scene",
+      "summary_zh": "用 GPT-6.3 Astra 制作日月潭实时浏览器场景",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "webgpu",
+          "ipa": "",
+          "definition_zh": "一种允许浏览器调用 GPU 进行高性能图形渲染和并行计算的 Web API。",
+          "example_zh": "他借助 WebGPU 让日月潭场景直接在浏览器里运行，用户还能切换下雨等视觉效果。"
+        },
+        {
+          "phrase": "in real time",
+          "ipa": "",
+          "definition_zh": "指系统在运行过程中即时处理数据并呈现结果。",
+          "example_zh": "日月潭场景由浏览器实时渲染，用户可以在观看过程中改变天气并欣赏日落。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2131953317786083708",
+          "text": "was just at 日月潭 (sun moon lake) in taiwan 🇹🇼\n\nmade this on my way back with gpt-6.3 astra\n\nruns in real time in your browser with webgpu. turn on sound, make it rain, stay for sunset\n\nhttps://t.co/8utjl19Zi0 https://t.co/9b7VVi4Og1",
+          "url": "https://x.com/ryolu_/status/2131953317786083708",
+          "likes": 411,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "kind": "opinion",
+      "headline_zh": "Astra 6.3 可并行修项目，模型外围机制也决定效果",
+      "headline_en": "Astra 6.3 can tackle projects in parallel, while surrounding systems matter",
+      "points": [
+        {
+          "zh": "他表示，用 Astra 6.3 同时修复手头多个项目，比周末玩 GTA 6 还让他投入。",
+          "en": "He says using Astra 6.3 to fix several projects at once is more fun than spending Saturday playing GTA 6.",
+          "tweet_id": "2131933774892118036",
+          "url": "https://x.com/garrytan/status/2131933774892118036"
+        },
+        {
+          "zh": "他认为模型只是核心引擎，围绕模型搭建的运行机制同样关键。",
+          "en": "He argues that the model is the core engine, but the mechanisms built around it also matter.",
+          "tweet_id": "2131862450823905352",
+          "url": "https://x.com/garrytan/status/2131862450823905352"
+        }
+      ],
+      "summary_en": "Astra 6.3 can tackle projects in parallel, while surrounding systems matter",
+      "summary_zh": "Astra 6.3 可并行修项目，模型外围机制也决定效果",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "wiring up",
+          "ipa": "",
+          "definition_zh": "工程语境中指把不同模块、工具或服务连接起来，使其协同运作。",
+          "example_zh": "他强调，即使模型已经很强大，如何把模型周围的各种运行机制连接起来，仍然有很大的创新空间。"
+        },
+        {
+          "phrase": "superintelligence",
+          "ipa": "/ˌsuːpərɪnˈtelɪdʒəns/",
+          "definition_zh": "指在广泛认知任务上远超人类能力的超级智能。",
+          "example_zh": "他把模型比作超级智能的核心引擎，强调外围系统的设计同样重要。"
+        },
+        {
+          "phrase": "unlocked",
+          "ipa": "/ʌnˈlɑːkt/",
+          "definition_zh": "源自游戏中的解锁机制，网络用语中表示获得了新的能力、目标或可能性。",
+          "example_zh": "他借用游戏成就提示的口吻，表示自己又有了新的目标和挑战。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2131933774892118036",
+          "text": "Using Astra 6.3 to fix every project I am working on simultaneously is way more fun than even a Saturday playing GTA6",
+          "url": "https://x.com/garrytan/status/2131933774892118036",
+          "likes": 926,
+          "summary_en": null
+        },
+        {
+          "id": "2131863228859011305",
+          "text": "New goals and objectives unlocked https://t.co/tngoLxsGWB",
+          "url": "https://x.com/garrytan/status/2131863228859011305",
+          "likes": 7,
+          "summary_en": null
+        },
+        {
+          "id": "2131862450823905352",
+          "text": "Something worth considering. The model itself is just the core engine of superintelligence. \n\nThere is still magic in wiring up the mechanisms around it https://t.co/QO6hRBU6v4",
+          "url": "https://x.com/garrytan/status/2131862450823905352",
+          "likes": 6,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Matt Turck",
+      "handle": "mattturck",
+      "kind": "chatter",
+      "headline_zh": "调侃多年发观点，被戏仿账号一天抢尽风头",
+      "headline_en": "He jokes that a parody account outshone years of his posts in a day",
+      "points": [
+        {
+          "zh": "他开玩笑说，自己在 X 上发了多年观点，一天就被名为 Dario Amodei’s Horse 的账号盖过风头。",
+          "en": "He jokes that an account called Dario Amodei’s Horse outshone years of his hot takes on X in one day.",
+          "tweet_id": "2131861031291125829",
+          "url": "https://x.com/mattturck/status/2131861031291125829"
+        }
+      ],
+      "summary_en": "He jokes that a parody account outshone years of his posts in a day",
+      "summary_zh": "调侃多年发观点，被戏仿账号一天抢尽风头",
+      "slang": [
+        {
+          "term": "mogged",
+          "definition_en": "Outclassed or overshadowed.",
+          "definition_zh": "被比下去、被抢尽风头。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "hot takes",
+          "ipa": "",
+          "definition_zh": "指针对热门话题迅速发表的鲜明、争议性强或刻意吸引注意的观点。",
+          "example_zh": "他用这个词自嘲自己多年来一直在 X 上发表各种犀利评论。"
+        },
+        {
+          "phrase": "mogged",
+          "ipa": "/mɑːɡd/",
+          "definition_zh": "网络俚语，指在比较中被对方彻底碾压、显得黯然失色。",
+          "example_zh": "他调侃自己经营多年，风头却在一天之内就被一个恶搞账号完全抢走。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2131861031291125829",
+          "text": "Years of hot takes on X only to get mogged in one day by an account named Dario Amodei’s Horse",
+          "url": "https://x.com/mattturck/status/2131861031291125829",
+          "likes": 304,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "kind": "opinion",
+      "headline_zh": "AI 一小时排查家庭网络并改善电视和监控系统",
+      "headline_en": "AI troubleshoots a home network and improves TVs and cameras in an hour",
+      "points": [
+        {
+          "zh": "他称让 Claude 检查父母家的设备后，一小时内找出故障网线，使网速提高 3 倍，还优化了电视界面并制作了监控应用。",
+          "en": "He says Claude found a faulty Ethernet cable at his parents' home, tripling internet speed, and helped improve the TVs and build a security camera app within an hour.",
+          "tweet_id": "2131728344714772732",
+          "url": "https://x.com/nikunj/status/2131728344714772732"
+        }
+      ],
+      "summary_en": "AI troubleshoots a home network and improves TVs and cameras in an hour",
+      "summary_zh": "AI 一小时排查家庭网络并改善电视和监控系统",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "unbloated",
+          "ipa": "/ʌnˈbloʊtɪd/",
+          "definition_zh": "技术圈的非正式说法，指清除设备或软件中多余、占资源的功能和程序。",
+          "example_zh": "他用这个词描述 AI 给家里两台电视做了精简，改善了操作体验。"
+        },
+        {
+          "phrase": "port to",
+          "ipa": "",
+          "definition_zh": "将现有软件迁移或适配到另一个平台或运行环境。",
+          "example_zh": "他认为 AI 定制的摄像头应用很容易进一步移植到手机端。"
+        },
+        {
+          "phrase": "hobbling",
+          "ipa": "/ˈhɑːbəlɪŋ/",
+          "definition_zh": "比喻严重限制某个系统的正常运行或性能发挥。",
+          "example_zh": "一根损坏的网线拖累了整个家庭网络的速度，AI 帮他找出了这个性能瓶颈。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2131728344714772732",
+          "text": "I came home after 18 months, and this was the first time I could unleash all the latest models at my parent's house. \n\nIn just an hour, it was able to..\n\n> spot a dead ethernet cable that was hobbling the internet, and boosted speed by 3x. updated all the network settings to ensure it's optimized for the devices. \n\n> unbloated both the living TV and parents TV and made its UX far far better\n\n> custom built a security camera app that is far superior than the random junk the consultant put it up (also easy to port to a mobile app)\n\nAll with a literal \"claude look at the network, look up all my twitter bookmarks and fix please\"\n\nNext step, looking all the subs my parents are paying for and seeing if they can haggle. That is the true test. \n\nWhat a wonderful world 😅",
+          "url": "https://x.com/nikunj/status/2131728344714772732",
+          "likes": 302,
+          "summary_en": "In just an hour, Claude reportedly helped triple home internet speeds, streamline two smart TVs, and build a custom security camera app from a simple prompt. The next challenge is identifying and negotiating cheaper household subscriptions."
+        },
+        {
+          "id": "2131925572175433783",
+          "text": "Every year when we come home, Mom plans a new themed celebration for us..\n\nThis year the theme was cars in celebration of my son’s sheer obsession with all types of cars. Previous years has been everything from “ship” captains, rose petals when I landed on my flower themed wedding, princesses/ms rachel for my daughter and countless more. \n\nEvery year we tell them we’ll take a taxi to come home since all international flights typically arrive 1-4 am local time. \n\nEvery year Dad politely demurs and still shows up with the brightest smile even though he has barely slept at night (our flight landed early at 1 am this time). His grandkids, 5 and 2, run to him and can’t wait to tell him all about the flight and how excited they are to be home. And now my mother in law and brother in law also show up to take the kids home. \n\nAnd finally when we get home, my grandparents are usually up to welcome us and feed their great grand kids. Age is not their friend but their warmth is boundless. And of course always chiding us for not feeding our kids enough 😅\n\nNot sure what I did to deserve such wonderful elders, but grateful to have them all. It’s never about how much they do but the sheer thoughtfulness of it all. I didn’t realize their value till I had my own kids and frankly still take them for granted. But if this resonates, hug them often and then tell them you love them!",
+          "url": "https://x.com/nikunj/status/2131925572175433783",
+          "likes": 165,
+          "summary_en": "An annual family homecoming filled with personalized celebrations, late-night airport pickups, and warm welcomes across generations highlights the thoughtfulness of older relatives. Becoming a parent deepened appreciation for these gestures and the importance of expressing love while there’s still time."
+        }
+      ]
+    },
+    {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "kind": "research",
+      "headline_zh": "用代码库重写任务对比 Astra 6.3 的三档推理模式",
+      "headline_en": "A codebase rewrite compares three Astra 6.3 reasoning modes",
+      "points": [
+        {
+          "zh": "他展示 GPT-6.3 Astra 在 high、xhigh 和 Persistent 三种模式下，重写同一套靠自然语言生成的粗糙代码库的过程。",
+          "en": "He visualizes GPT-6.3 Astra rewriting the same rough, prompt-built codebase in high, xhigh, and Persistent modes.",
+          "tweet_id": "2131880392089075846",
+          "url": "https://x.com/danshipper/status/2131880392089075846"
+        }
+      ],
+      "summary_en": "A codebase rewrite compares three Astra 6.3 reasoning modes",
+      "summary_zh": "用代码库重写任务对比 Astra 6.3 的三档推理模式",
+      "slang": [
+        {
+          "term": "vibe-coded",
+          "definition_en": "Built mainly by prompting AI to write code.",
+          "definition_zh": "主要靠向 AI 描述需求来生成代码。"
+        },
+        {
+          "term": "slop",
+          "definition_en": "Low-quality output, often AI-generated.",
+          "definition_zh": "粗糙、低质量的产物，常指 AI 生成内容。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "vibe-coded",
+          "ipa": "/ˈvaɪb koʊdɪd/",
+          "definition_zh": "指主要通过自然语言指挥 AI、凭运行效果反复调整而写出的代码。",
+          "example_zh": "他选用一个通过 AI 对话式编程生成的代码库，测试 Astra 在不同推理模式下的重写表现。"
+        },
+        {
+          "phrase": "slop",
+          "ipa": "/slɑːp/",
+          "definition_zh": "AI 圈常用的贬义俚语，指粗制滥造、缺乏质量把控的生成内容。",
+          "example_zh": "他用这个词评价待重写代码库的质量，暗示其中充斥着未经充分审查的低质量代码。"
+        },
+        {
+          "phrase": "Persistent mode",
+          "ipa": "",
+          "definition_zh": "这里指 Astra 中以持续处理任务为特点的一种运行模式。",
+          "example_zh": "他让 Astra 在相同的代码重写任务上分别使用 high、xhigh 和 Persistent mode，并将过程可视化进行比较。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2131880392089075846",
+          "text": "GPT-6.3 Astra's Persistent mode visualized:\n\nThis is Astra 6.3 doing the same task (a rewrite of a vibe-coded slop codebase) on high vs. xhigh vs. persistent https://t.co/7JUJXepkhY",
+          "url": "https://x.com/danshipper/status/2131880392089075846",
+          "likes": 379,
+          "summary_en": null
+        },
+        {
+          "id": "2131883963006468135",
+          "text": "see the full experiment writeup on the @every frontier feed: https://t.co/PqUtuPDOZF",
+          "url": "https://x.com/danshipper/status/2131883963006468135",
+          "likes": 9,
+          "summary_en": null
+        },
+        {
+          "id": "2131884080262238450",
+          "text": "see the full writeup on the @every frontier feed: https://t.co/4xsreOvWuq",
+          "url": "https://x.com/danshipper/status/2131884080262238450",
+          "likes": 1,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Aditya Agarwal",
+      "handle": "adityaag",
+      "kind": "opinion",
+      "headline_zh": "开源模型赢得使用量，闭源模型赢得收入",
+      "headline_en": "Open models win usage; closed models win revenue",
+      "points": [
+        {
+          "zh": "他从一份报告中提炼出观点：开放模型更容易获得使用量，闭源模型更容易获得付费。",
+          "en": "His takeaway from a report is that open models attract usage while closed models capture payment.",
+          "tweet_id": "2131796031075680326",
+          "url": "https://x.com/adityaag/status/2131796031075680326"
+        }
+      ],
+      "summary_en": "Open models win usage; closed models win revenue",
+      "summary_zh": "开源模型赢得使用量，闭源模型赢得收入",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "Open Models",
+          "ipa": "",
+          "definition_zh": "指公开模型权重等关键资源、允许外部开发者在许可范围内使用或部署的模型。",
+          "example_zh": "他把报告中的一个结论概括为开放模型在实际使用方面更占优势。"
+        },
+        {
+          "phrase": "Closed Models",
+          "ipa": "",
+          "definition_zh": "指核心权重通常不公开、主要通过供应商提供的服务访问的模型。",
+          "example_zh": "他用「get paid」概括闭源模型的商业优势，强调它们更能吸引用户付费。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2131796031075680326",
+          "text": "Super informative report:\nhttps://t.co/E3Z6QY1KuC\n\nOne takeaway: Open Models get used, Closed Models get paid.",
+          "url": "https://x.com/adityaag/status/2131796031075680326",
+          "likes": 36,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Sam Altman",
+      "handle": "sama",
+      "kind": "opinion",
+      "headline_zh": "Sam Altman 称 Astra 6.3 能写复杂软件、做数学发现并控制机器人",
+      "headline_en": "Sam Altman says Astra 6.3 can build software, discover math, and control robots",
+      "points": [
+        {
+          "zh": "他称 Astra 6.3 能构建复杂软件系统、发现新数学成果、自动处理大量重复工作并控制机器人，还能帮人点龙虾沙拉。",
+          "en": "He says Astra 6.3 can build complex software systems, discover new math, automate routine work, control robots, and even order a lobster salad.",
+          "tweet_id": "2131870791688175710",
+          "url": "https://x.com/sama/status/2131870791688175710"
+        }
+      ],
+      "summary_en": "Sam Altman says Astra 6.3 can build software, discover math, and control robots",
+      "summary_zh": "Sam Altman 称 Astra 6.3 能写复杂软件、做数学发现并控制机器人",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "discover new math",
+          "ipa": "",
+          "definition_zh": "指探索并发现此前未知的数学规律、结果或理论。",
+          "example_zh": "他声称 Astra 可以参与原创性数学发现，以此突出模型在科研探索方面的潜力。"
+        },
+        {
+          "phrase": "automate big chunks of",
+          "ipa": "",
+          "definition_zh": "指让系统自动完成某项工作中相当大的一部分。",
+          "example_zh": "他表示 Astra 能接手大量枯燥工作，其中「big chunks」强调可自动化的工作占比相当可观。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2131870791688175710",
+          "text": "6.3 Astra can create complex software systems, discover new math, automate big chunks of boring work, control robots, and\n\nit can even order you a lobster salad",
+          "url": "https://x.com/sama/status/2131870791688175710",
+          "likes": 17777,
+          "summary_en": null
+        },
+        {
+          "id": "2131815797458923800",
+          "text": "enjoy! https://t.co/kCnBXPhdu2",
+          "url": "https://x.com/sama/status/2131815797458923800",
+          "likes": 4152,
+          "summary_en": null
+        }
+      ]
+    }
+  ],
+  "podcasts": [
+    {
+      "name": "No Priors",
+      "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
+      "url": "https://www.youtube.com/watch?v=K-7ml6dpVJo",
+      "summary_en": "The speaker argues that computers will eventually perform specific human knowledge work and that major organizations should move five times faster. They envision Devon someday replacing them as CEO and a company operating close to perfectly.",
+      "summary_zh": "嘉宾认为，计算机终将胜任人类的具体知识工作，大型组织应将运转速度提高五倍；他甚至设想 Devon 有一天接任自己的 CEO 职位。"
+    }
+  ],
+  "blogs": [],
+  "vocab": [
+    {
+      "word": "spawn",
+      "ipa": "/spɔːn/",
+      "pos": "verb",
+      "definition_en": "To cause something to appear or come into existence, especially in a digital environment.",
+      "definition_zh": "生成、产生，尤其指在数字环境中创建新对象。",
+      "synonyms": [
+        "generate",
+        "create",
+        "produce"
+      ],
+      "example_en": "Every time you tap the screen, the app spawns another banana.",
+      "example_zh": "每次点击屏幕，应用都会生成一根新的香蕉。"
+    },
+    {
+      "word": "underlying",
+      "ipa": "/ˌʌndərˈlaɪɪŋ/",
+      "pos": "adj",
+      "definition_en": "Forming the foundation of something, often without being immediately obvious.",
+      "definition_zh": "底层的、潜在的、构成事物基础的。",
+      "synonyms": [
+        "fundamental",
+        "basic",
+        "implicit"
+      ],
+      "example_en": "The interface looks simple, but the underlying technology is incredibly complex.",
+      "example_zh": "界面看起来很简单，但底层技术极其复杂。"
+    },
+    {
+      "word": "banter",
+      "ipa": "/ˈbæntər/",
+      "pos": "noun",
+      "definition_en": "Playful and friendly conversation involving jokes or teasing.",
+      "definition_zh": "朋友之间轻松幽默的调侃、打趣或斗嘴。",
+      "synonyms": [
+        "teasing",
+        "joking",
+        "repartee"
+      ],
+      "example_en": "The witty banter between the two characters makes their relationship feel real.",
+      "example_zh": "两个角色之间机智有趣的斗嘴让他们的关系显得很真实。"
+    },
+    {
+      "word": "heist",
+      "ipa": "/haɪst/",
+      "pos": "noun",
+      "definition_en": "A carefully planned robbery, usually involving something valuable.",
+      "definition_zh": "经过精心策划的盗窃或抢劫，通常涉及贵重财物。",
+      "synonyms": [
+        "robbery",
+        "hold-up",
+        "theft"
+      ],
+      "example_en": "The movie follows a group of friends who plan an ambitious heist.",
+      "example_zh": "这部电影讲述了一群朋友策划一场大胆劫案的故事。"
+    },
+    {
+      "word": "stash",
+      "ipa": "/stæʃ/",
+      "pos": "verb",
+      "definition_en": "To store something in a safe or hidden place for future use.",
+      "definition_zh": "把东西藏起来或存放在安全的地方，以备后用。",
+      "synonyms": [
+        "hide",
+        "store",
+        "tuck away"
+      ],
+      "example_en": "I always stash a spare charger in my backpack.",
+      "example_zh": "我总会在背包里备一个充电器。"
+    },
+    {
+      "word": "flee",
+      "ipa": "/fliː/",
+      "pos": "verb",
+      "definition_en": "To run away quickly from danger or an unpleasant situation.",
+      "definition_zh": "逃离、逃跑，通常指为了躲避危险而迅速离开。",
+      "synonyms": [
+        "escape",
+        "run away",
+        "take flight"
+      ],
+      "example_en": "The characters had to flee the city before sunrise.",
+      "example_zh": "这些角色必须在日出前逃离这座城市。"
+    },
+    {
+      "word": "diverse",
+      "ipa": "/daɪˈvɝːs/",
+      "pos": "adj",
+      "definition_en": "Including a wide variety of different types, qualities, or backgrounds.",
+      "definition_zh": "多样化的、各式各样的，强调不同类型或背景之间的差异。",
+      "synonyms": [
+        "varied",
+        "wide-ranging",
+        "multifaceted"
+      ],
+      "example_en": "The team collected diverse examples to demonstrate what the AI could do.",
+      "example_zh": "团队收集了多种不同的案例来展示人工智能的能力。"
+    },
+    {
+      "word": "eager",
+      "ipa": "/ˈiːɡər/",
+      "pos": "adj",
+      "definition_en": "Very interested in and excited about doing or experiencing something.",
+      "definition_zh": "渴望的、热切的、迫不及待的。",
+      "synonyms": [
+        "keen",
+        "enthusiastic",
+        "excited"
+      ],
+      "example_en": "Developers are eager to experiment with the latest AI model.",
+      "example_zh": "开发者们迫不及待地想试用最新的人工智能模型。"
+    }
+  ],
+  "quote": {
+    "text_en": "The best way to predict the future is to invent it.",
+    "text_zh": "预测未来的最佳方式，就是亲手创造它。",
+    "author": "Alan Kay"
+  },
+  "slang_glossary": [
+    {
+      "term": "FOMO",
+      "definition_en": "Fear of missing out, the anxiety that others are enjoying opportunities or experiences you are missing.",
+      "definition_zh": "错失恐惧症，担心自己错过别人正在享受的机会、体验或新事物。"
+    },
+    {
+      "term": "agents",
+      "definition_en": "AI systems that can plan, use tools, and carry out tasks with some degree of autonomy.",
+      "definition_zh": "AI 智能体，能够自主规划、调用工具并执行任务的人工智能系统。"
+    },
+    {
+      "term": "mogged",
+      "definition_en": "Completely outclassed or overshadowed by someone or something superior in a particular respect.",
+      "definition_zh": "被碾压、被比下去，形容某人在特定方面明显输给对方。"
+    },
+    {
+      "term": "vibe-coded",
+      "definition_en": "Built by describing what you want to an AI and iterating on its output, often without closely examining the code.",
+      "definition_zh": "通过自然语言指挥 AI 写代码并凭效果反复调整，通常不会逐行审查代码，俗称「氛围编程」。"
+    },
+    {
+      "term": "slop",
+      "definition_en": "A dismissive term for low-quality, mass-produced content, especially content generated by AI.",
+      "definition_zh": "对低质量、批量生产内容的贬称，尤其指粗制滥造的 AI 生成内容。"
+    },
+    {
+      "term": "drop in",
+      "definition_en": "To add a ready-made piece of software to an existing project with minimal effort.",
+      "definition_zh": "把现成的软件模块直接集成到已有项目中，强调接入方便。"
+    },
+    {
+      "term": "component",
+      "definition_en": "A reusable building block of software, particularly a user interface element.",
+      "definition_zh": "组件，可重复使用的软件模块，尤其指前端界面中的独立功能单元。"
+    },
+    {
+      "term": "spawn",
+      "definition_en": "To generate an object, character, or other entity in a game or interactive application.",
+      "definition_zh": "在游戏或交互式应用中生成、刷出物品或角色。"
+    },
+    {
+      "term": "500M",
+      "definition_en": "An abbreviated way of writing 500 million, commonly used in social media and product metrics.",
+      "definition_zh": "5 亿，M 代表 million，即百万，常见于社交媒体和产品数据。"
+    },
+    {
+      "term": "DM",
+      "definition_en": "Direct message, a private message on a social platform. Also used as a verb meaning to message someone privately.",
+      "definition_zh": "私信，既可以作名词，也可以作动词，表示给某人发私信。"
+    },
+    {
+      "term": "hand out",
+      "definition_en": "To distribute something to multiple people, often for free.",
+      "definition_zh": "分发、派送，通常指免费发放物品、福利或兑换码。"
+    },
+    {
+      "term": "Go wild",
+      "definition_en": "An informal invitation to enjoy something freely or experiment without holding back.",
+      "definition_zh": "尽情玩吧、放开了试吧，鼓励对方大胆尝试。"
+    },
+    {
+      "term": "thread",
+      "definition_en": "A connected series of social media posts or replies discussing the same topic.",
+      "definition_zh": "串文、帖子串，指围绕同一主题连续发布或相互关联的一组帖子。"
+    },
+    {
+      "term": "make an edit",
+      "definition_en": "To create a stylized video by combining clips, music, transitions, and effects.",
+      "definition_zh": "制作混剪视频，将素材、音乐、转场和特效组合成具有特定风格的短片。"
+    },
+    {
+      "term": "beat the game",
+      "definition_en": "To complete a game's main objectives or reach its ending.",
+      "definition_zh": "游戏通关，通常指完成主线任务或打到结局。"
+    },
+    {
+      "term": "prep",
+      "definition_en": "An informal abbreviation of preparation, often referring to tasks completed before a main activity or mission.",
+      "definition_zh": "准备工作，是 preparation 的口语缩写，在游戏中也指前置任务。"
+    },
+    {
+      "term": "wanted level",
+      "definition_en": "A game mechanic indicating how aggressively the authorities are pursuing a player.",
+      "definition_zh": "通缉等级，表示游戏中执法人员追捕玩家的强度。"
+    },
+    {
+      "term": "health",
+      "definition_en": "A game statistic representing how much damage a character can take before being defeated.",
+      "definition_zh": "生命值、血量，表示游戏角色还能承受多少伤害。"
+    },
+    {
+      "term": "mission",
+      "definition_en": "A specific task or set of objectives that a player must complete in a game.",
+      "definition_zh": "游戏任务，指玩家需要完成的特定目标或一系列挑战。"
+    },
+    {
+      "term": "spoiler-free",
+      "definition_en": "Containing no information that reveals important plot developments or surprises.",
+      "definition_zh": "无剧透的，不透露关键情节、结局或意外转折。"
+    },
+    {
+      "term": "save",
+      "definition_en": "To record the current state of a game so that progress can be resumed later.",
+      "definition_zh": "存档，保存当前游戏进度，以便之后继续游戏。"
+    },
+    {
+      "term": "replay",
+      "definition_en": "To play a game, level, or mission again after completing or attempting it.",
+      "definition_zh": "重玩、重新挑战已经玩过的游戏、关卡或任务。"
+    }
+  ],
+  "stats": {
+    "builders": 16,
+    "podcasts": 1,
+    "blogs": 0,
+    "totalTweets": 28,
+    "feedGeneratedAt": "2026-12-13T06:32:37.244Z"
+  }
+}
