@@ -1,0 +1,1041 @@
+{
+  "date": "2026-12-14",
+  "builders": [
+    {
+      "name": "Swyx",
+      "handle": "swyx",
+      "kind": "opinion",
+      "headline_zh": "即使 AI 解决了编程，工程师的职业能力反而更重要",
+      "headline_en": "Career skills matter even more if AI solves coding",
+      "points": [
+        {
+          "zh": "6 年前写的程序员职业指南 Coding Career，恰好回答了代码都能自动生成后，工程师还需要哪些能力。电子书和真人朗读的有声书均免费。",
+          "en": "His six-year-old Coding Career guide covers the skills engineers would still need if coding were automated. The ebook and human-narrated audiobook are free.",
+          "tweet_id": "2132179190464340183",
+          "url": "https://x.com/swyx/status/2132179190464340183"
+        },
+        {
+          "zh": "最新一期播客还引用了书中关于如何主动创造好运的章节。",
+          "en": "The latest podcast revisits the book's advice on creating opportunities for yourself.",
+          "tweet_id": "2132243492831424561",
+          "url": "https://x.com/swyx/status/2132243492831424561"
+        }
+      ],
+      "summary_en": "Career skills matter even more if AI solves coding",
+      "summary_zh": "即使 AI 解决了编程，工程师的职业能力反而更重要",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "coding is solved",
+          "ipa": "",
+          "definition_zh": "指编程已成为技术上基本攻克的问题。",
+          "example_zh": "他假设 AI 已经解决了编程难题，进而讨论开发者还需要哪些职业技能。"
+        },
+        {
+          "phrase": "spilling tea",
+          "ipa": "",
+          "definition_zh": "网络俚语，指爆料、分享八卦或内幕消息。",
+          "example_zh": "他调侃周末就是用来聊些圈内八卦的，还配上了茶杯表情。"
+        },
+        {
+          "phrase": "at cost",
+          "ipa": "",
+          "definition_zh": "按成本价出售，不额外赚取利润。",
+          "example_zh": "他的电子书和有声书免费开放，亚马逊上的纸质版则按成本价出售。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132179190464340183",
+          "text": "something i didn't expect with writing @coding_career 6 years ago is that I accidentally wrote the perfect book about what still remains if you assume that coding is solved.\n\nit mattered before, but it REALLY matters more now.\n\nbook + audiobook is entirely free + human written + narrated online, and print versions available at cost on Amazon (synced, ported and formatted by GPT6 Astra, but otherwise it's all me)",
+          "url": "https://x.com/swyx/status/2132179190464340183",
+          "likes": 331,
+          "summary_en": "The non-coding skills covered in The Coding Career Handbook matter even more as AI automates programming. The book and audiobook are now free online."
+        },
+        {
+          "id": "2132242849362326011",
+          "text": "weekends are for spilling tea ☕️ on https://t.co/6ZU3DRMcr5 https://t.co/WnOf9NHRdo",
+          "url": "https://x.com/swyx/status/2132242849362326011",
+          "likes": 24,
+          "summary_en": null
+        },
+        {
+          "id": "2132243492831424561",
+          "text": "@Coding_Career we even reference the How to Create Luck chapter in today's pod\n\nhttps://t.co/N0YjvTZI0F",
+          "url": "https://x.com/swyx/status/2132243492831424561",
+          "likes": 4,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "kind": "chatter",
+      "headline_zh": "再发 500 个码，开放私信随机抽取",
+      "headline_en": "Another 500 codes up for grabs through open DMs",
+      "points": [
+        {
+          "zh": "新一轮送码活动向所有人开放私信，共发放 500 个码。",
+          "en": "The new giveaway offers 500 codes, with direct messages open to everyone.",
+          "tweet_id": "2132339476580172101",
+          "url": "https://x.com/thsottiaux/status/2132339476580172101"
+        },
+        {
+          "zh": "将在发帖后的一小时内从私信中随机抽取获奖者。",
+          "en": "Recipients will be picked randomly from DMs over the following hour.",
+          "tweet_id": "2132339597275463889",
+          "url": "https://x.com/thsottiaux/status/2132339597275463889"
+        }
+      ],
+      "summary_en": "Another 500 codes up for grabs through open DMs",
+      "summary_zh": "再发 500 个码，开放私信随机抽取",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "DMs fully open",
+          "ipa": "",
+          "definition_zh": "指将社交平台的私信权限向所有人开放。",
+          "example_zh": "为了让领取资格更公平，他开放了私信，并准备从收到的私信中随机抽取获奖者。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132339476580172101",
+          "text": "Doing this again, now with DMs fully open as that wasn't fair otherwise. I have another 500 codes to hand out. https://t.co/UsJrABYZBY",
+          "url": "https://x.com/thsottiaux/status/2132339476580172101",
+          "likes": 11840,
+          "summary_en": null
+        },
+        {
+          "id": "2132339597275463889",
+          "text": "Will select randomly from DMs over next hour.",
+          "url": "https://x.com/thsottiaux/status/2132339597275463889",
+          "likes": 2551,
+          "summary_en": null
+        },
+        {
+          "id": "2132270030339580035",
+          "text": "Some fun things people said or tried https://t.co/NmoYpGS7jB",
+          "url": "https://x.com/thsottiaux/status/2132270030339580035",
+          "likes": 501,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "kind": "research",
+      "headline_zh": "GPT-6.3 Astra Ultra 一小时复刻 4 个 GTA 6 镜头",
+      "headline_en": "GPT-6.3 Astra Ultra recreates four GTA 6 shots in an hour",
+      "points": [
+        {
+          "zh": "开启持续运行模式后，GPT-6.3 Astra Ultra 用约一小时复刻了《GTA 6》预告片的 4 个镜头，仅消耗 Pro 额度的 3%。效果比上次好，但车内人物动作仍略显僵硬。",
+          "en": "In persistent mode, GPT-6.3 Astra Ultra recreated four GTA 6 trailer shots in about an hour using just 3% of his Pro allowance. He saw a clear improvement, though the car passengers still looked stiff.",
+          "tweet_id": "2132254033054498842",
+          "url": "https://x.com/petergyang/status/2132254033054498842"
+        },
+        {
+          "zh": "Linear CEO Karri Saarinen 认为，同时跑多个 AI 智能体容易让人搞不清完成了什么。把项目、用户反馈和任务集中到同一个工作台，能让智能体共享背景信息，也方便追踪成果。",
+          "en": "Linear CEO Karri Saarinen says running multiple AI agents can leave people unsure what they accomplished. A shared project workspace brings together feedback, tasks and context so progress is easier to track.",
+          "tweet_id": "2132279447936254228",
+          "url": "https://x.com/petergyang/status/2132279447936254228"
+        }
+      ],
+      "summary_en": "GPT-6.3 Astra Ultra recreates four GTA 6 shots in an hour",
+      "summary_zh": "GPT-6.3 Astra Ultra 一小时复刻 4 个 GTA 6 镜头",
+      "slang": [
+        {
+          "term": "persistent mode",
+          "definition_en": "A mode that lets an AI keep working on a task over an extended period.",
+          "definition_zh": "让 AI 持续执行较长时间任务的运行模式。"
+        },
+        {
+          "term": "agents",
+          "definition_en": "AI systems that can plan and execute multistep tasks.",
+          "definition_zh": "能够规划并执行多步任务的 AI 智能体。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "persistent mode",
+          "ipa": "",
+          "definition_zh": "持续运行模式，允许系统长时间保持任务执行状态。",
+          "example_zh": "他这次开启了持续运行模式，让 Astra 花约一小时重现 GTA 6 预告片中的四个镜头。"
+        },
+        {
+          "phrase": "agents",
+          "ipa": "/ˈeɪdʒənts/",
+          "definition_zh": "AI 智能体，能围绕目标自主执行一系列任务的软件系统。",
+          "example_zh": "他引用 Linear CEO 的观察，指出人们即使同时运行许多智能体，也可能说不清自己究竟完成了什么。"
+        },
+        {
+          "phrase": "workbench",
+          "ipa": "/ˈwɝːkbentʃ/",
+          "definition_zh": "工作台，指集中管理项目、资料和操作的工作环境。",
+          "example_zh": "Linear CEO 把项目加入工作台，让已有信息和后续反馈都能影响他与智能体协作的方式。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132331120750735799",
+          "text": "This 16 year old made a better speech about Jacky and what’s going on than any politician. He’s awesome.  https://t.co/MazhiE61lq",
+          "url": "https://x.com/petergyang/status/2132331120750735799",
+          "likes": 108,
+          "summary_en": null
+        },
+        {
+          "id": "2132254033054498842",
+          "text": "Alright, this time I ran GPT-6.3 Astra Ultra in persistent mode to recreate these 4 shots from the GTA 6 trailer.\n\nHere's the original trailer on the top and Astra's version on the bottom. I think it did way better this time. The people in the car still look a little stiff, but pretty good for an hour of work.\n\nAlso it used only 3% of my Pro limit.\n\n📌 Full Astra vs. Neon comparison here: https://t.co/T8ugXfIwEx",
+          "url": "https://x.com/petergyang/status/2132254033054498842",
+          "likes": 27,
+          "summary_en": "GPT-6.3 Astra Ultra in persistent mode recreated four GTA 6 trailer shots in an hour using just 3% of the Pro usage limit. The results improved significantly, though some character movements still looked stiff."
+        },
+        {
+          "id": "2132279447936254228",
+          "text": "“People are running a lot of agents, but at the end of the day they feel confused and wonder, ‘What did I actually accomplish?’”\n\nFrom @karrisaarinen (Linear CEO):\n\n“One of the reasons people love to-do apps so much is that you have a list of things and at the end of the day you’ve checked some things off. You feel like you actually did something today.\n\nWhat helps me is taking the project we’re working on and adding it to my workbench. All the context, now and in the future, will influence the work I do with agents.\n\nSo today I’m building a feature. Maybe tomorrow I get some user feedback. That feedback can funnel into the project and then into my workbench.\n\nIt also creates issues and collects the work you’re doing. So you have a better sense of what you accomplished.”\n\n📌 Watch our full interview here: https://t.co/uxfLgd0UDd",
+          "url": "https://x.com/petergyang/status/2132279447936254228",
+          "likes": 17,
+          "summary_en": "Running multiple AI agents can leave people unsure of what they accomplished. Linear's project workbench brings together ongoing context, user feedback, issues, and completed work to make progress more visible."
+        }
+      ]
+    },
+    {
+      "name": "Nan Yu",
+      "handle": "thenanyu",
+      "kind": "chatter",
+      "headline_zh": "开玩笑说自己今天可没打算认输",
+      "headline_en": "A playful declaration of a winning mindset",
+      "points": [],
+      "summary_en": "A playful declaration of a winning mindset",
+      "summary_zh": "开玩笑说自己今天可没打算认输",
+      "slang": [],
+      "keywords": [],
+      "tweets": [
+        {
+          "id": "2132298488021229931",
+          "text": "You’re not talking to someone who woke up a loser https://t.co/ebnfkrkwyx",
+          "url": "https://x.com/thenanyu/status/2132298488021229931",
+          "likes": 30,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Thariq",
+      "handle": "trq212",
+      "kind": "chatter",
+      "headline_zh": "尝试直播 AI 编程，调侃 Codex 该加个直播模式",
+      "headline_en": "Experimenting with live coding sparks a call for Codex streamer mode",
+      "points": [
+        {
+          "zh": "直播试用 AI 编程工具 Codex 后，觉得有必要专门做个主播模式。",
+          "en": "Trying out Codex for live coding prompted the suggestion of a dedicated streamer mode.",
+          "tweet_id": "2132281813284602212",
+          "url": "https://x.com/trq212/status/2132281813284602212"
+        }
+      ],
+      "summary_en": "Experimenting with live coding sparks a call for Codex streamer mode",
+      "summary_zh": "尝试直播 AI 编程，调侃 Codex 该加个直播模式",
+      "slang": [
+        {
+          "term": "vibe coding",
+          "definition_en": "Building software by describing what you want to AI and iterating on the results.",
+          "definition_zh": "用自然语言告诉 AI 想做什么，再根据运行效果反复调整的编程方式。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "vibecoding",
+          "ipa": "/ˈvaɪbˌkoʊdɪŋ/",
+          "definition_zh": "氛围编程，指主要通过自然语言描述需求、让 AI 写代码并根据运行效果迭代的开发方式。",
+          "example_zh": "他正在尝试直播使用 Codex 进行氛围编程，还拿这种开发方式开了个俱乐部的玩笑。"
+        },
+        {
+          "phrase": "streamer mode",
+          "ipa": "",
+          "definition_zh": "直播模式，通常用于在屏幕直播时隐藏敏感信息或调整界面。",
+          "example_zh": "他在尝试直播编程时，意识到 Codex 需要专门为主播设计的模式。"
+        },
+        {
+          "phrase": "mess around with",
+          "ipa": "",
+          "definition_zh": "随意摆弄或尝试某项事物，带有轻松探索的意味。",
+          "example_zh": "他用这个表达说明自己只是在随手试试直播和 AI 编程，语气很随性。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132281813284602212",
+          "text": "gonna need to build streamer mode into Codex",
+          "url": "https://x.com/trq212/status/2132281813284602212",
+          "likes": 6556,
+          "summary_en": null
+        },
+        {
+          "id": "2132287860523118694",
+          "text": "Anti-vibe coding vibecoding club https://t.co/HMmCrJa3eh",
+          "url": "https://x.com/trq212/status/2132287860523118694",
+          "likes": 1502,
+          "summary_en": null
+        },
+        {
+          "id": "2132288181903212677",
+          "text": "just trying to mess around with streaming and vibecoding with Codex",
+          "url": "https://x.com/trq212/status/2132288181903212677",
+          "likes": 129,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "kind": "opinion",
+      "headline_zh": "AI 降低老旧软件改造成本，网络防守方有望占优",
+      "headline_en": "Cheaper software modernization could give cyber defenders an AI advantage",
+      "points": [
+        {
+          "zh": "全球大量关键基础设施仍依赖老旧软件，因为过去升级成本太高。AI 有望让自动修复和持续升级变得经济可行，逐步改变网络攻防的力量对比。",
+          "en": "Much of the world's critical infrastructure relies on aging software because upgrades were prohibitively expensive. AI could make automated repairs and continuous modernization affordable, shifting the balance toward defenders.",
+          "tweet_id": "2132195021084610570",
+          "url": "https://x.com/amasad/status/2132195021084610570"
+        }
+      ],
+      "summary_en": "Cheaper software modernization could give cyber defenders an AI advantage",
+      "summary_zh": "AI 降低老旧软件改造成本，网络防守方有望占优",
+      "slang": [
+        {
+          "term": "self-healing software",
+          "definition_en": "Software that can detect and correct problems with limited human intervention.",
+          "definition_zh": "能够自动发现并修复问题、减少人工干预的软件。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "self-healing",
+          "ipa": "/ˌselfˈhiːlɪŋ/",
+          "definition_zh": "自愈式的，指系统能够自动发现并修复自身问题。",
+          "example_zh": "他用「自愈软件」概括 AI 可能带来的新阶段，软件可以更主动地修复缺陷。"
+        },
+        {
+          "phrase": "critical infrastructure",
+          "ipa": "",
+          "definition_zh": "关键基础设施，指维持社会正常运转所必需的系统和设施。",
+          "example_zh": "他指出，全球许多关键基础设施仍依赖老旧软件，因为过去升级改造的成本过高。"
+        },
+        {
+          "phrase": "tilting the balance of power",
+          "ipa": "",
+          "definition_zh": "使双方的力量对比逐渐向某一方倾斜。",
+          "example_zh": "他认为 AI 降低软件现代化的成本后，网络攻防双方的力量对比将逐渐向防守方倾斜。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132195021084610570",
+          "text": "Much of the world's critical infrastructure runs on aging software because modernizing it was economically infeasible.\n\nAI is changing software economics, ultimately tilting the balance of power toward cyber defenders.\n\nI wrote about the era of \"self-healing\" software in Semafor: https://t.co/XGZUFNSOLZ",
+          "url": "https://x.com/amasad/status/2132195021084610570",
+          "likes": 207,
+          "summary_en": null
+        },
+        {
+          "id": "2132060753838608810",
+          "text": "🔥 https://t.co/dz6zJZMfFB",
+          "url": "https://x.com/amasad/status/2132060753838608810",
+          "likes": 211,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "kind": "opinion",
+      "headline_zh": "零编程经验也能做出好产品，关键是从用户体验倒推",
+      "headline_en": "Great products can come from noncoders who start with user experience",
+      "points": [
+        {
+          "zh": "越来越多从没写过代码的人能做出出色产品。以 Steve Jobs 打造 iPhone 为例，工程设计应从用户想要的体验倒推，测试也应关注整个产品能否满足需求。",
+          "en": "More people with no coding experience are building impressive products. Citing Steve Jobs and the iPhone, he argues that engineering and testing should work backward from what users want to accomplish.",
+          "tweet_id": "2132198167341109454",
+          "url": "https://x.com/rauchg/status/2132198167341109454"
+        },
+        {
+          "zh": "X 的自动翻译让他发现了大量过去接触不到的中日文原创内容。",
+          "en": "X's automatic translation has helped him discover original work from Japanese and Chinese creators he previously overlooked.",
+          "tweet_id": "2132268668138688620",
+          "url": "https://x.com/rauchg/status/2132268668138688620"
+        }
+      ],
+      "summary_en": "Great products can come from noncoders who start with user experience",
+      "summary_zh": "零编程经验也能做出好产品，关键是从用户体验倒推",
+      "slang": [
+        {
+          "term": "shipping",
+          "definition_en": "Releasing a working product or feature to users.",
+          "definition_zh": "把可用的产品或功能真正交付给用户。"
+        },
+        {
+          "term": "end-to-end testing",
+          "definition_en": "Checking that a complete user workflow works across the whole system.",
+          "definition_zh": "从头到尾验证用户能否在整个系统中完成任务。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "end-user experience",
+          "ipa": "",
+          "definition_zh": "最终用户体验，指实际使用产品的人在使用过程中获得的整体感受。",
+          "example_zh": "他以乔布斯开发 iPhone 为例，强调先明确最终用户应该获得怎样的体验。"
+        },
+        {
+          "phrase": "working backwards",
+          "ipa": "",
+          "definition_zh": "从期望的最终结果出发，反推实现目标所需的步骤。",
+          "example_zh": "他描述乔布斯如何从理想的用户体验反推工程设计，以此说明产品创造力也可以来自非程序员。"
+        },
+        {
+          "phrase": "testing methodology",
+          "ipa": "",
+          "definition_zh": "测试方法论，指指导软件测试设计与执行的一套原则和方法。",
+          "example_zh": "他提到，一些工程师会根据整个系统能否满足客户需求来决定采用什么测试方法。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132198167341109454",
+          "text": "We're already seeing people who have never touched code build mind-blowing things, and we will see many more of them over time. This will make some \"experts\" extremely mad.\n\nMany of those outspoken people never \"got it\" anyways. Steve Jobs built the iPhone by focusing on the end-user experience and working backwards to the engineering.\n\nAs a parallel, engineers always debated what kind of \"testing\" was more effective. You had the engineers who focused on \"the end to end system works and delivers what the customer wants\" and that informed their testing methodology, and then you had the people writing a test that 𝚊𝚍𝚍(𝟸, 𝟸) is still 𝟺. Forest or trees.\n\nEngineering has always been about delivering delight to customers at scale. I've called the era we're going through now the true birth of software engineering. If you know absolutely nothing about what happened in the past 50 years, don't feel timid or diminished. Focus on shipping.",
+          "url": "https://x.com/rauchg/status/2132198167341109454",
+          "likes": 1677,
+          "summary_en": "AI is enabling people without coding experience to build impressive software. The core of engineering is understanding customer needs and delivering great experiences at scale, so newcomers should focus on shipping products."
+        },
+        {
+          "id": "2132268668138688620",
+          "text": "𝕏 auto-translate feature is genius. It’s bringing the world together. I’m finding truly exceptional and original content from eg: Japanese and Chinese posters I would have been oblivious to in the past.",
+          "url": "https://x.com/rauchg/status/2132268668138688620",
+          "likes": 1394,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "kind": "opinion",
+      "headline_zh": "AI 智能体或让两三人完成过去上百人的创意项目",
+      "headline_en": "AI agents could shrink hundred-person creative projects to tiny teams",
+      "points": [
+        {
+          "zh": "预测 AI 将让影视、游戏和设计团队快速试做数百个方案，分镜制作速度有望提升 10 倍。过去需要数十至上百人的项目，未来两三人就可能完成，但独立创作者仍要解决发行问题。",
+          "en": "He predicts AI will let film, gaming and design teams explore hundreds of variations and storyboard 10 times faster. Projects once requiring dozens or hundreds of people could become feasible for a couple of creators, provided they can reach an audience.",
+          "tweet_id": "2132346105824502059",
+          "url": "https://x.com/levie/status/2132346105824502059"
+        }
+      ],
+      "summary_en": "AI agents could shrink hundred-person creative projects to tiny teams",
+      "summary_zh": "AI 智能体或让两三人完成过去上百人的创意项目",
+      "slang": [
+        {
+          "term": "prototyping",
+          "definition_en": "Making an early version of an idea to test and refine it.",
+          "definition_zh": "快速做出初步成品，用来验证和改进想法。"
+        },
+        {
+          "term": "indie producer",
+          "definition_en": "A creator or small team producing work independently of a major studio.",
+          "definition_zh": "独立于大型制作公司的个人创作者或小团队。"
+        },
+        {
+          "term": "distribution",
+          "definition_en": "The channels and methods used to reach customers or audiences.",
+          "definition_zh": "把产品或作品送到目标用户手中的渠道和能力。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "agents",
+          "ipa": "/ˈeɪdʒənts/",
+          "definition_zh": "AI 智能体，能够自主规划并执行多步骤任务的软件系统。",
+          "example_zh": "他认为智能体的能力提升将改变游戏、动画、电影和建筑等行业的创作流程。"
+        },
+        {
+          "phrase": "at a fraction of the cost",
+          "ipa": "",
+          "definition_zh": "只需原来成本的一小部分。",
+          "example_zh": "他认为借助 AI，创作者可以用远低于以往的成本制作高质量内容。"
+        },
+        {
+          "phrase": "non-zero sum",
+          "ipa": "",
+          "definition_zh": "非零和的，指一方获益并不必然意味着另一方遭受等量损失。",
+          "example_zh": "他提醒读者，部分创意行业受消费者每日可投入时间的限制，未必像软件行业那样容易实现多方共同增长。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132346105824502059",
+          "text": "Gaming, animation, film, architecture, physical product design, marketing, and many other creative industries are about to undergo massive transformation because of what agents can now do. We now have the ability to get the highest quality content, produced at a fraction of the cost, and in a fraction of the time.\n\nWhile some of these categories don’t have the same non-zero sum aspects of software (people can only consume so much media or products per day), there are many lessons from software that will likely emerge in these categories as well:\n\n* The creative process will be changed forever. Every inkling of an idea will be prototyped instantly, and hundreds of variants will be iterated on to produce the best possible content. The storyboarding process on anything will be 10X faster and 10X richer in quality.\n\n* The quality levels will go up dramatically. Every decision about products is a trade-off on time and resources. Every shot in a film. Every scene in a game. And so on. Quality can now afford to go up 10X trivially. \n\n* Fantastic time to be an indie producer (assuming you can get distribution). Usually you have few advantages when you’re small in any of these industries because any project may take 10s or 100s of people. But now it may take just a couple, and being small means you can leverage the tools faster and burn any past processes much more easily. \n\n* Many new genres of media and content and products will be produced. Lots of niche ideas that could not have been explored before are now possible. Some will remain niches, but others will become mainstream where that would’ve been impossible before.\n\n* Experts with taste will always still get ahead the most. There will be tons of slop, but most of that will go away once the novelty subsides. People who make this their profession will still do most of the production, just far more of it now. The great thing is the people will amazing ideas and technical skills can do most of the stack, which means they have far more leverage than before.\n\nLots of implications of dramatically lowering the cost of the production of creative content with AI, and clearly there will be major industry changes as a result.",
+          "url": "https://x.com/levie/status/2132346105824502059",
+          "likes": 89,
+          "summary_en": "AI agents could transform creative industries by dramatically reducing production costs and timelines, enabling rapid experimentation, higher quality, and new genres. Independent creators stand to benefit particularly, though distribution and limited consumer attention remain constraints."
+        }
+      ]
+    },
+    {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "kind": "opinion",
+      "headline_zh": "AI 时代的护城河在判断力、专属知识库和自动化测试",
+      "headline_en": "Taste, proprietary knowledge and automated tests remain AI-era moats",
+      "points": [
+        {
+          "zh": "即使人人都能用 AI，个人判断力、主动执行力、团队知识和验证智能体输出的测试仍能形成优势。建议参照 gstack 搭建自己的 AI 工作流，用 gbrain 管理知识。",
+          "en": "Judgment, initiative, institutional knowledge and reliable checks on agent output can still set teams apart. He recommends building a personalized gstack-style AI workflow and using gbrain for knowledge management.",
+          "tweet_id": "2132175412239483178",
+          "url": "https://x.com/garrytan/status/2132175412239483178"
+        },
+        {
+          "zh": "gbrain 的开源版本可以自行部署，并接入现有的 AI 智能体。",
+          "en": "The open-source version of gbrain can be self-hosted and connected to existing AI agents.",
+          "tweet_id": "2132154384587100174",
+          "url": "https://x.com/garrytan/status/2132154384587100174"
+        }
+      ],
+      "summary_en": "Taste, proprietary knowledge and automated tests remain AI-era moats",
+      "summary_zh": "AI 时代的护城河在判断力、专属知识库和自动化测试",
+      "slang": [
+        {
+          "term": "moats",
+          "definition_en": "Lasting competitive advantages that are difficult for others to copy.",
+          "definition_zh": "竞争对手难以复制的长期优势，即护城河。"
+        },
+        {
+          "term": "agency",
+          "definition_en": "The ability to take initiative and turn intentions into action.",
+          "definition_zh": "主动做决定并推动事情落地的能力。"
+        },
+        {
+          "term": "skill files",
+          "definition_en": "Reusable instruction files that teach AI agents how to perform particular tasks.",
+          "definition_zh": "指导 AI 智能体完成特定任务的可复用指令文件。"
+        },
+        {
+          "term": "deterministic tests",
+          "definition_en": "Repeatable checks that give the same verdict for the same input.",
+          "definition_zh": "对相同输入始终给出相同判定的规则化测试。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "moats",
+          "ipa": "/moʊts/",
+          "definition_zh": "商业语境中的护城河，指竞争对手难以复制的持久优势。",
+          "example_zh": "他认为即使 AI 日益普及，个人品味、专属知识和自建测试体系仍能构成竞争壁垒。"
+        },
+        {
+          "phrase": "agency",
+          "ipa": "/ˈeɪdʒənsi/",
+          "definition_zh": "能动性，指自主作出判断并采取行动推动事情发展的能力。",
+          "example_zh": "他把主动决策和推动执行的能力列为 AI 时代个人仍然拥有的护城河之一。"
+        },
+        {
+          "phrase": "deterministic tests",
+          "ipa": "",
+          "definition_zh": "确定性测试，指在相同输入和条件下产生一致结果的测试。",
+          "example_zh": "他建议为智能体的输出建立自己的确定性测试，用可重复的标准判断结果是否合格。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132175412239483178",
+          "text": "This is a real thing\n\nAnd also... you still have moats. Your taste. Your agency. Your personal and company brain. Your own skill files. Your own deterministic tests for agent output. \n\nYou really should be making your own gstack. You should be using gbrain. https://t.co/eiWLn16vv2",
+          "url": "https://x.com/garrytan/status/2132175412239483178",
+          "likes": 2400,
+          "summary_en": null
+        },
+        {
+          "id": "2132175574269607979",
+          "text": "https://t.co/ahmNbtJwb0 is hosted or you can self-host the open source:\n\nhttps://t.co/yFpFU4pn5b",
+          "url": "https://x.com/garrytan/status/2132175574269607979",
+          "likes": 56,
+          "summary_en": null
+        },
+        {
+          "id": "2132154384587100174",
+          "text": "Here is the self hostable open source that works with your existing agents whatever it is\n\nhttps://t.co/yFpFU4pn5b",
+          "url": "https://x.com/garrytan/status/2132154384587100174",
+          "likes": 43,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "kind": "research",
+      "headline_zh": "哈佛计算机专业人数一年下降 25%，哲学专业增长",
+      "headline_en": "Harvard computer science majors fall 25% as philosophy gains students",
+      "points": [
+        {
+          "zh": "据《Harvard Magazine》报道，2025 至 2026 年，哈佛主修计算机科学的学生人数减少了 25%，同期主修哲学的人数上升。",
+          "en": "According to Harvard Magazine, the number of Harvard computer science majors fell 25% from 2025 to 2026, while philosophy attracted more students.",
+          "tweet_id": "2132319249083588905",
+          "url": "https://x.com/zarazhangrui/status/2132319249083588905"
+        }
+      ],
+      "summary_en": "Harvard computer science majors fall 25% as philosophy gains students",
+      "summary_zh": "哈佛计算机专业人数一年下降 25%，哲学专业增长",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "computer science majors",
+          "ipa": "",
+          "definition_zh": "主修计算机科学的大学生。",
+          "example_zh": "她援引《哈佛杂志》的数据，称哈佛主修计算机科学的学生人数从 2025 年到 2026 年下降了 25%，同期哲学专业人数有所增长。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132319249083588905",
+          "text": "Wow the number of computer science majors at Harvard has dropped 25% between 2025 and 2026\n\nWhereas the number of philosophy majors is growing\n\n(From Harvard Magazine) https://t.co/SzpDxyUHrw",
+          "url": "https://x.com/zarazhangrui/status/2132319249083588905",
+          "likes": 73,
+          "summary_en": null
+        },
+        {
+          "id": "2132219377592483942",
+          "text": "Two best books I read this year https://t.co/2flqxBzq4h",
+          "url": "https://x.com/zarazhangrui/status/2132219377592483942",
+          "likes": 72,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "kind": "opinion",
+      "headline_zh": "预测 2027 年 AI 将大规模重写底层技术架构",
+      "headline_en": "AI could begin rewriting core technology infrastructure at scale in 2027",
+      "points": [
+        {
+          "zh": "预测 2027 年企业将大量调用 AI 重写底层软件，同时消耗大量 token（模型处理的数据单位）修补现有系统的安全漏洞。他认为市场仍低估了这两类需求。",
+          "en": "He expects companies to spend huge volumes of AI tokens in 2027 rewriting foundational software and patching existing systems in the meantime. He believes markets still underestimate both sources of demand.",
+          "tweet_id": "2132287124024303811",
+          "url": "https://x.com/nikunj/status/2132287124024303811"
+        }
+      ],
+      "summary_en": "AI could begin rewriting core technology infrastructure at scale in 2027",
+      "summary_zh": "预测 2027 年 AI 将大规模重写底层技术架构",
+      "slang": [
+        {
+          "term": "tokens",
+          "definition_en": "Units of data processed or generated by AI models, often used to measure usage and cost.",
+          "definition_zh": "AI 模型处理或生成数据的基本单位，常用于衡量用量和费用。"
+        },
+        {
+          "term": "priced in",
+          "definition_en": "Already reflected in current market prices or valuations.",
+          "definition_zh": "市场价格或估值已经反映了某种预期。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "tokens",
+          "ipa": "/ˈtoʊkənz/",
+          "definition_zh": "词元，指大语言模型处理和生成文本时使用的基本单位。",
+          "example_zh": "他用大量消耗词元来指代大规模调用 AI，预测人类将借此重写底层技术架构并修补安全漏洞。"
+        },
+        {
+          "phrase": "stop gap",
+          "ipa": "",
+          "definition_zh": "权宜之计，指在长期解决方案就绪前暂时采用的措施。",
+          "example_zh": "他认为在底层技术架构完成重写之前，企业会先大量调用 AI 来防御攻击和修补漏洞。"
+        },
+        {
+          "phrase": "priced it in",
+          "ipa": "",
+          "definition_zh": "金融术语，指市场已将某项预期或风险反映在资产价格中。",
+          "example_zh": "他判断市场虽然已经意识到 AI 将重塑技术基础设施，但资产价格尚未充分体现这一变化。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132128800985203068",
+          "text": "Yo, what image model is this? \n\nparents-backyard-001 https://t.co/yh04f9T7mT",
+          "url": "https://x.com/nikunj/status/2132128800985203068",
+          "likes": 96,
+          "summary_en": null
+        },
+        {
+          "id": "2132287124024303811",
+          "text": "2027 is going to be the year where mankind will start using tokens to rewrite every single fundamental building block of technical architecture written by humans\n\nwhile simultaneously using a LOT of tokens to protect and patch companies from bad actors as a stop gap. \n\nI think the market understands this given events of the last few months, but still hasn’t truly priced it in yet.",
+          "url": "https://x.com/nikunj/status/2132287124024303811",
+          "likes": 51,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "kind": "chatter",
+      "headline_zh": "分享 Every 的实验详情入口",
+      "headline_en": "Points readers to Every's experimental updates",
+      "points": [
+        {
+          "zh": "推荐到 Every 的 Frontier 动态栏目查看实验细节。",
+          "en": "He directs readers to Every's Frontier feed for experiment details.",
+          "tweet_id": "2132241730577506409",
+          "url": "https://x.com/danshipper/status/2132241730577506409"
+        }
+      ],
+      "summary_en": "Points readers to Every's experimental updates",
+      "summary_zh": "分享 Every 的实验详情入口",
+      "slang": [
+        {
+          "term": "evergreen tweet",
+          "definition_en": "A post that stays relevant long after it was published.",
+          "definition_zh": "过了很久再看依然适用的帖子。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "evergreen tweet",
+          "ipa": "",
+          "definition_zh": "常青推文，指过了很久仍然有现实意义或值得反复引用的推文。",
+          "example_zh": "他用这个表达评价链接中的推文，暗示其中的观点放到现在依然适用。"
+        },
+        {
+          "phrase": "frontier feed",
+          "ipa": "",
+          "definition_zh": "前沿动态信息流，指集中发布最新探索和实验进展的内容栏目。",
+          "example_zh": "他引导读者前往 Every 的前沿动态栏目，查看相关实验的具体细节。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132290190366613710",
+          "text": "evergreen tweet https://t.co/mAbWgHVShY",
+          "url": "https://x.com/danshipper/status/2132290190366613710",
+          "likes": 63,
+          "summary_en": null
+        },
+        {
+          "id": "2132242478661062772",
+          "text": "many such cases https://t.co/j1nVJXllgs",
+          "url": "https://x.com/danshipper/status/2132242478661062772",
+          "likes": 10,
+          "summary_en": null
+        },
+        {
+          "id": "2132241730577506409",
+          "text": "see experiment details on the @every frontier feed: https://t.co/Q7NLqHNDvY",
+          "url": "https://x.com/danshipper/status/2132241730577506409",
+          "likes": 4,
+          "summary_en": null
+        }
+      ]
+    }
+  ],
+  "podcasts": [
+    {
+      "name": "AI & I by Every",
+      "title": "Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried",
+      "url": "https://www.youtube.com/watch?v=8EVMh017XPk",
+      "summary_en": "When everyone can add features, products can easily lose coherence. Teams need a clear vision and firm boundaries to decide what belongs.",
+      "summary_zh": "人人都能给产品加功能，产品就更容易失去重点。团队需要明确产品愿景和边界，决定哪些功能值得做、哪些应该舍弃。"
+    }
+  ],
+  "blogs": [],
+  "vocab": [
+    {
+      "word": "assume",
+      "ipa": "/əˈsuːm/",
+      "pos": "verb",
+      "definition_en": "To accept something as true without having definite proof.",
+      "definition_zh": "假定，设想，在没有确凿证据的情况下认为某事成立。",
+      "synonyms": [
+        "suppose",
+        "presume",
+        "take for granted"
+      ],
+      "example_en": "If we assume that coding is solved, what skills will still matter?",
+      "example_zh": "如果我们假设编程问题已经解决，哪些技能仍然重要？"
+    },
+    {
+      "word": "narrate",
+      "ipa": "/nəˈreɪt/",
+      "pos": "verb",
+      "definition_en": "To tell a story or read a text aloud for an audience or recording.",
+      "definition_zh": "讲述，为有声书、影片等朗读或配旁白。",
+      "synonyms": [
+        "recount",
+        "tell",
+        "read aloud"
+      ],
+      "example_en": "The author decided to narrate the audiobook himself.",
+      "example_zh": "作者决定亲自朗读这本有声书。"
+    },
+    {
+      "word": "persistent",
+      "ipa": "/pərˈsɪstənt/",
+      "pos": "adj",
+      "definition_en": "Continuing over time, or remaining active or available across operations.",
+      "definition_zh": "持续的，持久的，在计算机领域也指能够持续运行或保留状态的。",
+      "synonyms": [
+        "continuous",
+        "lasting",
+        "enduring"
+      ],
+      "example_en": "The AI agent ran in persistent mode until it completed the task.",
+      "example_zh": "这个 AI 智能体以持续运行模式工作，直到完成任务。"
+    },
+    {
+      "word": "recreate",
+      "ipa": "/ˌriːkriˈeɪt/",
+      "pos": "verb",
+      "definition_en": "To create something again or reproduce the appearance or experience of something.",
+      "definition_zh": "重新创作，再现，复现某种场景或体验。",
+      "synonyms": [
+        "reproduce",
+        "reconstruct",
+        "replicate"
+      ],
+      "example_en": "The team used AI to recreate the atmosphere of a busy city.",
+      "example_zh": "团队利用 AI 再现了繁忙都市的氛围。"
+    },
+    {
+      "word": "stiff",
+      "ipa": "/stɪf/",
+      "pos": "adj",
+      "definition_en": "Moving or behaving in a way that looks unnatural or lacks flexibility.",
+      "definition_zh": "僵硬的，生硬的，形容动作或表现不够自然。",
+      "synonyms": [
+        "rigid",
+        "awkward",
+        "wooden"
+      ],
+      "example_en": "The animation looks impressive, but the characters' movements are still a little stiff.",
+      "example_zh": "动画效果令人印象深刻，但角色的动作仍然有点僵硬。"
+    },
+    {
+      "word": "accomplish",
+      "ipa": "/əˈkɑːmplɪʃ/",
+      "pos": "verb",
+      "definition_en": "To successfully complete a task or achieve a goal, especially one requiring effort.",
+      "definition_zh": "完成，实现，尤其指通过努力达成某个目标。",
+      "synonyms": [
+        "achieve",
+        "complete",
+        "carry out"
+      ],
+      "example_en": "I ran five AI agents today, but what did I actually accomplish?",
+      "example_zh": "我今天运行了五个 AI 智能体，但我究竟取得了什么成果？"
+    },
+    {
+      "word": "context",
+      "ipa": "/ˈkɑːntekst/",
+      "pos": "noun",
+      "definition_en": "The surrounding information or circumstances needed to understand something correctly.",
+      "definition_zh": "上下文，背景信息，帮助正确理解某件事的相关情况。",
+      "synonyms": [
+        "background",
+        "circumstances",
+        "setting"
+      ],
+      "example_en": "An AI agent can make better decisions when it has access to the full project context.",
+      "example_zh": "当 AI 智能体能够获取完整的项目背景信息时，它就能做出更好的决策。"
+    },
+    {
+      "word": "influence",
+      "ipa": "/ˈɪnfluəns/",
+      "pos": "verb",
+      "definition_en": "To affect how something develops or how someone thinks or acts.",
+      "definition_zh": "影响，对事物的发展或他人的想法和行为产生作用。",
+      "synonyms": [
+        "affect",
+        "shape",
+        "sway"
+      ],
+      "example_en": "User feedback will influence which features we build next.",
+      "example_zh": "用户反馈将影响我们接下来开发哪些功能。"
+    }
+  ],
+  "quote": {
+    "text_en": "There is nothing so useless as doing efficiently that which should not be done at all.",
+    "text_zh": "没有什么比高效地做一件根本不该做的事更加无用。",
+    "author": "Peter F. Drucker"
+  },
+  "slang_glossary": [
+    {
+      "term": "persistent mode",
+      "definition_en": "An operating mode that allows an AI system to keep working on a task over an extended period.",
+      "definition_zh": "持续运行模式，允许 AI 系统长时间自主推进任务。"
+    },
+    {
+      "term": "agents",
+      "definition_en": "AI systems that can plan actions, use tools, and execute tasks toward a goal.",
+      "definition_zh": "AI 智能体，能够制定计划、调用工具并执行任务以达成目标的系统。"
+    },
+    {
+      "term": "vibe coding",
+      "definition_en": "Building software by describing what you want to AI and iterating on its output, often without closely inspecting the code.",
+      "definition_zh": "氛围编程，通过自然语言向 AI 描述需求并反复调整结果，通常不逐行检查生成的代码。"
+    },
+    {
+      "term": "self-healing software",
+      "definition_en": "Software that can detect and recover from certain failures automatically.",
+      "definition_zh": "自愈软件，能够自动检测并修复某些故障的软件。"
+    },
+    {
+      "term": "shipping",
+      "definition_en": "Releasing a product, feature, or update to users.",
+      "definition_zh": "交付，上线，将产品、功能或更新正式提供给用户。"
+    },
+    {
+      "term": "end-to-end testing",
+      "definition_en": "Testing an entire workflow from start to finish to verify that all components work together.",
+      "definition_zh": "端到端测试，模拟完整的用户操作流程，验证各个系统组件能否协同工作。"
+    },
+    {
+      "term": "prototyping",
+      "definition_en": "Creating an early version of a product to explore ideas and test assumptions.",
+      "definition_zh": "原型开发，制作产品的早期版本以探索想法并验证假设。"
+    },
+    {
+      "term": "indie producer",
+      "definition_en": "An independent creator or producer who works outside a major company or studio.",
+      "definition_zh": "独立制作人，不依附于大型公司或工作室开展创作的人。"
+    },
+    {
+      "term": "distribution",
+      "definition_en": "The channels and strategies used to get a product or content in front of its intended audience.",
+      "definition_zh": "分发与触达，通过各种渠道和策略将产品或内容传递给目标用户。"
+    },
+    {
+      "term": "moats",
+      "definition_en": "Durable competitive advantages that make a business difficult to challenge or imitate.",
+      "definition_zh": "商业护城河，使竞争对手难以模仿或超越的持久竞争优势。"
+    },
+    {
+      "term": "agency",
+      "definition_en": "The ability and willingness to act independently, make decisions, and shape outcomes.",
+      "definition_zh": "主观能动性，自主决策、主动行动并影响结果的能力与意愿。"
+    },
+    {
+      "term": "skill files",
+      "definition_en": "Files containing reusable instructions, procedures, or resources that guide AI agents through specific tasks.",
+      "definition_zh": "技能文件，包含可复用的操作指令、流程或资源，用于指导 AI 智能体完成特定任务。"
+    },
+    {
+      "term": "deterministic tests",
+      "definition_en": "Tests that consistently produce the same result under the same inputs and conditions.",
+      "definition_zh": "确定性测试，在相同输入和条件下始终产生相同结果的测试。"
+    },
+    {
+      "term": "tokens",
+      "definition_en": "Units of text, such as words, word fragments, or punctuation, that language models process.",
+      "definition_zh": "词元，语言模型处理文本的基本单位，可以是单词、单词片段或标点符号等。"
+    },
+    {
+      "term": "priced in",
+      "definition_en": "Already reflected in a market price or, more broadly, accounted for in existing expectations.",
+      "definition_zh": "已被计入价格，引申为某个因素已经被市场或人们的预期充分考虑。"
+    },
+    {
+      "term": "evergreen tweet",
+      "definition_en": "A social media post that remains relevant and useful long after publication.",
+      "definition_zh": "常青推文，发布很久之后仍具有价值和传播力的内容。"
+    },
+    {
+      "term": "spill the tea",
+      "definition_en": "To share gossip, juicy details, or previously undisclosed information.",
+      "definition_zh": "爆料，聊八卦，透露鲜为人知的内幕或趣闻。"
+    },
+    {
+      "term": "pod",
+      "definition_en": "An informal abbreviation for a podcast or podcast episode.",
+      "definition_zh": "播客或单期播客节目的非正式简称。"
+    },
+    {
+      "term": "DMs",
+      "definition_en": "Short for direct messages, private messages exchanged on a social media platform.",
+      "definition_zh": "私信，社交媒体平台上用户之间的非公开消息。"
+    },
+    {
+      "term": "DMs open",
+      "definition_en": "A social media setting or invitation allowing other users to send private messages freely.",
+      "definition_zh": "开放私信，表示允许其他用户直接发送私人消息。"
+    },
+    {
+      "term": "hand out",
+      "definition_en": "To distribute something to multiple people, often for free.",
+      "definition_zh": "分发，派发，通常指免费发放物品或兑换码。"
+    },
+    {
+      "term": "at cost",
+      "definition_en": "Sold at the cost of producing or supplying an item, without adding a profit margin.",
+      "definition_zh": "按成本价出售，不额外加价赚取利润。"
+    },
+    {
+      "term": "synced",
+      "definition_en": "Short for synchronized, meaning that different versions or systems have been brought into alignment.",
+      "definition_zh": "已同步，指不同版本或系统中的内容已经保持一致。"
+    },
+    {
+      "term": "ported",
+      "definition_en": "Adapted or transferred from one platform, system, or format to another.",
+      "definition_zh": "已移植，将内容或软件从一种平台、系统或格式迁移到另一种。"
+    },
+    {
+      "term": "coding is solved",
+      "definition_en": "A hypothetical claim that AI can handle programming so effectively that writing code is no longer a major obstacle.",
+      "definition_zh": "「编程问题已解决」，一种假设性说法，认为 AI 已能高效承担编程工作，使写代码不再是主要瓶颈。"
+    },
+    {
+      "term": "shots",
+      "definition_en": "Individual continuous camera views or segments of footage in a film or video.",
+      "definition_zh": "镜头，影视作品中一次连续拍摄或呈现的画面片段。"
+    },
+    {
+      "term": "Pro limit",
+      "definition_en": "The usage allowance or cap associated with a paid professional subscription plan.",
+      "definition_zh": "Pro 订阅套餐的使用额度或用量上限。"
+    },
+    {
+      "term": "at the end of the day",
+      "definition_en": "Ultimately, after everything has been considered, or literally when the working day ends.",
+      "definition_zh": "归根结底，说到底，也可以按字面理解为一天工作结束时。"
+    },
+    {
+      "term": "check things off",
+      "definition_en": "To mark tasks as completed on a list.",
+      "definition_zh": "勾掉待办事项，将任务标记为已完成。"
+    },
+    {
+      "term": "workbench",
+      "definition_en": "A digital workspace that brings together tasks, tools, and project information.",
+      "definition_zh": "数字工作台，集中管理任务、工具和项目背景信息的工作空间。"
+    },
+    {
+      "term": "feature",
+      "definition_en": "A specific function or capability offered by a software product.",
+      "definition_zh": "产品功能，软件产品提供的某项具体能力。"
+    },
+    {
+      "term": "user feedback",
+      "definition_en": "Comments, suggestions, and reactions from people who use a product.",
+      "definition_zh": "用户反馈，用户在使用产品后提出的评价、意见和建议。"
+    }
+  ],
+  "stats": {
+    "builders": 12,
+    "podcasts": 1,
+    "blogs": 0,
+    "totalTweets": 28,
+    "feedGeneratedAt": "2026-12-14T06:46:08.295Z"
+  }
+}
