@@ -1,0 +1,1196 @@
+{
+  "date": "2026-12-15",
+  "builders": [
+    {
+      "name": "Swyx",
+      "handle": "swyx",
+      "kind": "opinion",
+      "headline_zh": "电脑操作型 AI 半年前还被认为慢到需要新训练方法",
+      "headline_en": "Computer-use AI was considered slow enough to need a new training approach just six months ago.",
+      "points": [
+        {
+          "zh": "他指出，半年前电脑操作型 AI 的速度仍被认为是关键瓶颈，需要新的训练方法。",
+          "en": "He recalls that computer-use AI was seen as so slow six months ago that it called for a new training approach.",
+          "tweet_id": "2132643502832169199",
+          "url": "https://x.com/swyx/status/2132643502832169199"
+        }
+      ],
+      "summary_en": "Computer-use AI was considered slow enough to need a new training approach just six months ago.",
+      "summary_zh": "电脑操作型 AI 半年前还被认为慢到需要新训练方法",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "computer use",
+          "ipa": "",
+          "definition_zh": "指 AI 通过观察屏幕、操作鼠标和键盘来完成电脑任务的能力。",
+          "example_zh": "swyx 回顾了半年前的技术瓶颈，当时 AI 操作电脑的速度慢到让人认为必须改变训练方法。"
+        },
+        {
+          "phrase": "training paradigm",
+          "ipa": "",
+          "definition_zh": "训练范式，指指导模型训练的一整套基本思路和方法。",
+          "example_zh": "当时人们认为，要解决 AI 操作电脑速度过慢的问题，需要引入全新的训练范式。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132643502832169199",
+          "text": "6 months ago computer use was regarded as \"so slow\" that a new training paradigm was needed https://t.co/WAfPhKiK1c https://t.co/IjpZa1kh8N",
+          "url": "https://x.com/swyx/status/2132643502832169199",
+          "likes": 140,
+          "summary_en": null
+        },
+        {
+          "id": "2132549247279218938",
+          "text": "@trq212 @thsottiaux @xQc oh it was more complicated than a simple switch it looks like. different strengths https://t.co/yeMBVGOaQr",
+          "url": "https://x.com/swyx/status/2132549247279218938",
+          "likes": 5,
+          "summary_en": null
+        },
+        {
+          "id": "2132584322570076506",
+          "text": "@pangram https://t.co/ZaaWNNZSXx",
+          "url": "https://x.com/swyx/status/2132584322570076506",
+          "likes": 2,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Josh Woodward",
+      "handle": "joshwoodward",
+      "kind": "launch",
+      "headline_zh": "Gemini 推出免费智能体，可在同一对话中处理日常事务",
+      "headline_en": "Gemini launches a free agent for questions and background tasks in one ongoing thread.",
+      "points": [
+        {
+          "zh": "Gemini agent（智能体助手）开始在美国、加拿大、澳大利亚和韩国免费推出；用户可在持续的对话中提问、交办后台事务。",
+          "en": "The free Gemini agent is rolling out in the US, Canada, Australia, and South Korea. It keeps questions and background errands in one ongoing conversation.",
+          "tweet_id": "2132521071551402326",
+          "url": "https://x.com/joshwoodward/status/2132521071551402326"
+        }
+      ],
+      "summary_en": "Gemini launches a free agent for questions and background tasks in one ongoing thread.",
+      "summary_zh": "Gemini 推出免费智能体，可在同一对话中处理日常事务",
+      "slang": [
+        {
+          "term": "agentic harness",
+          "definition_en": "The software framework that lets an AI agent use tools and carry out tasks.",
+          "definition_zh": "让 AI 智能体调用工具、执行任务的软件框架。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "agent",
+          "ipa": "/ˈeɪdʒənt/",
+          "definition_zh": "智能体，指能够理解目标并自主执行任务的 AI 系统。",
+          "example_zh": "新版 Gemini 智能体既能回答即时问题，也能在后台替用户处理事务。"
+        },
+        {
+          "phrase": "one continuous thread",
+          "ipa": "",
+          "definition_zh": "一个持续延续的对话串，让多次交流共享同一段对话历史。",
+          "example_zh": "用户可以像给私人助理发消息一样，在同一个对话里持续提问和交办任务。"
+        },
+        {
+          "phrase": "chat harness",
+          "ipa": "",
+          "definition_zh": "围绕模型搭建的对话运行框架，负责组织上下文、工具调用和交互流程等。",
+          "example_zh": "团队正在内部测试升级版对话框架，说明普通聊天功能也在继续改进。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132521071551402326",
+          "text": "🎉 LAUNCH DAY\n\nThe new Gemini agent is one continuous thread, like texting a trusted assistant for quick questions and background errands. It's FREE and starting to roll out today across the US, Canada, Australia, and South Korea.\n\nWe’ve been using it for a while internally and with trusted testers, and it crossed an important threshold last week: when we temporarily turned it off, people complained and wanted it back. :)\n\nYour normal chats aren't going anywhere. They're still the best place for writing, coding, and deep work. And we’re already testing an upgraded chat harness internally that will match today's new agentic harness.\n\nEnjoy today’s big update!",
+          "url": "https://x.com/joshwoodward/status/2132521071551402326",
+          "likes": 4321,
+          "summary_en": "Google is rolling out a free Gemini agent that uses one continuous conversation for quick questions and background tasks across the US, Canada, Australia, and South Korea. Traditional chats remain available for writing, coding, and deep work, with an upgrade in testing."
+        }
+      ]
+    },
+    {
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "kind": "launch",
+      "headline_zh": "新功能先向 Pro 和 Business 100 开放，率先登陆 Mac",
+      "headline_en": "A new feature reaches Pro and Business 100 users first, starting on Mac.",
+      "points": [
+        {
+          "zh": "该功能向所有 Pro 和 Business 100 方案开放，节日期间也会给 Plus 用户部分使用额度；先支持 macOS，随后支持 Windows。",
+          "en": "The feature is available on Pro and Business 100 plans, with some Plus access planned over the holidays. It starts on macOS, with Windows to follow.",
+          "tweet_id": "2132558049995010532",
+          "url": "https://x.com/thsottiaux/status/2132558049995010532"
+        }
+      ],
+      "summary_en": "A new feature reaches Pro and Business 100 users first, starting on Mac.",
+      "summary_zh": "新功能先向 Pro 和 Business 100 开放，率先登陆 Mac",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "locked in",
+          "ipa": "",
+          "definition_zh": "网络俚语，表示进入高度专注、全力投入的状态。",
+          "example_zh": "他用旁白式的口吻调侃，48 天后的成果证明团队当时确实进入了全力冲刺的状态。"
+        },
+        {
+          "phrase": "compute intensive",
+          "ipa": "",
+          "definition_zh": "计算密集型的，指运行时需要消耗大量算力。",
+          "example_zh": "他提到新功能非常消耗算力，这也解释了为什么优先向部分高阶套餐用户开放。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132579380165849579",
+          "text": "48 days later\n\nNarrator: It turns out, they indeed had locked in. https://t.co/0oFXZ7LY5T",
+          "url": "https://x.com/thsottiaux/status/2132579380165849579",
+          "likes": 5815,
+          "summary_en": null
+        },
+        {
+          "id": "2132558049995010532",
+          "text": "Available on all Pro &amp; Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on MacOS, with Windows to follow.",
+          "url": "https://x.com/thsottiaux/status/2132558049995010532",
+          "likes": 2081,
+          "summary_en": null
+        },
+        {
+          "id": "2132557741764010469",
+          "text": "https://t.co/zixovW0m1S",
+          "url": "https://x.com/thsottiaux/status/2132557741764010469",
+          "likes": 1505,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "kind": "opinion",
+      "headline_zh": "Skydive 提速可能得益于模型直接理解音视频",
+      "headline_en": "Skydive's faster computer use may come from models that understand video and audio.",
+      "points": [
+        {
+          "zh": "他认为，Skydive（电脑操作型 AI）提速的关键是模型能直接理解视频和音频，并称 OpenAI 和 Gemini 如今都有这类能力。",
+          "en": "He attributes Skydive's faster computer use to models that understand video and audio, a capability he says OpenAI and Gemini now have.",
+          "tweet_id": "2132699950538805428",
+          "url": "https://x.com/petergyang/status/2132699950538805428"
+        },
+        {
+          "zh": "在《星际争霸 2》试玩中，Skydive 能打赢简单难度，可能能打赢中等难度，但输给困难难度；资源调度强于单位微操。",
+          "en": "In StarCraft II tests, Skydive beat Easy, might beat Medium, and lost to Hard. It handled economy management better than fine control of units.",
+          "tweet_id": "2132709803478905193",
+          "url": "https://x.com/petergyang/status/2132709803478905193"
+        }
+      ],
+      "summary_en": "Skydive's faster computer use may come from models that understand video and audio.",
+      "summary_zh": "Skydive 提速可能得益于模型直接理解音视频",
+      "slang": [
+        {
+          "term": "macro",
+          "definition_en": "High-level resource and production management in a strategy game.",
+          "definition_zh": "策略游戏中的资源和生产调度。"
+        },
+        {
+          "term": "micro",
+          "definition_en": "Fine control of individual units in a strategy game.",
+          "definition_zh": "策略游戏中对单个单位的精细操作。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "unlocked",
+          "ipa": "/ʌnˈlɑːkt/",
+          "definition_zh": "科技圈常用来表示某项突破使原本难以实现的能力成为可能。",
+          "example_zh": "他认为，能够理解视频和音频的模型是让 Skydive 更快操作电脑的关键突破。"
+        },
+        {
+          "phrase": "afaik",
+          "ipa": "",
+          "definition_zh": "As far as I know 的缩写，意为「据我所知」，用于限定判断的确定性。",
+          "example_zh": "他用这个缩写说明，据他了解，OpenAI 和 Gemini 都已经拥有这种模型。"
+        },
+        {
+          "phrase": "microing units",
+          "ipa": "",
+          "definition_zh": "即时战略游戏术语，指精细操控单个或少量作战单位。",
+          "example_zh": "他发现 Skydive 玩《星际争霸 2》时擅长宏观运营，但对具体单位的微操表现较差。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132699950538805428",
+          "text": "Ok so what unlocked Skydive's faster computer use are models that understand video and audio which afaik both OpenAI and Gemini now have https://t.co/e09RCsbprJ",
+          "url": "https://x.com/petergyang/status/2132699950538805428",
+          "likes": 19,
+          "summary_en": null
+        },
+        {
+          "id": "2132694300727406712",
+          "text": "You have to give credit to @FarzaTV and @heyclicky for pioneering this 6 months ago https://t.co/jZHNJTwzvL",
+          "url": "https://x.com/petergyang/status/2132694300727406712",
+          "likes": 8,
+          "summary_en": null
+        },
+        {
+          "id": "2132709803478905193",
+          "text": "Just played some more Starcraft 2 matches and Skydive can beat Easy and maybe Medium computer but dies to Hard. \n\nIt's good at macro but poor at microing units. Maybe I need to get the 500 plan to get Skydive fast mode.",
+          "url": "https://x.com/petergyang/status/2132709803478905193",
+          "likes": 5,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Nan Yu",
+      "handle": "thenanyu",
+      "kind": "chatter",
+      "headline_zh": "转发了两个链接",
+      "headline_en": "Shared two links.",
+      "points": [],
+      "summary_en": "Shared two links.",
+      "summary_zh": "转发了两个链接",
+      "slang": [],
+      "keywords": [],
+      "tweets": [
+        {
+          "id": "2132573016278401359",
+          "text": "https://t.co/L3Lzj48oBq https://t.co/x46LcF8WWy",
+          "url": "https://x.com/thenanyu/status/2132573016278401359",
+          "likes": 31,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Google Labs",
+      "handle": "GoogleLabs",
+      "kind": "chatter",
+      "headline_zh": "Google Labs 展示 ustwo 如何用 Pillowfort 制作游戏",
+      "headline_en": "Google Labs shows how ustwo used Pillowfort to make a game.",
+      "points": [
+        {
+          "zh": "Google Labs 分享设计工作室 ustwo 使用 Pillowfort（创作工具）制作游戏 Hoard 的幕后过程，并邀请用户试玩或改编。",
+          "en": "Google Labs shares a behind-the-scenes look at design studio ustwo making Hoard with its Pillowfort creation tool, and invites users to play or remix it.",
+          "tweet_id": "2132556447838007673",
+          "url": "https://x.com/GoogleLabs/status/2132556447838007673"
+        }
+      ],
+      "summary_en": "Google Labs shows how ustwo used Pillowfort to make a game.",
+      "summary_zh": "Google Labs 展示 ustwo 如何用 Pillowfort 制作游戏",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "what clicked",
+          "ipa": "",
+          "definition_zh": "指哪些设计或功能让人一下子理解、产生共鸣或觉得顺手。",
+          "example_zh": "Google Labs 希望通过观察真实设计工作室的使用过程，了解 Pillowfort 的哪些功能最能让设计师上手并认可。"
+        },
+        {
+          "phrase": "workflows",
+          "ipa": "/ˈwɝːkfloʊz/",
+          "definition_zh": "工作流，指完成一项工作所涉及的一系列步骤、工具和协作方式。",
+          "example_zh": "团队关注 Pillowfort 如何自然融入设计工作室已有的游戏开发流程。"
+        },
+        {
+          "phrase": "remix",
+          "ipa": "/ˌriːˈmɪks/",
+          "definition_zh": "在已有作品基础上进行修改、重组和二次创作。",
+          "example_zh": "用户可以在展示页面试玩 Hoard，也可以基于这款游戏改出自己的版本。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132556447838007673",
+          "text": "One of our favorite aspects of building Pillowfort was getting to partner with real design studios to see how they used the tool, what clicked, and how it could naturally integrate into their existing workflows.\n\nHere's behind the scenes with @ustwo building their game Hoard. To play or remix Hoard head to our showcase at  https://t.co/Xqf9q3DZxM",
+          "url": "https://x.com/GoogleLabs/status/2132556447838007673",
+          "likes": 200,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "kind": "launch",
+      "headline_zh": "bot 接入 Vercel 部署基础设施",
+      "headline_en": "bot gains support from Vercel's deployment infrastructure.",
+      "points": [
+        {
+          "zh": "rauchg 称，bot（AI 智能体界面）现可使用 Vercel 的部署基础设施，让一组智能体搭建并运营线上业务。",
+          "en": "rauchg says bot, an AI agent interface, now uses Vercel's deployment infrastructure so teams of agents can build and run online businesses.",
+          "tweet_id": "2132615010811851148",
+          "url": "https://x.com/rauchg/status/2132615010811851148"
+        }
+      ],
+      "summary_en": "bot gains support from Vercel's deployment infrastructure.",
+      "summary_zh": "bot 接入 Vercel 部署基础设施",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "agent interface",
+          "ipa": "",
+          "definition_zh": "智能体交互界面，指用户向 AI 智能体下达指令并获取结果的入口。",
+          "example_zh": "他将 bot 称为最佳智能体交互界面，并宣布它获得了 Vercel 的基础设施支持。"
+        },
+        {
+          "phrase": "deployment infrastructure",
+          "ipa": "",
+          "definition_zh": "部署基础设施，指支持软件发布、上线和持续运行的底层系统与服务。",
+          "example_zh": "Vercel 提供部署基础设施，让智能体构建的在线业务能够上线并承载访问流量。"
+        },
+        {
+          "phrase": "end-to-end",
+          "ipa": "/ˌend tə ˈend/",
+          "definition_zh": "端到端的，表示覆盖从起点到最终交付的完整流程。",
+          "example_zh": "他认为一组智能体可以承担在线业务从搭建到实际运营的整个过程。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132615010811851148",
+          "text": "The best agent interface, @bot, now supported by the best deployment infrastructure, @vercel. \n\nA team of @bot⁠s can now build and operate an end-to-end online business of *any kind*, at *any scale*. From one visitor to billions. https://t.co/JoCRFSY7Q9",
+          "url": "https://x.com/rauchg/status/2132615010811851148",
+          "likes": 1520,
+          "summary_en": null
+        },
+        {
+          "id": "2132663978543534086",
+          "text": "✅ ver · cél\n❌ vér · cel https://t.co/7zVqOQ0UhM",
+          "url": "https://x.com/rauchg/status/2132663978543534086",
+          "likes": 432,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Alex Albert",
+      "handle": "alexalbert__",
+      "kind": "opinion",
+      "headline_zh": "实时视觉 AI 有望成为动手实践的随身教练",
+      "headline_en": "Real-time visual AI could become a hands-on coach.",
+      "points": [
+        {
+          "zh": "他设想让 AI 通过摄像头观察操作，并实时指导焊接、高尔夫挥杆等实际技能。",
+          "en": "He imagines AI watching through a camera and coaching practical skills such as soldering or a golf swing in real time.",
+          "tweet_id": "2132636504531046574",
+          "url": "https://x.com/alexalbert__/status/2132636504531046574"
+        }
+      ],
+      "summary_en": "Real-time visual AI could become a hands-on coach.",
+      "summary_zh": "实时视觉 AI 有望成为动手实践的随身教练",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "talks you through",
+          "ipa": "",
+          "definition_zh": "通过口头讲解一步步指导某人完成具体操作。",
+          "example_zh": "他想象 AI 一边观察用户动手制作东西，一边用语音逐步指导操作。"
+        },
+        {
+          "phrase": "in realtime",
+          "ipa": "",
+          "definition_zh": "实时地，指系统在事件发生的同时进行处理并提供反馈。",
+          "example_zh": "他预测未来只需架起摄像头，AI 就能在用户焊接或挥杆的过程中即时提供指导。"
+        },
+        {
+          "phrase": "soldering",
+          "ipa": "/ˈsɑːdərɪŋ/",
+          "definition_zh": "软钎焊，指熔化焊料来连接金属部件的工艺，常用于电子制作。",
+          "example_zh": "他用焊接举例，说明视觉 AI 可以指导需要精细手部操作的实体技能。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132636504531046574",
+          "text": "This would have been my dream as a kid. An AI that watches you work and talks you through building whatever you want like you're tony stark\n\nSoon it'll be normal to prop up a camera and get coached in realtime on anything from soldering to your golf swing https://t.co/9F1J692Ohj",
+          "url": "https://x.com/alexalbert__/status/2132636504531046574",
+          "likes": 84,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "kind": "opinion",
+      "headline_zh": "AI 加速数字产出，企业护城河将转向信任与网络效应",
+      "headline_en": "As AI speeds up digital output, business moats may shift toward trust and network effects.",
+      "points": [
+        {
+          "zh": "levie 认为，AI 可能让软件、研究等数字产出的速度提升至少百倍，单靠这些产出将难以维持竞争优势。客户信任、用户网络、独有数据和监管经验等更难被同速复制。",
+          "en": "levie argues AI could speed up digital work by at least 100 times, weakening output itself as a moat. Customer trust, networks, proprietary data, and regulatory expertise may be harder to replicate.",
+          "tweet_id": "2132709049334734938",
+          "url": "https://x.com/levie/status/2132709049334734938"
+        }
+      ],
+      "summary_en": "As AI speeds up digital output, business moats may shift toward trust and network effects.",
+      "summary_zh": "AI 加速数字产出，企业护城河将转向信任与网络效应",
+      "slang": [
+        {
+          "term": "moat",
+          "definition_en": "A durable competitive advantage that protects a business.",
+          "definition_zh": "保护企业长期竞争优势的壁垒。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "moats",
+          "ipa": "/moʊts/",
+          "definition_zh": "商业护城河，指竞争对手难以复制、能够长期保护企业优势的因素。",
+          "example_zh": "他认为，随着 AI 大幅提升数字内容的生产速度，企业需要重新思考哪些优势能够长期抵御竞争。"
+        },
+        {
+          "phrase": "orders of magnitude faster",
+          "ipa": "",
+          "definition_zh": "快了多个数量级，通常意味着速度提升几十倍、上百倍甚至更多。",
+          "example_zh": "他假设软件、研究和设计等数字成果的生产速度将提升至少一百倍。"
+        },
+        {
+          "phrase": "digital output",
+          "ipa": "",
+          "definition_zh": "数字化产出，指以数字形式交付的软件、内容、研究成果等。",
+          "example_zh": "当竞争对手也能借助 AI 快速生产类似成果时，企业仅靠自身的数字化产出将很难维持竞争优势。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132709049334734938",
+          "text": "This post captures a big chunk of what moats will look like in the future. \n\nYou have to assume that the amount of time and effort it takes to process or produce anything digital is accelerated by at least 100X. Software, research, insights, cyber decisions, entertainment, manufacturing designs, and so on. \n\nAll of this will come out orders of magnitude faster than before, which means your moat can’t precisely just be the digital output of your organization as it often could have been in some areas in the past.\n\nIf that’s the case, then moats over the long run are things that can’t be accelerated at that rate for some other reason, like laws of physics issues, network efforts amongst users or customers, building trust with customers, amassing or acquiring large amounts of data, dealing with regulations or IP deeply, building unique expertise or insights based on customer feedback loops that can’t be captured in the models for some reason, and so on. \n\nFor now, AI can’t accelerate these areas nearly at the rate of anything digital. Over time, some of the strength of these moats will reduce, but in general it’s a safer bet than the alternatives. The key is to figure out which ones to hone.",
+          "url": "https://x.com/levie/status/2132709049334734938",
+          "likes": 123,
+          "summary_en": "If AI accelerates digital production by 100x or more, digital output alone will become a weaker competitive advantage. More durable moats will come from factors AI struggles to accelerate, including network effects, customer trust, proprietary data, regulatory expertise, and physical constraints."
+        }
+      ]
+    },
+    {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "kind": "chatter",
+      "headline_zh": "Garry Tan 邀请公众参加亚裔安全与司法讨论会",
+      "headline_en": "Garry Tan invites the public to a discussion on Asian American safety and justice.",
+      "points": [
+        {
+          "zh": "在粤菜厨师 Jacky Liang 遭袭身亡后，Garry Tan 邀请公众参加关于家属权益与亚裔美国人安全的免费讨论会，可现场或线上参加。",
+          "en": "Following the death of Cantonese chef Jacky Liang after an assault, Garry Tan invites people to a free in-person or online discussion about justice for his family and Asian American safety.",
+          "tweet_id": "2132569109779124531",
+          "url": "https://x.com/garrytan/status/2132569109779124531"
+        }
+      ],
+      "summary_en": "Garry Tan invites the public to a discussion on Asian American safety and justice.",
+      "summary_zh": "Garry Tan 邀请公众参加亚裔安全与司法讨论会",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "prosecutor",
+          "ipa": "/ˈprɑːsɪkjuːtər/",
+          "definition_zh": "检察官，指代表政府对刑事案件提起公诉的法律专业人员。",
+          "example_zh": "圣克拉拉县检察官 Paul Jhin 将参与讨论，探讨如何为受害者家庭伸张正义。"
+        },
+        {
+          "phrase": "survivors of violence",
+          "ipa": "",
+          "definition_zh": "暴力事件幸存者，强调当事人经历暴力后仍继续生活的身份。",
+          "example_zh": "活动邀请了湾区亲历暴力事件的幸存者，让他们参与有关亚裔美国人安全的公共讨论。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132569109779124531",
+          "text": "Jacky Liang was a 42-year-old father and Cantonese chef. He was on his way home from an 11-hour shift when he was beaten on a Brooklyn subway platform. He died nine days later.\n\nWhat does justice look like for his family? And how do we make sure Asian Americans are protected?\n\nTonight at 7 PM Pacific, join Dion Lim, the Liang family's attorney Jennifer Wu, Santa Clara County prosecutor Paul Jhin and Bay Area survivors of violence at the Commonwealth Club in San Francisco.\n\nFree to attend in person or online.",
+          "url": "https://x.com/garrytan/status/2132569109779124531",
+          "likes": 1149,
+          "summary_en": "Following the fatal assault of Cantonese chef Jacky Liang on a Brooklyn subway platform, a free public forum in San Francisco will discuss justice for his family and how to better protect Asian Americans from violence."
+        },
+        {
+          "id": "2132569192792748211",
+          "text": "Register for free here\n\nhttps://t.co/ZKxcG8J9br",
+          "url": "https://x.com/garrytan/status/2132569192792748211",
+          "likes": 25,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Matt Turck",
+      "handle": "mattturck",
+      "kind": "opinion",
+      "headline_zh": "求职者用 AI 列谈判清单，推高薪酬与合同要求",
+      "headline_en": "AI-generated negotiation checklists are raising candidates' compensation demands.",
+      "points": [
+        {
+          "zh": "mattturck 观察到，求职者会让 AI 列出录用条件中所有值得争取的项目，使薪酬金额和其他条款的谈判要求增加。",
+          "en": "mattturck observes candidates asking AI for every item they should negotiate in an offer, increasing demands on both pay and other terms.",
+          "tweet_id": "2132569245603045706",
+          "url": "https://x.com/mattturck/status/2132569245603045706"
+        }
+      ],
+      "summary_en": "AI-generated negotiation checklists are raising candidates' compensation demands.",
+      "summary_zh": "求职者用 AI 列谈判清单，推高薪酬与合同要求",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "comp negotiations",
+          "ipa": "",
+          "definition_zh": "薪酬谈判，其中 comp 是 compensation 的职场简称，涵盖工资、股权和福利等。",
+          "example_zh": "他观察到，求职者开始利用 AI 整理薪酬谈判时可以争取的各项条件。"
+        },
+        {
+          "phrase": "inflation in terms",
+          "ipa": "",
+          "definition_zh": "指谈判中提出的合同条件不断增多或要求不断提高。",
+          "example_zh": "AI 生成的完整清单让候选人除了要求更高薪酬，还会争取更多非现金待遇和合同权益。"
+        },
+        {
+          "phrase": "compounding at scale",
+          "ipa": "",
+          "definition_zh": "指业务达到较大规模后，增长成果仍能持续累积并产生复利效应。",
+          "example_zh": "他称赞 ClickHouse 的业务在已经具备相当规模的情况下，仍能加速增长并不断累积增长优势。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132486500084494343",
+          "text": "Truly a thing of beauty when a business keeps accelerating and compounding at scale.  Congrats @ceo_clickhouse and team. https://t.co/4z98KiXvYj",
+          "url": "https://x.com/mattturck/status/2132486500084494343",
+          "likes": 51,
+          "summary_en": null
+        },
+        {
+          "id": "2132569245603045706",
+          "text": "Observed: in comp negotiations, candidates now clearly ask AI to \"write an email with every single thing I should be asking for in my offer\", leading to inflation in terms (as well as $)\n\nIt was a lot more fun when capital could just abuse unknowing labor &lt;sigh&gt;",
+          "url": "https://x.com/mattturck/status/2132569245603045706",
+          "likes": 37,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "kind": "chatter",
+      "headline_zh": "分享作品的分步教程和视频",
+      "headline_en": "Shared a step-by-step tutorial and video for a project.",
+      "points": [
+        {
+          "zh": "她分享了制作作品的分步教程。",
+          "en": "She shared a step-by-step tutorial for making her project.",
+          "tweet_id": "2132711008917688417",
+          "url": "https://x.com/zarazhangrui/status/2132711008917688417"
+        }
+      ],
+      "summary_en": "Shared a step-by-step tutorial and video for a project.",
+      "summary_zh": "分享作品的分步教程和视频",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "Step-by-step tutorial",
+          "ipa": "",
+          "definition_zh": "分步教程，按照实际操作顺序逐一讲解完成方法。",
+          "example_zh": "她分享了一个详细拆解项目制作过程的教程，并提供了 YouTube 视频链接。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132707199801819352",
+          "text": "https://t.co/8UwBYBxLHn https://t.co/mEG5Z28kyU",
+          "url": "https://x.com/zarazhangrui/status/2132707199801819352",
+          "likes": 76,
+          "summary_en": null
+        },
+        {
+          "id": "2132711008917688417",
+          "text": "Step-by-step tutorial on how I made this: https://t.co/7mncnXmnJt",
+          "url": "https://x.com/zarazhangrui/status/2132711008917688417",
+          "likes": 14,
+          "summary_en": null
+        },
+        {
+          "id": "2132711133861847322",
+          "text": "Watch on YouTube: https://t.co/Tzc6TiPE6S",
+          "url": "https://x.com/zarazhangrui/status/2132711133861847322",
+          "likes": 9,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "kind": "chatter",
+      "headline_zh": "Sky 团队的新成果让 nikunj 期待上手",
+      "headline_en": "nikunj is eager to try a new release from the Sky team.",
+      "points": [
+        {
+          "zh": "nikunj 称 AriX 和 Sky 团队带来了他期待的产品，表示想尽快试用。",
+          "en": "nikunj says AriX and the Sky team have delivered a product he had been waiting for and that he is eager to try.",
+          "tweet_id": "2132622765471719935",
+          "url": "https://x.com/nikunj/status/2132622765471719935"
+        }
+      ],
+      "summary_en": "nikunj is eager to try a new release from the Sky team.",
+      "summary_zh": "Sky 团队的新成果让 nikunj 期待上手",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "magic box",
+          "ipa": "",
+          "definition_zh": "比喻能以简单方式实现令人惊叹功能、内部机制又不直观的产品。",
+          "example_zh": "他把 Sky 团队交付的新产品称为「魔法盒子」，表达对其能力的期待和好奇。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132622765471719935",
+          "text": "The magic box has finally arrived.. \n\nAnd its no surprise its @AriX and the Sky team that have delivered it. \n\nCan’t wait to try this out! \n\nFull post from Oct 24: https://t.co/DOiGK70JWQ https://t.co/LRa1Kfkwt6 https://t.co/AeHS90Le87",
+          "url": "https://x.com/nikunj/status/2132622765471719935",
+          "likes": 16,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Peter Steinberger",
+      "handle": "steipete",
+      "kind": "opinion",
+      "headline_zh": "Astra 原生理解音视频，有望让应用更快更便宜",
+      "headline_en": "Astra's native audio and video understanding could make applications faster and cheaper.",
+      "points": [
+        {
+          "zh": "steipete 认为，Astra 直接理解音视频后，许多应用无需依赖转录等间接处理，效果、速度和成本都有望改善。",
+          "en": "steipete argues that Astra's direct audio and video understanding can improve many applications' quality, speed, and cost without relying on transcription.",
+          "tweet_id": "2132570587646365909",
+          "url": "https://x.com/steipete/status/2132570587646365909"
+        }
+      ],
+      "summary_en": "Astra's native audio and video understanding could make applications faster and cheaper.",
+      "summary_zh": "Astra 原生理解音视频，有望让应用更快更便宜",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "natively",
+          "ipa": "/ˈneɪtɪvli/",
+          "definition_zh": "原生地，指系统本身直接具备某种能力，无需额外转换或变通处理。",
+          "example_zh": "Astra 可以直接理解音频和视频，因此许多应用有望降低延迟和成本。"
+        },
+        {
+          "phrase": "transcription",
+          "ipa": "/trænˈskrɪpʃən/",
+          "definition_zh": "转录，指将语音内容转换成文字的过程。",
+          "example_zh": "他指出 Astra 无需依赖先把音频转成文字的中间步骤，就能理解音视频内容。"
+        },
+        {
+          "phrase": "use cases",
+          "ipa": "",
+          "definition_zh": "应用场景，指某项技术能够解决的具体问题或满足的实际需求。",
+          "example_zh": "他认为，Astra 的原生音视频理解能力能让许多已有应用场景同时受益于性能提升和成本下降。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132570587646365909",
+          "text": "There are so many use cases that just got significantly better, faster and cheaper now that Astra understands audio and video natively, instead of relying on tricks or transcription. This is just the start. https://t.co/nCqPrhoBtv",
+          "url": "https://x.com/steipete/status/2132570587646365909",
+          "likes": 2407,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "kind": "opinion",
+      "headline_zh": "AI 让名人评论文章的代笔成本更低",
+      "headline_en": "AI makes ghostwriting celebrity opinion pieces cheaper.",
+      "points": [
+        {
+          "zh": "danshipper 认为，名人评论文章长期存在代笔现象，AI 只是降低了代笔成本。",
+          "en": "danshipper argues that prominent people's opinion pieces have long been ghostwritten; AI simply lowers the cost.",
+          "tweet_id": "2132616806405726342",
+          "url": "https://x.com/danshipper/status/2132616806405726342"
+        }
+      ],
+      "summary_en": "AI makes ghostwriting celebrity opinion pieces cheaper.",
+      "summary_zh": "AI 让名人评论文章的代笔成本更低",
+      "slang": [
+        {
+          "term": "vibe check",
+          "definition_en": "A quick, subjective first impression.",
+          "definition_zh": "基于初步体验的主观感受。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "vibe check",
+          "ipa": "",
+          "definition_zh": "网络俚语，指凭直觉和实际体验做出的初步评价。",
+          "example_zh": "他用这个说法介绍自己对 OpenAI Skydive 的第一印象，带有轻松、主观的评测意味。"
+        },
+        {
+          "phrase": "op eds",
+          "ipa": "",
+          "definition_zh": "署名观点文章，通常由外部作者撰写并在媒体上发表个人见解。",
+          "example_zh": "他讨论的是以名人名义发表的观点文章，以及这类文章背后的实际写作方式。"
+        },
+        {
+          "phrase": "ghost written",
+          "ipa": "",
+          "definition_zh": "由他人代笔、以委托人名义发表的。",
+          "example_zh": "他认为名人的观点文章长期以来就有很大一部分由别人代写，AI 只是进一步降低了代笔成本。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132636143149887702",
+          "text": "my vibe check of Skydive from OpenAI: https://t.co/Uq4E1YwkNx",
+          "url": "https://x.com/danshipper/status/2132636143149887702",
+          "likes": 627,
+          "summary_en": null
+        },
+        {
+          "id": "2132616806405726342",
+          "text": "op eds by famous people have always been largely ghost written \n\nnow it’s just cheaper https://t.co/Fm3bQuKeL7",
+          "url": "https://x.com/danshipper/status/2132616806405726342",
+          "likes": 16,
+          "summary_en": null
+        },
+        {
+          "id": "2132646244057034927",
+          "text": "read our full take on @every: https://t.co/xjbqR3dBHL",
+          "url": "https://x.com/danshipper/status/2132646244057034927",
+          "likes": 3,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Aditya Agarwal",
+      "handle": "adityaag",
+      "kind": "opinion",
+      "headline_zh": "Apple 可能低估 AI 对软件生态的冲击",
+      "headline_en": "Apple may be underestimating AI's disruption of its software ecosystem.",
+      "points": [
+        {
+          "zh": "adityaag 认为，Apple 没看清 AI 正如何冲击其系统和应用生态，并批评 Siri 的语音转文字表现。",
+          "en": "adityaag argues Apple does not grasp how AI is disrupting its operating systems and apps, and criticizes Siri's speech-to-text performance.",
+          "tweet_id": "2132698868924170478",
+          "url": "https://x.com/adityaag/status/2132698868924170478"
+        },
+        {
+          "zh": "对于技术变化的意义和时间表，他认为眼下没人能准确判断，应等待更多事实出现。",
+          "en": "On what these shifts mean and when they will happen, he says nobody knows yet and more will become clear over time.",
+          "tweet_id": "2132617294014734762",
+          "url": "https://x.com/adityaag/status/2132617294014734762"
+        }
+      ],
+      "summary_en": "Apple may be underestimating AI's disruption of its software ecosystem.",
+      "summary_zh": "Apple 可能低估 AI 对软件生态的冲击",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "software/OS/app stack",
+          "ipa": "",
+          "definition_zh": "由软件、操作系统和应用程序等多个层级组成的技术体系。",
+          "example_zh": "他认为 Apple 可能低估了 AI 给整个软件和应用生态带来的变化。"
+        },
+        {
+          "phrase": "getting disrupted",
+          "ipa": "",
+          "definition_zh": "正在受到颠覆性冲击，指原有技术体系或商业模式被新技术深刻改变。",
+          "example_zh": "他认为 AI 已经在动摇 Apple 现有软件体系的运作方式，而公司可能尚未充分意识到影响程度。"
+        },
+        {
+          "phrase": "speech-to-text",
+          "ipa": "/ˌspiːtʃ tə ˈtekst/",
+          "definition_zh": "语音转文字，指通过自动语音识别技术将口语转换为文本。",
+          "example_zh": "他讽刺 SiriAI 连语音转文字都做不好，借此表达对 Apple 当前 AI 能力的不满。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132698868924170478",
+          "text": "I don't think Apple has any clue about how much their software/OS/app stack is getting disrupted right now.\n\nAnd yes sure, let's keep on talking about SiriAI which can't even do speech-to-text.",
+          "url": "https://x.com/adityaag/status/2132698868924170478",
+          "likes": 91,
+          "summary_en": null
+        },
+        {
+          "id": "2132617294014734762",
+          "text": "So much tech commentary is focused on \"What does it all mean?\", \"When will it happen?\" etc etc\n\nThe answer is \"No one knows, just chill, more will be revealed\".",
+          "url": "https://x.com/adityaag/status/2132617294014734762",
+          "likes": 16,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Sam Altman",
+      "handle": "sama",
+      "kind": "opinion",
+      "headline_zh": "Sam Altman 称 Skydive 速度快，顺利运行时令人惊艳",
+      "headline_en": "Sam Altman says Skydive feels remarkably fast when it works well.",
+      "points": [
+        {
+          "zh": "Sam Altman 称 Skydive（电脑操作型 AI）速度很快，运行顺利时让人感觉能力大增，也让他看到技术继续进步的空间。",
+          "en": "Sam Altman says Skydive is very fast and feels empowering when it works well, underscoring how much room technology has to improve.",
+          "tweet_id": "2132570430586376613",
+          "url": "https://x.com/sama/status/2132570430586376613"
+        }
+      ],
+      "summary_en": "Sam Altman says Skydive feels remarkably fast when it works well.",
+      "summary_zh": "Sam Altman 称 Skydive 速度快，顺利运行时令人惊艳",
+      "slang": [],
+      "keywords": [],
+      "tweets": [
+        {
+          "id": "2132570430586376613",
+          "text": "Skydive is very fast and when it works well you feel like a superhero.\n\nIt is a small reminder of how much better technology can get.",
+          "url": "https://x.com/sama/status/2132570430586376613",
+          "likes": 16328,
+          "summary_en": null
+        },
+        {
+          "id": "2132515465570419164",
+          "text": "got some magic for you today! https://t.co/oxRJHVpNHe",
+          "url": "https://x.com/sama/status/2132515465570419164",
+          "likes": 10833,
+          "summary_en": null
+        },
+        {
+          "id": "2132547936395403413",
+          "text": "This is not our Christmas present, but I am nonetheless very very happy about it. https://t.co/oa8eH6Vtue",
+          "url": "https://x.com/sama/status/2132547936395403413",
+          "likes": 9934,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Claude",
+      "handle": "claudeai",
+      "kind": "launch",
+      "headline_zh": "Claude 推出可按描述生成的手机桌面小组件",
+      "headline_en": "Claude launches phone home-screen widgets built from a description.",
+      "points": [
+        {
+          "zh": "用户描述想查看的内容，Claude 就能生成主屏幕小组件；组件可连接应用并持续更新，现已在 iOS 和 Android 测试。",
+          "en": "Users can describe a home-screen widget for Claude to build. It can draw from a connected app and stay updated, and is now in beta on iOS and Android.",
+          "tweet_id": "2132534213522149429",
+          "url": "https://x.com/claudeai/status/2132534213522149429"
+        },
+        {
+          "zh": "Android 小组件还支持滚动浏览和直接输入，例如查看会议安排或按货架分类购物清单。",
+          "en": "Android widgets also support scrolling and text input, such as browsing meetings or sorting a grocery list by aisle.",
+          "tweet_id": "2132534216324006208",
+          "url": "https://x.com/claudeai/status/2132534216324006208"
+        },
+        {
+          "zh": "测试版面向 Pro、Max 和 Ultra 用户，要求 iOS 26.4 或更新版本，或 Android 12 或更新版本。",
+          "en": "The beta is available on Pro, Max, and Ultra plans with iOS 26.4 or later or Android 12 or later.",
+          "tweet_id": "2132534218920202273",
+          "url": "https://x.com/claudeai/status/2132534218920202273"
+        }
+      ],
+      "summary_en": "Claude launches phone home-screen widgets built from a description.",
+      "summary_zh": "Claude 推出可按描述生成的手机桌面小组件",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "Home Screen widgets",
+          "ipa": "",
+          "definition_zh": "手机主屏幕小组件，可直接展示信息或提供快捷交互功能。",
+          "example_zh": "用户只需描述需求，Claude 就能生成会议备忘录、比赛计分板等主屏幕小组件。"
+        },
+        {
+          "phrase": "pull from",
+          "ipa": "",
+          "definition_zh": "在软件语境中指从指定的数据源获取信息。",
+          "example_zh": "Claude 创建的小组件可以从用户连接的应用中读取数据，持续更新显示内容。"
+        },
+        {
+          "phrase": "in beta",
+          "ipa": "",
+          "definition_zh": "处于测试阶段，表示功能已开放试用，仍可能调整或存在缺陷。",
+          "example_zh": "Claude 的小组件功能已在符合系统版本要求的 iOS 和 Android 设备上向指定套餐用户开放测试。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132534213522149429",
+          "text": "Make your own Home Screen widgets with Claude.\n\nDescribe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it. Widgets can pull from an app you connect and stay up to date.\n\nNow in beta on iOS and Android. https://t.co/4WcUa8cwRC",
+          "url": "https://x.com/claudeai/status/2132534213522149429",
+          "likes": 71925,
+          "summary_en": null
+        },
+        {
+          "id": "2132534216324006208",
+          "text": "On Android, you can also scroll through and type into the widgets you make with Claude. For example, scroll through your upcoming meetings, or type in your groceries and have them sorted by aisle. https://t.co/9TGiyy4JWA",
+          "url": "https://x.com/claudeai/status/2132534216324006208",
+          "likes": 1773,
+          "summary_en": null
+        },
+        {
+          "id": "2132534218920202273",
+          "text": "Widgets are in beta on Pro, Max, and Ultra plans, for iOS 26.4 or later and Android 12 or later.\n\nUpdate the Claude app and ask for a Home Screen widget to get started: https://t.co/mTkBzw4rqE",
+          "url": "https://x.com/claudeai/status/2132534218920202273",
+          "likes": 1246,
+          "summary_en": null
+        }
+      ]
+    }
+  ],
+  "podcasts": [
+    {
+      "name": "Unsupervised Learning",
+      "title": "Ep 99: What’s Next for AI Training Data: Synthetic Data, RL &amp; Owning Your Model",
+      "url": "https://www.youtube.com/watch?v=dL4GstJ-s-Y",
+      "summary_en": "The speaker argues that synthetic data has helped overcome the training-data bottleneck, challenging one part of Ilya's view.",
+      "summary_zh": "合成数据正帮助突破训练数据瓶颈；嘉宾认为，这一点挑战了 Ilya 的部分判断。"
+    }
+  ],
+  "blogs": [],
+  "vocab": [
+    {
+      "word": "paradigm",
+      "ipa": "/ˈpærədaɪm/",
+      "pos": "noun",
+      "definition_en": "A framework of ideas or methods that shapes how people approach a problem.",
+      "definition_zh": "范式；指导人们理解和解决问题的一套思维框架或方法体系。",
+      "synonyms": [
+        "framework",
+        "model",
+        "approach"
+      ],
+      "example_en": "Faster AI agents may require a completely new training paradigm.",
+      "example_zh": "要让 AI 智能体运行得更快，可能需要一种全新的训练范式。"
+    },
+    {
+      "word": "threshold",
+      "ipa": "/ˈθreʃhoʊld/",
+      "pos": "noun",
+      "definition_en": "The point at which a significant change begins to happen.",
+      "definition_zh": "临界点；某种显著变化开始发生的界限。",
+      "synonyms": [
+        "tipping point",
+        "boundary",
+        "critical point"
+      ],
+      "example_en": "The product crossed an important threshold when users started asking for it back.",
+      "example_zh": "当用户开始主动要求恢复使用时，这款产品跨过了一个重要的临界点。"
+    },
+    {
+      "word": "harness",
+      "ipa": "/ˈhɑːrnəs/",
+      "pos": "noun",
+      "definition_en": "A software framework that manages how a model or program operates and interacts with other components.",
+      "definition_zh": "运行框架；管理模型或程序如何运行以及如何与其他组件交互的软件系统。",
+      "synonyms": [
+        "framework",
+        "scaffolding",
+        "runtime environment"
+      ],
+      "example_en": "The new harness allows the AI model to use tools and recover from errors.",
+      "example_zh": "新的运行框架让 AI 模型能够调用工具并从错误中恢复。"
+    },
+    {
+      "word": "errand",
+      "ipa": "/ˈerənd/",
+      "pos": "noun",
+      "definition_en": "A small practical task, often involving a short trip or doing something for someone else.",
+      "definition_zh": "差事；日常琐事，通常指需要跑腿或替别人完成的小任务。",
+      "synonyms": [
+        "chore",
+        "task",
+        "small job"
+      ],
+      "example_en": "I asked my AI assistant to handle a few digital errands while I was in a meeting.",
+      "example_zh": "开会期间，我让 AI 助手帮我处理了几件线上琐事。"
+    },
+    {
+      "word": "pioneer",
+      "ipa": "/ˌpaɪəˈnɪr/",
+      "pos": "verb",
+      "definition_en": "To be among the first to develop or introduce a new idea, method, or technology.",
+      "definition_zh": "开创；率先开发或引入某种新理念、方法或技术。",
+      "synonyms": [
+        "introduce",
+        "originate",
+        "break new ground"
+      ],
+      "example_en": "The startup pioneered a new way for AI agents to learn from video.",
+      "example_zh": "这家初创公司率先开创了让 AI 智能体从视频中学习的新方法。"
+    },
+    {
+      "word": "intensive",
+      "ipa": "/ɪnˈtensɪv/",
+      "pos": "adj",
+      "definition_en": "Requiring a large amount of a particular resource, effort, or activity.",
+      "definition_zh": "密集的；需要大量投入某种资源或精力的。",
+      "synonyms": [
+        "demanding",
+        "resource-heavy",
+        "laborious"
+      ],
+      "example_en": "Processing long videos in real time is computationally intensive.",
+      "example_zh": "实时处理长视频需要消耗大量计算资源。"
+    },
+    {
+      "word": "integrate",
+      "ipa": "/ˈɪntɪɡreɪt/",
+      "pos": "verb",
+      "definition_en": "To combine something with an existing system so that they work together effectively.",
+      "definition_zh": "整合；使某个事物融入现有系统并与之有效协作。",
+      "synonyms": [
+        "incorporate",
+        "combine",
+        "embed"
+      ],
+      "example_en": "Designers prefer tools that integrate naturally into their existing workflows.",
+      "example_zh": "设计师更喜欢能够自然融入现有工作流程的工具。"
+    },
+    {
+      "word": "unlock",
+      "ipa": "/ʌnˈlɑːk/",
+      "pos": "verb",
+      "definition_en": "To make a previously unavailable capability, opportunity, or benefit accessible.",
+      "definition_zh": "解锁；使原本无法实现的能力、机会或价值成为可能。",
+      "synonyms": [
+        "enable",
+        "unleash",
+        "open up"
+      ],
+      "example_en": "Better video understanding could unlock faster and more reliable computer use.",
+      "example_zh": "更强的视频理解能力有望让 AI 更快速、更可靠地操作电脑。"
+    }
+  ],
+  "quote": {
+    "text_en": "The best way to predict the future is to invent it.",
+    "text_zh": "预测未来最好的方法，就是亲手创造它。",
+    "author": "Alan Kay"
+  },
+  "slang_glossary": [
+    {
+      "term": "computer use",
+      "definition_en": "The AI capability of operating a computer through its interface, including clicking, typing, and navigating applications.",
+      "definition_zh": "电脑操作能力，指 AI 通过点击、打字和切换应用等方式操作电脑界面的能力。"
+    },
+    {
+      "term": "training paradigm",
+      "definition_en": "A fundamental approach to how AI models are trained.",
+      "definition_zh": "训练范式，指训练 AI 模型所采用的基本方法和整体思路。"
+    },
+    {
+      "term": "AI agent",
+      "definition_en": "An AI system that can pursue goals by planning, using tools, and taking actions.",
+      "definition_zh": "AI 智能体，能够围绕目标制定计划、调用工具并执行操作的 AI 系统。"
+    },
+    {
+      "term": "continuous thread",
+      "definition_en": "A persistent conversation that carries context across multiple interactions.",
+      "definition_zh": "持续对话线程，让多次交流在同一个对话中延续上下文。"
+    },
+    {
+      "term": "background errands",
+      "definition_en": "Small tasks an AI assistant handles while the user focuses on something else.",
+      "definition_zh": "后台代办任务，指用户忙于其他事情时由 AI 助手处理的琐事。"
+    },
+    {
+      "term": "roll out",
+      "definition_en": "To introduce a product or feature to users, often gradually.",
+      "definition_zh": "逐步上线、分批开放新产品或功能。"
+    },
+    {
+      "term": "trusted testers",
+      "definition_en": "Selected users who receive early access to a product and provide feedback before wider release.",
+      "definition_zh": "受邀参与早期测试并提供反馈的可信用户。"
+    },
+    {
+      "term": "deep work",
+      "definition_en": "Focused, distraction-free work on cognitively demanding tasks.",
+      "definition_zh": "深度工作，指在不受干扰的情况下专注完成高认知负荷的任务。"
+    },
+    {
+      "term": "chat harness",
+      "definition_en": "The software framework that manages an AI model's conversational behavior, context, and available tools.",
+      "definition_zh": "对话运行框架，负责管理 AI 模型的对话行为、上下文和可用工具。"
+    },
+    {
+      "term": "agentic harness",
+      "definition_en": "The software infrastructure that enables an AI model to plan, execute actions, use tools, and manage multi-step tasks.",
+      "definition_zh": "智能体运行框架，为 AI 模型提供规划、执行、工具调用和多步骤任务管理能力。"
+    },
+    {
+      "term": "lock in",
+      "definition_en": "To become intensely focused and fully committed to achieving a goal.",
+      "definition_zh": "进入高度专注、全力以赴的状态，类似中文里的「认真起来了」或「进入状态了」。"
+    },
+    {
+      "term": "Narrator:",
+      "definition_en": "A meme format that uses an imaginary narrator to reveal what actually happened, often with humorous hindsight.",
+      "definition_zh": "网络梗，用「旁白」的口吻揭晓后续结果，常带有幽默、反转或事后调侃的意味。"
+    },
+    {
+      "term": "compute",
+      "definition_en": "Computational resources or processing capacity used to train or run AI models.",
+      "definition_zh": "算力，指训练或运行 AI 模型所需的计算资源与处理能力。"
+    },
+    {
+      "term": "compute-intensive",
+      "definition_en": "Requiring substantial computational resources to perform a task.",
+      "definition_zh": "算力密集型的，指完成任务需要消耗大量计算资源。"
+    },
+    {
+      "term": "AFAIK",
+      "definition_en": "Short for 'as far as I know', used to qualify a statement based on the speaker's current knowledge.",
+      "definition_zh": "「据我所知」的英文缩写，表示说话者对信息的掌握可能有限。"
+    },
+    {
+      "term": "give credit to",
+      "definition_en": "To publicly acknowledge someone's contribution or achievement.",
+      "definition_zh": "肯定某人的贡献，承认对方的功劳。"
+    },
+    {
+      "term": "macro",
+      "definition_en": "In strategy games, managing the economy, resources, production, and overall development.",
+      "definition_zh": "即时战略游戏中的宏观运营，包括资源管理、经济发展、生产和整体布局。"
+    },
+    {
+      "term": "micro",
+      "definition_en": "In strategy games, the precise control of individual units during combat. The verb form 'microing' describes performing these actions.",
+      "definition_zh": "即时战略游戏中的微操，指精细控制单个作战单位。「Microing」表示正在进行微操。"
+    },
+    {
+      "term": "dies to",
+      "definition_en": "Gaming slang for losing to or being defeated by a particular opponent or strategy.",
+      "definition_zh": "游戏用语，指打不过某个对手或败在某种战术之下。"
+    },
+    {
+      "term": "fast mode",
+      "definition_en": "A product setting that prioritizes faster responses or task execution.",
+      "definition_zh": "快速模式，优先提升响应速度或任务执行速度的产品设置。"
+    },
+    {
+      "term": "what clicked",
+      "definition_en": "What users intuitively understood, found appealing, or immediately saw value in.",
+      "definition_zh": "让用户一下子理解、产生共鸣或感受到价值的地方。"
+    },
+    {
+      "term": "moat",
+      "definition_en": "A durable competitive advantage that makes it difficult for rivals to compete with a business.",
+      "definition_zh": "商业护城河，指竞争对手难以复制或突破的长期竞争优势。"
+    },
+    {
+      "term": "vibe check",
+      "definition_en": "An informal, intuitive assessment of whether something feels right, appealing, or promising.",
+      "definition_zh": "凭直觉进行的快速判断，看看某件事是否对味、靠谱或有潜力。"
+    }
+  ],
+  "stats": {
+    "builders": 18,
+    "podcasts": 1,
+    "blogs": 0,
+    "totalTweets": 36,
+    "feedGeneratedAt": "2026-12-15T06:35:40.457Z"
+  }
+}
