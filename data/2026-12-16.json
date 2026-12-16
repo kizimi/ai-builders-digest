@@ -1,0 +1,1247 @@
+{
+  "date": "2026-12-16",
+  "builders": [
+    {
+      "name": "Swyx",
+      "handle": "swyx",
+      "kind": "chatter",
+      "headline_zh": "播客将讨论 TerminalBench、Harbor 与 ManifestHQ",
+      "headline_en": "A podcast will cover TerminalBench, Harbor, and ManifestHQ",
+      "points": [
+        {
+          "zh": "swyx 预告播客将讨论智能体评测工具 TerminalBench、Harbor，以及 ManifestHQ。",
+          "en": "swyx previewed a podcast discussion of agent evaluation tools TerminalBench and Harbor, plus ManifestHQ.",
+          "tweet_id": "2132969891343090109",
+          "url": "https://x.com/swyx/status/2132969891343090109"
+        }
+      ],
+      "summary_en": "A podcast will cover TerminalBench, Harbor, and ManifestHQ",
+      "summary_zh": "播客将讨论 TerminalBench、Harbor 与 ManifestHQ",
+      "slang": [
+        {
+          "term": "agent evals",
+          "definition_en": "Tests used to assess how well AI agents perform tasks.",
+          "definition_zh": "评估 AI 智能体完成任务能力的测试。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "on the pod",
+          "ipa": "",
+          "definition_zh": "播客圈的口语表达，指在播客节目中。",
+          "example_zh": "swyx 很期待在播客里聊聊 TerminalBench、Harbor 和 ManifestHQ 的崛起。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132969891343090109",
+          "text": "excited to cover the rise of TerminalBench, Harbor, and now @ManifestHQ on the pod! https://t.co/CXSQDLsWfV https://t.co/WWKJT1rIR1",
+          "url": "https://x.com/swyx/status/2132969891343090109",
+          "likes": 56,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Josh Woodward",
+      "handle": "joshwoodward",
+      "kind": "launch",
+      "headline_zh": "Google 推出可逐段修改音乐的 Lyria 4",
+      "headline_en": "Google rolls out Lyria 4 with editable music generation",
+      "points": [
+        {
+          "zh": "Lyria 4 可对生成音乐的分轨、曲风和歌词进行对话式修改，也能翻译人声、扩展片段；支持最长 5 分钟的 48kHz 音轨。",
+          "en": "Lyria 4 lets users edit stems, genres, and lyrics conversationally, translate vocals, and extend tracks. It supports 48 kHz audio up to five minutes.",
+          "tweet_id": "2132899782121365980",
+          "url": "https://x.com/joshwoodward/status/2132899782121365980"
+        },
+        {
+          "zh": "Gemini Decision 2 面向文本、音频和 PDF 分类，支持 256K 多模态上下文；公布的延迟中位数为 143 毫秒，输入价格为每百万 token 0.10 美元。",
+          "en": "Gemini Decision 2 classifies text, audio, and PDFs with a 256K multimodal context. Its stated median latency is 143 ms, with input priced at $0.10 per million tokens.",
+          "tweet_id": "2132967719947633087",
+          "url": "https://x.com/joshwoodward/status/2132967719947633087"
+        },
+        {
+          "zh": "一次灰度发布在覆盖率低于 50% 时修复了两个问题，现正加快推向全部用户。",
+          "en": "Two bugs were fixed while a rollout was below 50% coverage, and the rollout is now accelerating.",
+          "tweet_id": "2133035614996185445",
+          "url": "https://x.com/joshwoodward/status/2133035614996185445"
+        }
+      ],
+      "summary_en": "Google rolls out Lyria 4 with editable music generation",
+      "summary_zh": "Google 推出可逐段修改音乐的 Lyria 4",
+      "slang": [
+        {
+          "term": "stems",
+          "definition_en": "Separate audio tracks for elements such as vocals and instruments.",
+          "definition_zh": "人声、乐器等可分别编辑的音频分轨。"
+        },
+        {
+          "term": "inpainting",
+          "definition_en": "Regenerating a selected portion of existing content.",
+          "definition_zh": "重新生成现有内容中的指定片段。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "stems",
+          "ipa": "/stemz/",
+          "definition_zh": "音乐制作中的分轨，指可独立处理的人声、鼓组等音频部分。",
+          "example_zh": "Lyria 4 允许用户单独替换某个分轨，保留歌曲中其他满意的部分。"
+        },
+        {
+          "phrase": "inpainting",
+          "ipa": "/ˈɪnˌpeɪntɪŋ/",
+          "definition_zh": "生成式 AI 根据周围内容对指定区域进行局部补全或重绘的技术。",
+          "example_zh": "这里指对音乐中的某个片段进行局部重新生成，让它与前后的旋律自然衔接。"
+        },
+        {
+          "phrase": "duct-tape",
+          "ipa": "/ˈdʌkt teɪp/",
+          "definition_zh": "技术圈常用的动词，比喻用临时凑合的方式把多个组件拼接起来。",
+          "example_zh": "Josh 表示，有了 Gemini Decision 2，开发者就不用再把定制分类器和速度较慢的大模型勉强拼在一起完成评判任务。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132899782121365980",
+          "text": "🎉 Now rolling out: Lyria 4 (“Nano Banana for music”)\n\nLyria 4 evolves music generation into co-production. One bad bridge used to mean trashing a great chorus. But now you can now swap stems or genres, rewrite lyrics, translate vocals, or build around your own recordings without starting over. Try the full experience in @GoogleFlowMusic (https://t.co/GSccY9Gb8j) or the Gemini API.\n\nWhat’s new:\n- conversational editing of stems, genres, lyrics\n- studio-grade 48kHz tracks up to 5 minutes\n- lyric translation in 28 languages\n- turn a hummed melody into an instrument\n- inpainting and extending\n- co-created with artists",
+          "url": "https://x.com/joshwoodward/status/2132899782121365980",
+          "likes": 928,
+          "summary_en": "Google is rolling out Lyria 4, enabling conversational music editing, stem replacement, genre changes, and vocal translation across 28 languages without regenerating entire tracks. It supports 48kHz audio up to five minutes long through Google Flow Music and the Gemini API."
+        },
+        {
+          "id": "2132967719947633087",
+          "text": "🎉 Now rolling out: Gemini Decision 2\n\nDon’t duct-tape custom classifiers and slow LLMs just to grade text, audio, or PDFs. Gemini Decision 2 does it in one pass across 256K multimodal context, is now #1 on the Artificial Analysis Decision Index, and charges $0.10 for input and $0 for output. Build with it using the Gemini API, look for gemini-decision-2.\n\nWhat’s new:\n- SOTA decision model\n- much faster (143 ms median)\n- better accuracy",
+          "url": "https://x.com/joshwoodward/status/2132967719947633087",
+          "likes": 427,
+          "summary_en": "Google’s Gemini Decision 2 evaluates text, audio, and PDFs in a single pass with a 256K context window and 143ms median latency. It ranks first on the Artificial Analysis Decision Index and offers free output."
+        },
+        {
+          "id": "2133035614996185445",
+          "text": "Fixed two bugs overnight while holding at &lt;50% rollout, ramping up full speed now, thanks for the patience! https://t.co/6p6wAOOOOA https://t.co/IG3owFBj08",
+          "url": "https://x.com/joshwoodward/status/2133035614996185445",
+          "likes": 336,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "kind": "chatter",
+      "headline_zh": "展示 Skydive 搭配 GPT-6.3 Astra 的持续运行模式",
+      "headline_en": "Shows Skydive with GPT-6.3 Astra in persistent mode",
+      "points": [
+        {
+          "zh": "展示 Skydive 与 GPT-6.3 Astra 模型搭配使用的持续运行模式。",
+          "en": "Shows Skydive paired with GPT-6.3 Astra in persistent mode.",
+          "tweet_id": "2132943121143239029",
+          "url": "https://x.com/thsottiaux/status/2132943121143239029"
+        }
+      ],
+      "summary_en": "Shows Skydive with GPT-6.3 Astra in persistent mode",
+      "summary_zh": "展示 Skydive 搭配 GPT-6.3 Astra 的持续运行模式",
+      "slang": [
+        {
+          "term": "persistent mode",
+          "definition_en": "A mode intended to keep an AI session or task running over time.",
+          "definition_zh": "让 AI 会话或任务持续运行的模式。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "persistent mode",
+          "ipa": "",
+          "definition_zh": "持久运行模式，通常指系统能够持续运行或保留运行状态。",
+          "example_zh": "作者展示了 Skydive 搭配 GPT-6.3 Astra 在持久模式下运行的组合，未具体说明该模式如何维持状态。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132943121143239029",
+          "text": "Skydive + GPT-6.3 Astra in persistent mode",
+          "url": "https://x.com/thsottiaux/status/2132943121143239029",
+          "likes": 8305,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "kind": "opinion",
+      "headline_zh": "用 AI 做游戏，先验证玩法循环和成长感",
+      "headline_en": "AI game makers should validate gameplay and progression first",
+      "points": [
+        {
+          "zh": "用 AI 快速做游戏，先做出有趣的核心玩法循环和让玩家感到成长的机制，再用原型收集反馈；精美画面救不了无聊的游戏。",
+          "en": "Before building an AI assisted game, prototype a fun core gameplay loop and a sense of progression, then test them with players. Better graphics cannot fix dull gameplay.",
+          "tweet_id": "2132996647269605812",
+          "url": "https://x.com/petergyang/status/2132996647269605812"
+        }
+      ],
+      "summary_en": "AI game makers should validate gameplay and progression first",
+      "summary_zh": "用 AI 做游戏，先验证玩法循环和成长感",
+      "slang": [
+        {
+          "term": "vibe coding",
+          "definition_en": "Building software mainly by prompting AI to generate code.",
+          "definition_zh": "主要靠向 AI 描述需求来生成代码的开发方式。"
+        },
+        {
+          "term": "AI slop",
+          "definition_en": "A dismissive term for low-quality AI-generated content.",
+          "definition_zh": "对低质量 AI 生成内容的贬称。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "vibe code",
+          "ipa": "",
+          "definition_zh": "通过自然语言描述需求，让 AI 生成代码并凭效果不断调整的编程方式。",
+          "example_zh": "Peter 建议，在动手让 AI 写游戏代码之前，先想清楚玩家为什么会觉得好玩。"
+        },
+        {
+          "phrase": "Core loop",
+          "ipa": "",
+          "definition_zh": "游戏设计中的核心循环，即玩家反复进行并从中获得乐趣的一组行为。",
+          "example_zh": "他用角色扮演游戏中的探索、战斗、升级来说明核心循环，强调这套循环本身必须有趣。"
+        },
+        {
+          "phrase": "Progression",
+          "ipa": "/prəˈɡreʃən/",
+          "definition_zh": "游戏中的成长机制，让玩家随着投入增加而持续感受到进步。",
+          "example_zh": "获得经验值、积累金币和解锁技能树，都能让玩家在重复核心玩法时感受到成长。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132996647269605812",
+          "text": "I spent 3 years working on analytics + tooling and looking at the best Roblox games, before you vibe code anything you need to think about:\n\n1. Core loop: What is the central gameplay loop that makes the game fun? For example, in an RPG, it's explore -> fight -> upgrade. Without a fun core loop, you don't have a game.\n\n2. Progression: As players keep going through your core loop, how can they feel a sense of progression? In a RPG, that could be earning XP/coins, unlocking a skill tree, getting more levels, etc. Without progression, your game will be boring as hell no matter how good the graphics are.\n\nIf you're vibe coding a game you shouldn't run some loop to make the graphics as good as they can be (while the game is as boring as it can be), you should focus on nailing the above with some prototype first and getting it into the hands of players for feedback.\n\nI haven't played either xQc or poteto's games but 99% of the AI game slop I see on here don't have either of the above and are just optimized for graphics and engagement on X.",
+          "url": "https://x.com/petergyang/status/2132996647269605812",
+          "likes": 295,
+          "summary_en": "AI-assisted game developers should prioritize a fun core gameplay loop and meaningful progression before polishing graphics. Early prototypes and player feedback can help avoid visually impressive but boring games."
+        },
+        {
+          "id": "2133026644139106697",
+          "text": "I hope this superhero era of movies can end and we can go back to making classics like Gladiator, Last Samurai, Tombstone and the like.\n\nSuperhero AI CGI slop fest gets real old real fast - last good superhero movie I watched was Logan. https://t.co/0N9FmJK99L",
+          "url": "https://x.com/petergyang/status/2133026644139106697",
+          "likes": 163,
+          "summary_en": null
+        },
+        {
+          "id": "2133052013672091845",
+          "text": "Sus gmail sus https://t.co/UQfpl5xwPy",
+          "url": "https://x.com/petergyang/status/2133052013672091845",
+          "likes": 16,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Thariq",
+      "handle": "trq212",
+      "kind": "chatter",
+      "headline_zh": "Twitch 热门直播也在用 AI 写代码",
+      "headline_en": "Top Twitch streams are showing AI assisted coding",
+      "points": [
+        {
+          "zh": "trq212 注意到 Twitch 排名前两位的直播都在展示用 AI 辅助写代码。",
+          "en": "trq212 observed that the top two Twitch streams were showing AI assisted coding.",
+          "tweet_id": "2133000468104413515",
+          "url": "https://x.com/trq212/status/2133000468104413515"
+        }
+      ],
+      "summary_en": "Top Twitch streams are showing AI assisted coding",
+      "summary_zh": "Twitch 热门直播也在用 AI 写代码",
+      "slang": [
+        {
+          "term": "vibe coding",
+          "definition_en": "Building software mainly by prompting AI to generate code.",
+          "definition_zh": "主要靠向 AI 描述需求来生成代码的开发方式。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "vibe coding",
+          "ipa": "",
+          "definition_zh": "以自然语言指挥 AI 写代码、根据运行效果迭代的编程方式。",
+          "example_zh": "作者发现 Twitch 上排名前两位的直播都在展示 AI 辅助编程，凸显这种开发方式的观赏性和热度。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2133000468104413515",
+          "text": "The top two steams on Twitch are vibe coding https://t.co/Cw12LC7P5G",
+          "url": "https://x.com/trq212/status/2133000468104413515",
+          "likes": 3756,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Google Labs",
+      "handle": "GoogleLabs",
+      "kind": "launch",
+      "headline_zh": "Google Flow Music 现已开放 Lyria 4",
+      "headline_en": "Lyria 4 is now available in Google Flow Music",
+      "points": [
+        {
+          "zh": "Google 的音乐生成模型 Lyria 4 已上线 Google Flow Music。",
+          "en": "Google's music generation model Lyria 4 is now available in Google Flow Music.",
+          "tweet_id": "2132900886397796709",
+          "url": "https://x.com/GoogleLabs/status/2132900886397796709"
+        }
+      ],
+      "summary_en": "Lyria 4 is now available in Google Flow Music",
+      "summary_zh": "Google Flow Music 现已开放 Lyria 4",
+      "slang": [],
+      "keywords": [],
+      "tweets": [
+        {
+          "id": "2132900886397796709",
+          "text": "🎶 Lyria 4 is available now in Google Flow Music 🎵\n\n🎙️ Try it todayyyyy\n\n(note: this post is designed to be sung out loud to all of your friends, family, coworkers, etc) https://t.co/eLbpWxTyAv",
+          "url": "https://x.com/GoogleLabs/status/2132900886397796709",
+          "likes": 308,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "kind": "research",
+      "headline_zh": "Replit Missions 将自家大客户计费速度提升 9 倍",
+      "headline_en": "Replit Missions made billing nine times faster for major customers",
+      "points": [
+        {
+          "zh": "Replit Missions 优化了 Replit 自家的计费系统：最大客户的计费速度提升 9 倍，数据库写入减少 77%，并用 Lean 形式化证明计费计算正确。",
+          "en": "Replit Missions optimized Replit's billing system, making billing nine times faster for its largest customers and cutting database writes by 77%. It also formally verified the billing math in Lean.",
+          "tweet_id": "2132894608556486732",
+          "url": "https://x.com/amasad/status/2132894608556486732"
+        },
+        {
+          "zh": "amasad 称 Replit 内部几乎所有工作现在都在 Replit 上完成。",
+          "en": "amasad says nearly all work inside Replit is now done in Replit.",
+          "tweet_id": "2132897122131612024",
+          "url": "https://x.com/amasad/status/2132897122131612024"
+        },
+        {
+          "zh": "amasad 提出一个哲学问题：如果未来会有海量数字心智，人类为何恰好生活在它们诞生前夕？",
+          "en": "amasad poses a philosophical question about why we appear to live just before the creation of digital minds, if vastly many will eventually exist.",
+          "tweet_id": "2132865247400616144",
+          "url": "https://x.com/amasad/status/2132865247400616144"
+        }
+      ],
+      "summary_en": "Replit Missions made billing nine times faster for major customers",
+      "summary_zh": "Replit Missions 将自家大客户计费速度提升 9 倍",
+      "slang": [
+        {
+          "term": "dogfooding",
+          "definition_en": "Using one's own product for internal work.",
+          "definition_zh": "团队在内部工作中使用自己的产品。"
+        },
+        {
+          "term": "formal verification",
+          "definition_en": "Using mathematical proofs to check a system's correctness.",
+          "definition_zh": "用数学证明检验系统是否正确。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "Mega-bootstrapping",
+          "ipa": "/ˈmeɡə ˈbuːtˌstræpɪŋ/",
+          "definition_zh": "作者自创的夸张说法，指大规模利用自家产品来开发产品和支撑自身运营。",
+          "example_zh": "Replit 已经从用自家工具开发 Replit，发展到几乎所有内部工作都在 Replit 上完成。"
+        },
+        {
+          "phrase": "database writes",
+          "ipa": "",
+          "definition_zh": "数据库写入操作，即向数据库新增、修改或删除数据的操作。",
+          "example_zh": "作者称 Replit Missions 在优化内部计费系统时，将数据库写入次数减少了 77%。"
+        },
+        {
+          "phrase": "formally proved",
+          "ipa": "",
+          "definition_zh": "通过严格的形式化逻辑和数学推导证明某项结论成立。",
+          "example_zh": "作者称 Replit Missions 使用 Lean 对计费公式的正确性进行了形式化证明。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132865247400616144",
+          "text": "If the universe will eventually be teeming with an astronomical number of digital minds, why do we find ourselves alive at the precise moment we’re about to create the first one?",
+          "url": "https://x.com/amasad/status/2132865247400616144",
+          "likes": 3041,
+          "summary_en": null
+        },
+        {
+          "id": "2132897122131612024",
+          "text": "The number one question I get since starting Replit:\n\nIs Replit built with Replit?\n\nIt's even more radical now: Nearly all work at Replit is done in Replit.\n\nMega-bootstrapping. https://t.co/uvtJPgl7ct",
+          "url": "https://x.com/amasad/status/2132897122131612024",
+          "likes": 314,
+          "summary_en": null
+        },
+        {
+          "id": "2132894608556486732",
+          "text": "We asked Replit Missions to optimize our own billing infrastructure.\n\nIt made billing 9x faster for our biggest customers, reduced database writes by 77%, and formally proved the billing math correct in Lean. https://t.co/DUck0rwqEA",
+          "url": "https://x.com/amasad/status/2132894608556486732",
+          "likes": 140,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "kind": "opinion",
+      "headline_zh": "专为 AI 智能体设计的工具将重塑软件",
+      "headline_en": "Tools built for AI agents will reshape software",
+      "points": [
+        {
+          "zh": "levie 认为，现有软件按人类逐项操作设计，限制了智能体的速度和并行能力；当智能体成为主要用户，搜索、金融、编程等工具将围绕它们重新设计。",
+          "en": "levie argues that software designed for sequential human use slows agents down. As agents become primary users, tools across search, finance, coding, and other fields will be redesigned for speed and parallel work.",
+          "tweet_id": "2133084083085312409",
+          "url": "https://x.com/levie/status/2133084083085312409"
+        }
+      ],
+      "summary_en": "Tools built for AI agents will reshape software",
+      "summary_zh": "专为 AI 智能体设计的工具将重塑软件",
+      "slang": [
+        {
+          "term": "agent swarms",
+          "definition_en": "Multiple AI agents working on tasks in parallel.",
+          "definition_zh": "多个 AI 智能体并行协作完成任务。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "swarms of agents",
+          "ipa": "",
+          "definition_zh": "智能体集群，指大量同时执行任务或相互协作的 AI 智能体。",
+          "example_zh": "Levie 设想未来大量智能体会以远超人类的速度调用工具，迫使软件重新设计。"
+        },
+        {
+          "phrase": "serially",
+          "ipa": "/ˈsɪriəli/",
+          "definition_zh": "以串行方式执行，即按顺序逐个处理任务。",
+          "example_zh": "他认为许多现有工具沿用了人类逐步操作的方式，限制了智能体的执行效率。"
+        },
+        {
+          "phrase": "in parallel",
+          "ipa": "",
+          "definition_zh": "以并行方式同时执行多个任务。",
+          "example_zh": "智能体可以同时调用工具处理多项任务，因此专门面向智能体的软件需要支持更高程度的并行操作。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2133084083085312409",
+          "text": "Key point here. Literally almost everything we’re seeing with AI right now is still about agents leveraging the tools we already use. And they’re still insanely productive. But the speed bumps, inefficiencies, slowdowns are there because people can only do things serially, and agents have largely had to carry over these deficiencies.\n\nThings will actually start to get wild as a new crop of tools are built for a world where an agent is the main or *only* user of the service. When you have swarms of agents that use tools 100X faster (or in parallel) compared to people, everything will need to change.\n\nWe’re seeing signs of this in search, finance, infra, coding, 3D modeling, and other categories but the list will eventually be far longer. Cyber, manufacturing, life sciences, commerce, knowledge worker tools, and on and on. \n\nEssentially any area where agents can usefully parallelize work, and where that parallelization throughput is slowed down due to friction in tools that humans needed, will be rebuilt for agents. It may happen slowly and subtly, but agents will eventually prefer the tools built for them, and those will become better and better until they topple the historical ones.\n\nThe internet and software will largely be built primarily for agents to be productive over time.",
+          "url": "https://x.com/levie/status/2133084083085312409",
+          "likes": 11,
+          "summary_en": "Most AI agents still use tools designed for humans, limiting their speed and parallelism. Software built specifically for agents could eventually displace traditional tools across industries by removing these bottlenecks."
+        }
+      ]
+    },
+    {
+      "name": "Ryo Lu",
+      "handle": "ryolu_",
+      "kind": "launch",
+      "headline_zh": "一款地图场景作品新增渡轮与城镇，并推出 Mac 屏保",
+      "headline_en": "A map scene adds ferries and towns, plus a Mac screensaver",
+      "points": [
+        {
+          "zh": "ryolu_ 为地图场景作品加入渡轮、城镇和更好的光照，并提供 Mac 屏保版本下载。",
+          "en": "ryolu_ added ferries, towns, and improved lighting to a map scene, and made it downloadable as a Mac screensaver.",
+          "tweet_id": "2133033327535984686",
+          "url": "https://x.com/ryolu_/status/2133033327535984686"
+        }
+      ],
+      "summary_en": "A map scene adds ferries and towns, plus a Mac screensaver",
+      "summary_zh": "一款地图场景作品新增渡轮与城镇，并推出 Mac 屏保",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "screensaver",
+          "ipa": "/ˈskriːnˌseɪvər/",
+          "definition_zh": "屏幕保护程序，在设备闲置时自动显示图像或动画。",
+          "example_zh": "作者给地图场景加入了渡轮和城镇，改善了光照，还将其做成了 Mac 屏幕保护程序。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2133033327535984686",
+          "text": "added ferries, towns, better lighting\nalso as a mac screensaver\n\ndownload here: https://t.co/8utjl19Zi0 https://t.co/bMoyvVCtJK https://t.co/gF8nbuUwTI",
+          "url": "https://x.com/ryolu_/status/2133033327535984686",
+          "likes": 161,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "kind": "opinion",
+      "headline_zh": "Garry Tan 呼吁把戒毒资金投向康复和治疗",
+      "headline_en": "Garry Tan calls for addiction funding to prioritize recovery and treatment",
+      "points": [
+        {
+          "zh": "Garry Tan 主张把相关资金更多投向戒毒康复和治疗，并批评 Jackie Fielder 关联的非营利组织。",
+          "en": "Garry Tan argues for more funding for addiction recovery and treatment and criticizes nonprofits associated with Jackie Fielder.",
+          "tweet_id": "2133009425653010533",
+          "url": "https://x.com/garrytan/status/2133009425653010533"
+        },
+        {
+          "zh": "Garry Tan 称一款视频分析工具很好用。",
+          "en": "Garry Tan says a video analysis tool has worked well for him.",
+          "tweet_id": "2133080111771713882",
+          "url": "https://x.com/garrytan/status/2133080111771713882"
+        }
+      ],
+      "summary_en": "Garry Tan calls for addiction funding to prioritize recovery and treatment",
+      "summary_zh": "Garry Tan 呼吁把戒毒资金投向康复和治疗",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "recovery",
+          "ipa": "/rɪˈkʌvəri/",
+          "definition_zh": "在成瘾干预语境中，指摆脱物质依赖并逐步恢复健康生活的过程。",
+          "example_zh": "Garry 主张将更多资金投入成瘾者的康复和治疗，帮助他们走出持续吸毒的循环。"
+        },
+        {
+          "phrase": "cronies",
+          "ipa": "/ˈkroʊniz/",
+          "definition_zh": "带有贬义的「亲信」或「裙带关系户」，暗示凭私人关系获得好处。",
+          "example_zh": "Garry 用这个词指责他认为与 Jackie Fielder 关系密切的非营利组织人士，体现了他的负面立场。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2133040192802226534",
+          "text": "It’s a pattern 😞 https://t.co/iuTmSIpIOs",
+          "url": "https://x.com/garrytan/status/2133040192802226534",
+          "likes": 101,
+          "summary_en": null
+        },
+        {
+          "id": "2133080111771713882",
+          "text": "This has been pretty amazing for analyzing video https://t.co/z0aLZrEGZj",
+          "url": "https://x.com/garrytan/status/2133080111771713882",
+          "likes": 52,
+          "summary_en": null
+        },
+        {
+          "id": "2133009425653010533",
+          "text": "We need to fund recovery and treatment instead of more funding towards Jackie Fielder’s nonprofit cronies who increase the cycle of doing drugs until you die on the streets https://t.co/TLswlW8khf",
+          "url": "https://x.com/garrytan/status/2133009425653010533",
+          "likes": 47,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Matt Turck",
+      "handle": "mattturck",
+      "kind": "chatter",
+      "headline_zh": "调侃企业销售是在证明 Anthropic 做不到",
+      "headline_en": "Jokes that enterprise sales means proving Anthropic cannot do it",
+      "points": [
+        {
+          "zh": "mattturck 调侃，企业销售如今要说服大公司：Anthropic 的现成产品做不了自己卖的事。",
+          "en": "mattturck jokes that enterprise sales now means convincing big companies Anthropic cannot already do what a vendor sells.",
+          "tweet_id": "2132889776088817790",
+          "url": "https://x.com/mattturck/status/2132889776088817790"
+        }
+      ],
+      "summary_en": "Jokes that enterprise sales means proving Anthropic cannot do it",
+      "summary_zh": "调侃企业销售是在证明 Anthropic 做不到",
+      "slang": [
+        {
+          "term": "out of the box",
+          "definition_en": "Available in a product without customization.",
+          "definition_zh": "产品无需定制即可提供的现成功能。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "𝘌𝘯𝘵𝘦𝘳𝘱𝘳𝘪𝘴𝘦 𝘴𝘢𝘭𝘦𝘴",
+          "ipa": "",
+          "definition_zh": "企业级销售，指面向大型组织销售产品或服务的业务。",
+          "example_zh": "Matt 调侃，如今做企业级销售的关键变成了说服大客户相信 Anthropic 无法直接提供你卖的功能。"
+        },
+        {
+          "phrase": "out of the box",
+          "ipa": "",
+          "definition_zh": "开箱即用，指产品无需额外开发或复杂配置就具备某项能力。",
+          "example_zh": "这条推文的笑点在于，如果 Anthropic 原生就能完成某项任务，创业公司便很难说服客户另行付费。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132889776088817790",
+          "text": "𝘌𝘯𝘵𝘦𝘳𝘱𝘳𝘪𝘴𝘦 𝘴𝘢𝘭𝘦𝘴 (𝘯.): a noun phrase referring to the process of convincing large corporations that Anthropic cannot do the thing you're selling out of the box.",
+          "url": "https://x.com/mattturck/status/2132889776088817790",
+          "likes": 536,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "kind": "chatter",
+      "headline_zh": "zarazhangrui 分享了一条链接",
+      "headline_en": "zarazhangrui shares a link",
+      "points": [],
+      "summary_en": "zarazhangrui shares a link",
+      "summary_zh": "zarazhangrui 分享了一条链接",
+      "slang": [],
+      "keywords": [],
+      "tweets": [
+        {
+          "id": "2132875238157541643",
+          "text": "Aaand: https://t.co/8UwBYBxLHn",
+          "url": "https://x.com/zarazhangrui/status/2132875238157541643",
+          "likes": 0,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "kind": "opinion",
+      "headline_zh": "别为付费转发牺牲长期信誉",
+      "headline_en": "Do not trade long-term reputation for paid reposts",
+      "points": [
+        {
+          "zh": "nikunj 称，接下所有付费引用转发邀约可能赚得比年收入还多，但短期收益不值得拿个人信誉去换。",
+          "en": "nikunj says accepting every paid quote-post request could exceed his annual income, but short-term money is not worth sacrificing his reputation.",
+          "tweet_id": "2133047400021565891",
+          "url": "https://x.com/nikunj/status/2133047400021565891"
+        },
+        {
+          "zh": "nikunj 分享了在印度艾哈迈达巴德老城逛纺织品市场的经历。",
+          "en": "nikunj shares a visit to textile shops in Ahmedabad's old city.",
+          "tweet_id": "2132790095212327181",
+          "url": "https://x.com/nikunj/status/2132790095212327181"
+        }
+      ],
+      "summary_en": "Do not trade long-term reputation for paid reposts",
+      "summary_zh": "别为付费转发牺牲长期信誉",
+      "slang": [
+        {
+          "term": "quote tweet",
+          "definition_en": "A repost on X with the user's own comment added.",
+          "definition_zh": "在 X 转发帖子时附上自己的评论。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "inbound",
+          "ipa": "/ˈɪnbaʊnd/",
+          "definition_zh": "商业语境中的名词，指外部主动找上门的合作邀约或业务机会。",
+          "example_zh": "Nikunj 表示，如果接受所有主动发到邮箱里的付费转推邀约，收入甚至可能超过自己的年收入。"
+        },
+        {
+          "phrase": "quote tweets",
+          "ipa": "",
+          "definition_zh": "引用转推，即转发别人的推文并附上自己的评论。",
+          "example_zh": "这里指品牌或其他账号付费请他通过引用转推为内容增加曝光。"
+        },
+        {
+          "phrase": "Play infinite games",
+          "ipa": "",
+          "definition_zh": "采用长期博弈思维，把持续参与和积累长期价值放在短期胜负之上。",
+          "example_zh": "他劝创作者珍惜长期声誉，别为了眼前的推广收入消耗受众的信任。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132790095212327181",
+          "text": "Textile shopping is so much fun\n\n📍old city, ahmedabad https://t.co/3mZpyXFHfI",
+          "url": "https://x.com/nikunj/status/2132790095212327181",
+          "likes": 215,
+          "summary_en": null
+        },
+        {
+          "id": "2133047400021565891",
+          "text": "I honestly could exceed my yearly income if I simply accepted every inbound that came in my inbox for quote tweets.. \n\nBut what’s the joy of simply being a hit job for a megaphone?\n\nToo many playing short term games especially on this platform. Your reputation is all you’ll have. Play infinite games!",
+          "url": "https://x.com/nikunj/status/2133047400021565891",
+          "likes": 38,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Peter Steinberger",
+      "handle": "steipete",
+      "kind": "chatter",
+      "headline_zh": "steipete 称赞一条转发内容",
+      "headline_en": "steipete praises a reposted item",
+      "points": [],
+      "summary_en": "steipete praises a reposted item",
+      "summary_zh": "steipete 称赞一条转发内容",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "slick",
+          "ipa": "/slɪk/",
+          "definition_zh": "口语中的赞美用词，形容某个设计或实现精巧、流畅、利落。",
+          "example_zh": "作者只用这个词来称赞链接中的内容，表达对其完成度或巧妙程度的欣赏。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132972106111762749",
+          "text": "slick. https://t.co/QPFxEKaaGJ",
+          "url": "https://x.com/steipete/status/2132972106111762749",
+          "likes": 489,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "kind": "chatter",
+      "headline_zh": "Dan Shipper 上播客谈 Skydive",
+      "headline_en": "Dan Shipper discusses Skydive on a podcast",
+      "points": [
+        {
+          "zh": "Dan Shipper 参加 Greg Isenberg 的播客，讨论 Skydive。",
+          "en": "Dan Shipper joined Greg Isenberg's podcast to discuss Skydive.",
+          "tweet_id": "2133008825062162606",
+          "url": "https://x.com/danshipper/status/2133008825062162606"
+        },
+        {
+          "zh": "Dan Shipper 称赞团队为一篇文章制作的阅读体验。",
+          "en": "Dan Shipper praises his team's presentation of a published article.",
+          "tweet_id": "2132911189285843200",
+          "url": "https://x.com/danshipper/status/2132911189285843200"
+        }
+      ],
+      "summary_en": "Dan Shipper discusses Skydive on a podcast",
+      "summary_zh": "Dan Shipper 上播客谈 Skydive",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "went on",
+          "ipa": "",
+          "definition_zh": "在媒体语境中指以嘉宾身份参加某个节目。",
+          "example_zh": "Dan 说自己上了 Greg Isenberg 的播客，聊了聊 Skydive。"
+        },
+        {
+          "phrase": "pod",
+          "ipa": "/pɑːd/",
+          "definition_zh": "播客的口语简称，来自 podcast。",
+          "example_zh": "Dan 用这个简短随意的说法指代 Greg Isenberg 主持的播客节目。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2133008825062162606",
+          "text": "went on @gregisenberg's pod to talk about Skydive https://t.co/vypfom2D9y",
+          "url": "https://x.com/danshipper/status/2133008825062162606",
+          "likes": 35,
+          "summary_en": null
+        },
+        {
+          "id": "2132911189285843200",
+          "text": "@Atlassian @joshm @hursh @lauraentis @every also this is one of the most beautiful article experiences we've ever published \n\nextremely proud of this team!! @lauraentis @dealville and many more",
+          "url": "https://x.com/danshipper/status/2132911189285843200",
+          "likes": 15,
+          "summary_en": null
+        },
+        {
+          "id": "2133013637082304718",
+          "text": "awesome conversation!! https://t.co/vGsS7OU744",
+          "url": "https://x.com/danshipper/status/2133013637082304718",
+          "likes": 6,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Sam Altman",
+      "handle": "sama",
+      "kind": "chatter",
+      "headline_zh": "Sam Altman 调侃一篇数学更新的措辞",
+      "headline_en": "Sam Altman jokes about the wording of a math update",
+      "points": [
+        {
+          "zh": "Sam Altman 转发一则数学进展，打趣 Dan 的形容词用得很有看头。",
+          "en": "Sam Altman reposts a math update and jokes about Dan's choice of adjectives.",
+          "tweet_id": "2132863679729144211",
+          "url": "https://x.com/sama/status/2132863679729144211"
+        }
+      ],
+      "summary_en": "Sam Altman jokes about the wording of a math update",
+      "summary_zh": "Sam Altman 调侃一篇数学更新的措辞",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "Come for the math updates, stay for Dan's adjective choices",
+          "ipa": "",
+          "definition_zh": "一种幽默的固定句式，表示原本为某件事而来，却被另一个意外亮点吸引而留下。",
+          "example_zh": "Sam 调侃大家原本是来看数学进展的，结果 Dan 选用的形容词也成了看点。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132863679729144211",
+          "text": "Come for the math updates, stay for Dan's adjective choices https://t.co/5zmYVej5zW",
+          "url": "https://x.com/sama/status/2132863679729144211",
+          "likes": 5483,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Claude",
+      "handle": "claudeai",
+      "kind": "launch",
+      "headline_zh": "Claude 整合科研功能，并开放作品分享与 Salesforce 集成",
+      "headline_en": "Claude integrates science tools, sharing profiles, and Salesforce",
+      "points": [
+        {
+          "zh": "Claude Science 将并入 Claude，保留自有集群运行任务、迭代分析和可复现结果等功能；原应用的使用期限按订阅方案调整，项目和文件可迁移。",
+          "en": "Claude Science is moving into Claude while retaining cluster jobs, iterative analysis, and reproducible results. Standalone app access ends on different dates by plan, and users can migrate their work.",
+          "tweet_id": "2132915468659052919",
+          "url": "https://x.com/claudeai/status/2132915468659052919"
+        },
+        {
+          "zh": "支持地区的 Max 用户现可设置 Claude 用户名和个人主页，分享自己制作的交互作品，并浏览他人的作品。",
+          "en": "Max users in supported regions can now claim a Claude username and profile to share interactive artifacts and explore others' work.",
+          "tweet_id": "2132933995763511721",
+          "url": "https://x.com/claudeai/status/2132933995763511721"
+        },
+        {
+          "zh": "Claude 中的 Salesforce 集成已全面开放，新增营销、Revenue Cloud 和企业间电商技能，面向 Team 与 Enterprise 方案。",
+          "en": "Salesforce in Claude is generally available for Team and Enterprise plans, adding skills for Marketing, Revenue Cloud, and B2B Commerce.",
+          "tweet_id": "2132962348159676551",
+          "url": "https://x.com/claudeai/status/2132962348159676551"
+        }
+      ],
+      "summary_en": "Claude integrates science tools, sharing profiles, and Salesforce",
+      "summary_zh": "Claude 整合科研功能，并开放作品分享与 Salesforce 集成",
+      "slang": [
+        {
+          "term": "artifacts",
+          "definition_en": "Interactive content or apps created and shared in Claude.",
+          "definition_zh": "在 Claude 中创建并分享的交互内容或应用。"
+        },
+        {
+          "term": "generally available",
+          "definition_en": "Released for broad use beyond a limited preview.",
+          "definition_zh": "结束有限预览，向符合条件的用户正式开放。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "artifacts",
+          "ipa": "/ˈɑːrtɪfækts/",
+          "definition_zh": "在 Claude 中指 AI 生成的、可独立展示和分享的作品或成果。",
+          "example_zh": "用户可以通过 Claude 个人主页分享自己创作的内容，也可以浏览其他人的作品。"
+        },
+        {
+          "phrase": "running jobs on your own clusters",
+          "ipa": "",
+          "definition_zh": "在自己管理的计算集群上运行计算任务。",
+          "example_zh": "Claude Science 整合进 Claude 后，研究人员仍可使用自己的集群执行科研计算任务。"
+        },
+        {
+          "phrase": "generally available",
+          "ipa": "",
+          "definition_zh": "软件行业中的正式可用状态，表示产品或功能已向符合条件的用户全面开放。",
+          "example_zh": "Salesforce 集成已在 Claude 中正式推出，Team 和 Enterprise 套餐用户可以使用。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2132933995763511721",
+          "text": "Max users can now claim a Claude username and profile in supported regions. Share the artifacts you make and see what others are building. https://t.co/nDcNC3aH1Q",
+          "url": "https://x.com/claudeai/status/2132933995763511721",
+          "likes": 4946,
+          "summary_en": null
+        },
+        {
+          "id": "2132915468659052919",
+          "text": "Access to Claude Science is moving into Claude, so researchers can do their scientific work alongside their other projects and tools. The core features are staying the same, including running jobs on your own clusters, iterative analysis, and reproducible results.\n\nAccess to the standalone app ends tomorrow for Pro, Max, Ultra, and Team plans (January 8 for Enterprise). You can bring your projects, chats, files, and project memory into Claude at any time, even after that.\n\nLearn more: https://t.co/fMjcCZwzQE",
+          "url": "https://x.com/claudeai/status/2132915468659052919",
+          "likes": 4247,
+          "summary_en": "Claude Science is moving into Claude while retaining cluster execution, iterative analysis, and reproducibility. Standalone access ends tomorrow for most plans and January 8 for Enterprise, with project migration available afterward."
+        },
+        {
+          "id": "2132962348159676551",
+          "text": "Salesforce in Claude is now generally available, with new skills for Marketing, Revenue Cloud, and B2B Commerce alongside Sales.\n\nAvailable on Team and Enterprise plans.  https://t.co/LEt0hkp1kU https://t.co/pqYAq9IwAi",
+          "url": "https://x.com/claudeai/status/2132962348159676551",
+          "likes": 2232,
+          "summary_en": null
+        }
+      ]
+    }
+  ],
+  "podcasts": [
+    {
+      "name": "Latent Space",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "summary_en": "After NeurIPS, the hosts discuss leading research and note a growing perception that Harbor has become the default standard for evaluating AI agents.",
+      "summary_zh": "NeurIPS 会后，节目回顾年度重要研究，并提到 Harbor 正被越来越多人视为 AI 智能体评测的事实标准。"
+    }
+  ],
+  "blogs": [],
+  "vocab": [
+    {
+      "word": "evolve",
+      "ipa": "/ɪˈvɑːlv/",
+      "pos": "verb",
+      "definition_en": "To develop gradually into a more advanced or different form.",
+      "definition_zh": "逐渐发展、演变或进化成另一种形式。",
+      "synonyms": [
+        "develop",
+        "transform",
+        "progress"
+      ],
+      "example_en": "The platform has evolved from a simple chatbot into a creative assistant.",
+      "example_zh": "这个平台已经从一个简单的聊天机器人演变成了创意助手。"
+    },
+    {
+      "word": "conversational",
+      "ipa": "/ˌkɑːnvərˈseɪʃənəl/",
+      "pos": "adj",
+      "definition_en": "Relating to natural, informal dialogue or interaction.",
+      "definition_zh": "对话式的，像日常交谈一样自然的。",
+      "synonyms": [
+        "interactive",
+        "dialogue-based",
+        "informal"
+      ],
+      "example_en": "Conversational editing allows musicians to describe changes in everyday language.",
+      "example_zh": "对话式编辑让音乐人可以用日常语言描述想要的修改。"
+    },
+    {
+      "word": "classifier",
+      "ipa": "/ˈklæsɪfaɪər/",
+      "pos": "noun",
+      "definition_en": "A system or algorithm that assigns input data to predefined categories.",
+      "definition_zh": "分类器，将输入数据归入预先设定类别的系统或算法。",
+      "synonyms": [
+        "categorizer",
+        "classification model"
+      ],
+      "example_en": "We trained a classifier to distinguish customer complaints from general inquiries.",
+      "example_zh": "我们训练了一个分类器，用来区分客户投诉和普通咨询。"
+    },
+    {
+      "word": "multimodal",
+      "ipa": "/ˌmʌltiˈmoʊdəl/",
+      "pos": "adj",
+      "definition_en": "Capable of processing or combining multiple forms of information, such as text, images, and audio.",
+      "definition_zh": "多模态的，能够处理或结合文字、图像、音频等多种形式的信息。",
+      "synonyms": [
+        "multiple-modality",
+        "multi-format"
+      ],
+      "example_en": "A multimodal model can analyze a chart alongside a written report.",
+      "example_zh": "多模态模型可以结合书面报告分析图表。"
+    },
+    {
+      "word": "persistent",
+      "ipa": "/pərˈsɪstənt/",
+      "pos": "adj",
+      "definition_en": "Continuing to exist or operate over time, even across interruptions.",
+      "definition_zh": "持续存在的、持久的，在技术语境中也指能够跨会话保留状态的。",
+      "synonyms": [
+        "lasting",
+        "enduring",
+        "continuous"
+      ],
+      "example_en": "Persistent memory helps the assistant retain user preferences across sessions.",
+      "example_zh": "持久化记忆帮助助手在不同会话之间保留用户偏好。"
+    },
+    {
+      "word": "progression",
+      "ipa": "/prəˈɡreʃən/",
+      "pos": "noun",
+      "definition_en": "The process of advancing through successive stages or levels.",
+      "definition_zh": "循序渐进的发展过程，在游戏中常指角色成长、能力提升和内容解锁。",
+      "synonyms": [
+        "advancement",
+        "development",
+        "growth"
+      ],
+      "example_en": "A well-designed progression system gives players a reason to return every day.",
+      "example_zh": "设计良好的成长系统能让玩家每天都有理由回来玩。"
+    },
+    {
+      "word": "median",
+      "ipa": "/ˈmiːdiən/",
+      "pos": "noun",
+      "definition_en": "The middle value in an ordered dataset, or the average of the two middle values when the dataset has an even number of entries.",
+      "definition_zh": "中位数，将数据排序后位于中间的数值。若数据个数为偶数，则取中间两个数的平均值。",
+      "synonyms": [
+        "middle value",
+        "50th percentile"
+      ],
+      "example_en": "The median response time dropped from 300 milliseconds to 143 milliseconds.",
+      "example_zh": "响应时间的中位数从300毫秒降至143毫秒。"
+    },
+    {
+      "word": "rollout",
+      "ipa": "/ˈroʊlaʊt/",
+      "pos": "noun",
+      "definition_en": "The introduction of a new product, feature, or service, often in stages.",
+      "definition_zh": "新产品、功能或服务的推出与部署，通常分阶段进行。",
+      "synonyms": [
+        "launch",
+        "deployment",
+        "release"
+      ],
+      "example_en": "The team paused the rollout after discovering a performance issue.",
+      "example_zh": "团队发现性能问题后暂停了新功能的逐步上线。"
+    }
+  ],
+  "quote": {
+    "text_en": "The best way to predict the future is to invent it.",
+    "text_zh": "预测未来最好的方式，就是亲手创造它。",
+    "author": "Alan Kay"
+  },
+  "slang_glossary": [
+    {
+      "term": "agent evals",
+      "definition_en": "Tests used to measure how effectively AI agents complete tasks.",
+      "definition_zh": "智能体评测，用于衡量AI智能体完成任务的能力和可靠性。"
+    },
+    {
+      "term": "pod",
+      "definition_en": "An informal abbreviation for podcast.",
+      "definition_zh": "播客的口语缩写。"
+    },
+    {
+      "term": "rolling out",
+      "definition_en": "Gradually releasing a product or feature to users.",
+      "definition_zh": "逐步上线或分批向用户开放新功能。"
+    },
+    {
+      "term": "Nano Banana for music",
+      "definition_en": "A playful comparison suggesting that music can be generated and edited as intuitively as images with Nano Banana.",
+      "definition_zh": "戏称「音乐版 Nano Banana」，强调像编辑图片一样直观地生成和修改音乐。"
+    },
+    {
+      "term": "co-production",
+      "definition_en": "A collaborative production process, here involving musicians and AI working together.",
+      "definition_zh": "联合制作，在这里指音乐人与AI共同创作和制作音乐。"
+    },
+    {
+      "term": "bridge",
+      "definition_en": "A contrasting section of a song that introduces musical or lyrical variety.",
+      "definition_zh": "歌曲中的桥段，通过不同的旋律或歌词带来变化。"
+    },
+    {
+      "term": "chorus",
+      "definition_en": "The recurring section of a song that usually contains its central hook.",
+      "definition_zh": "副歌，通常是歌曲中反复出现、最容易被记住的部分。"
+    },
+    {
+      "term": "trash",
+      "definition_en": "To discard something, especially work that has already taken effort to create.",
+      "definition_zh": "口语中指扔掉、废弃，尤其指放弃已经投入精力完成的作品。"
+    },
+    {
+      "term": "stems",
+      "definition_en": "Separate audio files containing individual parts or grouped elements of a musical mix.",
+      "definition_zh": "分轨音频，将人声、鼓组、贝斯等音乐元素分别导出的音频文件。"
+    },
+    {
+      "term": "vocals",
+      "definition_en": "The recorded singing or voice parts of a musical track.",
+      "definition_zh": "音乐作品中的人声或演唱部分。"
+    },
+    {
+      "term": "conversational editing",
+      "definition_en": "Editing content by giving instructions in natural language.",
+      "definition_zh": "对话式编辑，通过自然语言指令修改内容。"
+    },
+    {
+      "term": "studio-grade",
+      "definition_en": "Described as meeting the quality expected in professional recording studios.",
+      "definition_zh": "录音棚级别的，通常用于宣传专业制作水准。"
+    },
+    {
+      "term": "48kHz",
+      "definition_en": "An audio sampling rate of 48,000 samples per second per channel.",
+      "definition_zh": "48千赫兹采样率，即每个声道每秒采集48000个音频样本。"
+    },
+    {
+      "term": "inpainting",
+      "definition_en": "Using AI to fill in or regenerate a selected region of existing content.",
+      "definition_zh": "局部重绘或补全，利用AI重新生成图像、音频等内容中的指定部分。"
+    },
+    {
+      "term": "extending",
+      "definition_en": "Generating additional content beyond the original boundaries of an existing work.",
+      "definition_zh": "内容续写或扩展，在已有作品的基础上继续生成新内容。"
+    },
+    {
+      "term": "API",
+      "definition_en": "Application programming interface, a defined way for software systems to communicate.",
+      "definition_zh": "应用程序编程接口，让不同软件系统能够相互调用和交换数据。"
+    },
+    {
+      "term": "duct-tape",
+      "definition_en": "To assemble a makeshift solution by awkwardly combining existing components.",
+      "definition_zh": "把现有组件勉强拼凑成一个临时可用的方案，常暗含维护困难。"
+    },
+    {
+      "term": "custom classifiers",
+      "definition_en": "Classification models tailored to specific tasks or categories.",
+      "definition_zh": "针对特定任务或分类需求定制的分类模型。"
+    },
+    {
+      "term": "LLMs",
+      "definition_en": "Large language models trained to understand and generate language.",
+      "definition_zh": "大语言模型，经过大量数据训练，能够理解和生成语言。"
+    },
+    {
+      "term": "grade",
+      "definition_en": "To evaluate or score content against specified criteria.",
+      "definition_zh": "按照指定标准对内容进行评估或打分。"
+    },
+    {
+      "term": "in one pass",
+      "definition_en": "Completing a task in a single processing step without repeated runs.",
+      "definition_zh": "一次处理完成，无需多轮运行。"
+    },
+    {
+      "term": "256K multimodal context",
+      "definition_en": "A context window of roughly 256,000 tokens that can accommodate multiple types of input.",
+      "definition_zh": "约25.6万个词元的多模态上下文窗口，可容纳多种类型的输入。"
+    },
+    {
+      "term": "SOTA",
+      "definition_en": "Short for state of the art, referring to leading performance in a particular field or benchmark.",
+      "definition_zh": "当前最先进水平的缩写，常用于描述模型在特定领域或评测中的领先表现。"
+    },
+    {
+      "term": "decision model",
+      "definition_en": "A model designed to make judgments, classifications, or selections based on input data.",
+      "definition_zh": "决策模型，根据输入数据进行判断、分类或选择。"
+    },
+    {
+      "term": "bug",
+      "definition_en": "An error or defect in software that causes unintended behavior.",
+      "definition_zh": "软件缺陷，导致程序出现非预期行为的错误。"
+    },
+    {
+      "term": "ramp up",
+      "definition_en": "To increase the speed, scale, or intensity of an activity.",
+      "definition_zh": "加速推进、扩大规模或提高强度。"
+    },
+    {
+      "term": "persistent mode",
+      "definition_en": "An operating mode that keeps a process running or preserves its state over time.",
+      "definition_zh": "持久模式，让程序持续运行或长期保留任务状态。"
+    },
+    {
+      "term": "analytics",
+      "definition_en": "The systematic analysis of data to understand behavior and guide decisions.",
+      "definition_zh": "数据分析，通过系统研究数据来理解用户行为并辅助决策。"
+    },
+    {
+      "term": "tooling",
+      "definition_en": "The collection of software tools and supporting systems used to accomplish work.",
+      "definition_zh": "工具体系，指支持开发、分析或其他工作的一系列工具和配套系统。"
+    },
+    {
+      "term": "vibe coding",
+      "definition_en": "Building software by describing desired outcomes to AI and iterating on generated code, often with limited manual code review.",
+      "definition_zh": "氛围编程，通过自然语言告诉AI想要的效果并反复调整生成结果，通常较少逐行审查代码。"
+    },
+    {
+      "term": "core loop",
+      "definition_en": "The main repeating sequence of actions that drives gameplay and player engagement.",
+      "definition_zh": "核心玩法循环，玩家反复进行并从中获得乐趣的主要行为序列。"
+    },
+    {
+      "term": "RPG",
+      "definition_en": "Role-playing game, a game in which players assume character roles and typically develop their abilities.",
+      "definition_zh": "角色扮演游戏，玩家扮演角色并逐步提升其能力。"
+    },
+    {
+      "term": "progression",
+      "definition_en": "The system through which players advance, gain abilities, and unlock rewards or content.",
+      "definition_zh": "游戏成长机制，让玩家通过升级、获得能力和解锁奖励感受到进步。"
+    },
+    {
+      "term": "XP",
+      "definition_en": "Experience points earned in a game to advance a character or unlock abilities.",
+      "definition_zh": "经验值，用于角色升级或解锁能力的游戏数值。"
+    },
+    {
+      "term": "coins",
+      "definition_en": "A common form of virtual currency used to purchase items or upgrades in games.",
+      "definition_zh": "游戏金币，一种用于购买物品或升级的虚拟货币。"
+    },
+    {
+      "term": "skill tree",
+      "definition_en": "A branching system of abilities that players can progressively unlock.",
+      "definition_zh": "技能树，玩家可以沿不同分支逐步解锁技能的成长系统。"
+    },
+    {
+      "term": "boring as hell",
+      "definition_en": "An informal, emphatic way of saying something is extremely boring.",
+      "definition_zh": "非常无聊、无聊透顶，带有强烈语气的口语表达。"
+    },
+    {
+      "term": "AI slop",
+      "definition_en": "A derogatory term for low-quality, often mass-produced AI-generated content.",
+      "definition_zh": "对低质量、批量生产的AI生成内容的贬称。"
+    },
+    {
+      "term": "dogfooding",
+      "definition_en": "Using your own product internally to discover problems and improve it.",
+      "definition_zh": "内部试用自家产品，通过亲身使用发现问题并推动改进，俗称「吃自己的狗粮」。"
+    },
+    {
+      "term": "formal verification",
+      "definition_en": "Using mathematical methods to prove that a system satisfies specified properties.",
+      "definition_zh": "形式化验证，利用数学方法证明系统满足指定的性质或要求。"
+    },
+    {
+      "term": "agent swarms",
+      "definition_en": "Groups of AI agents that coordinate or work in parallel to accomplish tasks.",
+      "definition_zh": "智能体集群，多个AI智能体通过协作或并行工作完成任务。"
+    },
+    {
+      "term": "out of the box",
+      "definition_en": "Ready to work immediately without additional configuration or customization.",
+      "definition_zh": "开箱即用，无需额外配置或定制即可使用。"
+    },
+    {
+      "term": "quote tweet",
+      "definition_en": "A repost of another user's tweet with your own commentary attached.",
+      "definition_zh": "引用转推，在转发他人推文的同时附上自己的评论。"
+    },
+    {
+      "term": "artifacts",
+      "definition_en": "Outputs produced by a software or AI workflow, such as files, code, documents, or generated applications.",
+      "definition_zh": "产出物，指软件或AI工作流程生成的文件、代码、文档或应用等成果。"
+    },
+    {
+      "term": "generally available",
+      "definition_en": "Officially released for broad use beyond a restricted testing or preview phase.",
+      "definition_zh": "正式全面开放，产品或功能已结束有限测试或预览阶段，可供广大用户使用。"
+    }
+  ],
+  "stats": {
+    "builders": 17,
+    "podcasts": 1,
+    "blogs": 0,
+    "totalTweets": 30,
+    "feedGeneratedAt": "2026-12-16T06:26:44.997Z"
+  }
+}
