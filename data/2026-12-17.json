@@ -1,0 +1,1190 @@
+{
+  "date": "2026-12-17",
+  "builders": [
+    {
+      "name": "Swyx",
+      "handle": "swyx",
+      "kind": "chatter",
+      "headline_zh": "YouTube 机器人账号意外泄露了自己的提示词",
+      "headline_en": "A YouTube bot account exposed its own prompt",
+      "points": [
+        {
+          "zh": "他发现一个 YouTube 机器人账号意外公开了驱动它的提示词，并质疑这种账号的用途。",
+          "en": "He spotted a YouTube bot account exposing the prompt that drives it and questioned why people run such accounts.",
+          "tweet_id": "2133250191809712613",
+          "url": "https://x.com/swyx/status/2133250191809712613"
+        }
+      ],
+      "summary_en": "A YouTube bot account exposed its own prompt",
+      "summary_zh": "YouTube 机器人账号意外泄露了自己的提示词",
+      "slang": [
+        {
+          "term": "prompt",
+          "definition_en": "Instructions given to an AI model",
+          "definition_zh": "给 AI 模型的指令"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "leaking their prompt",
+          "ipa": "",
+          "definition_zh": "意外泄露原本隐藏的 AI 提示词或行为指令。",
+          "example_zh": "他发现一个 YouTube 机器人账号竟然暴露了控制自己发言的提示词。"
+        },
+        {
+          "phrase": "bot accounts",
+          "ipa": "",
+          "definition_zh": "由自动化程序控制的社交媒体账号。",
+          "example_zh": "他注意到自己 YouTube 频道里有一些行为古怪的机器人账号，其中一个还暴露了背后的指令。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2133250191809712613",
+          "text": "just caught one of the weird bot accounts on our youtube leaking their prompt\n\nwhy do people do this? https://t.co/6Kr97NXVmK",
+          "url": "https://x.com/swyx/status/2133250191809712613",
+          "likes": 112,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Josh Woodward",
+      "handle": "joshwoodward",
+      "kind": "launch",
+      "headline_zh": "Notebook 推出可配音效和最多十位主持人的音频概览",
+      "headline_en": "Notebook adds immersive audio overviews with up to ten hosts",
+      "points": [
+        {
+          "zh": "Notebook 的音频概览现可加入音乐、音效和最多十位主持人，并指定各自角色。Pro 和 Ultra 用户已可在网页及手机端使用，免费用户将陆续获得。",
+          "en": "Notebook's Audio Overviews now support music, sound effects, up to ten hosts, and assigned roles. The feature is available to Pro and Ultra users on web and mobile, with a gradual rollout to free users.",
+          "tweet_id": "2133262953063534669",
+          "url": "https://x.com/joshwoodward/status/2133262953063534669"
+        },
+        {
+          "zh": "Gemini agent 开放使用后不到一天，团队就加入了将其设为默认代理的选项。",
+          "en": "Less than a day after users gained access to Gemini agent, the team added an option to make it the default.",
+          "tweet_id": "2133435077417943283",
+          "url": "https://x.com/joshwoodward/status/2133435077417943283"
+        }
+      ],
+      "summary_en": "Notebook adds immersive audio overviews with up to ten hosts",
+      "summary_zh": "Notebook 推出可配音效和最多十位主持人的音频概览",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "Immersive Audio Overviews",
+          "ipa": "",
+          "definition_zh": "通过多人对话、音乐和音效等形式呈现内容的沉浸式音频概览。",
+          "example_zh": "Notebook 的新功能允许用户设置最多十位主持人，并加入配乐和音效，让音频概览更像精心制作的播客。"
+        },
+        {
+          "phrase": "rolling out",
+          "ipa": "",
+          "definition_zh": "分阶段向不同用户群体开放新产品或功能。",
+          "example_zh": "付费用户已经可以使用新功能，免费用户则将在未来几周内陆续获得访问权限。"
+        },
+        {
+          "phrase": "co-anchors",
+          "ipa": "/ˌkoʊˈæŋkərz/",
+          "definition_zh": "共同承担节目主持工作的联合主播。",
+          "example_zh": "用户可以把多位 AI 主持人设置为平等搭档，也可以安排成主持人与嘉宾的组合。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2133262953063534669",
+          "text": "🎉 Now rolling out: Immersive Audio Overviews in Notebook\n\nOur biggest upgrade yet to our original podcast format:\n\n- add music and sound effects\n- add up to 10 hosts\n- define their roles (co-anchors, host+guest, etc)\n\nThis is now available to Pro and Ultra users on mobile & web and rolling out to Free users over the coming weeks. \n\nTry it out and let us know what you think!",
+          "url": "https://x.com/joshwoodward/status/2133262953063534669",
+          "likes": 464,
+          "summary_en": null
+        },
+        {
+          "id": "2133435077417943283",
+          "text": "Yesterday, people got access to the Gemini agent and immediately started asking for a way to set it as the default because they loved it so much. Less than 24 hrs later, your wish is delivered! Enjoy! https://t.co/ijNA16ptBA",
+          "url": "https://x.com/joshwoodward/status/2133435077417943283",
+          "likes": 272,
+          "summary_en": null
+        },
+        {
+          "id": "2133398421965017184",
+          "text": "Yay! https://t.co/PnSP4zGU1y",
+          "url": "https://x.com/joshwoodward/status/2133398421965017184",
+          "likes": 141,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Boris Cherny",
+      "handle": "bcherny",
+      "kind": "opinion",
+      "headline_zh": "模型进步太快，工程师开始推迟部分开发工作",
+      "headline_en": "Faster models are prompting engineers to defer some work",
+      "points": [
+        {
+          "zh": "他称这种现象为「Tech Credit」：有些功能现在开发很费时，等一两个月后交给更强的模型可能更快。他也承认，这可能只是工程师越来越不愿做模型难以自主完成的工作。",
+          "en": "He calls this 'Tech Credit': some features may take less effort if teams wait a month or two for stronger models. He also acknowledges that engineers may simply be growing less willing to do work models cannot handle autonomously.",
+          "tweet_id": "2133385146942529738",
+          "url": "https://x.com/bcherny/status/2133385146942529738"
+        }
+      ],
+      "summary_en": "Faster models are prompting engineers to defer some work",
+      "summary_zh": "模型进步太快，工程师开始推迟部分开发工作",
+      "slang": [
+        {
+          "term": "Tech Credit",
+          "definition_en": "Deferring work in expectation that future tools will make it cheaper",
+          "definition_zh": "预期未来工具会降低成本而推迟开发"
+        },
+        {
+          "term": "product overhang",
+          "definition_en": "A backlog of useful features that current capabilities could already support",
+          "definition_zh": "现有能力已能支持、但尚未做出的功能积压"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "punt it",
+          "ipa": "",
+          "definition_zh": "在职场口语中指暂时搁置某项工作，留到以后处理。",
+          "example_zh": "工程师可能把某个功能推迟一两个月再开发，等更强的模型出现后再高效完成。"
+        },
+        {
+          "phrase": "product overhang",
+          "ipa": "",
+          "definition_zh": "已有技术能力尚未充分转化为实际产品所留下的开发空间。",
+          "example_zh": "他认为现有 AI 能力仍有大量产品化机会，因此工程师优先交付当下容易实现的功能可能更划算。"
+        },
+        {
+          "phrase": "tech deflation",
+          "ipa": "",
+          "definition_zh": "技术进步使完成同类任务所需的成本持续下降的现象。",
+          "example_zh": "他用「技术通缩」概括这种等待动机，因为同一个开发任务过几个月可能就能以更低成本完成。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2133385146942529738",
+          "text": "As models have gotten smarter, a new thing I have noticed is people on the team deferring work to the future, when newer models will be able to do the work more easily. Instead of building a feature today, they might punt it to a month or two from now when a more capable model will be able to build the feature better and faster.\n\nThis is a side effect of accelerating progress, and of the growing opportunity cost of human time as our tools become more capable. Because product overhang is large, an hour of engineering time shipping something is often more valuable than an hour spent making slow progress on a problem that a future model will be able to make quick work of.\n\nA less generous interpretation is that we (engineers) are becoming lazier, expect models to do more, and are growing increasingly allergic to work that the model cannot do fairly autonomously.\n\nI’ve been calling this phenomenon Tech Credit, since it’s kind of the opposite of tech debt (doing work now and paying the cost later).",
+          "url": "https://x.com/bcherny/status/2133385146942529738",
+          "likes": 5204,
+          "summary_en": "“Tech Credit” describes deliberately postponing engineering work until more capable AI models can handle it faster and better, freeing engineers to ship other features today. It may also reflect growing reluctance to tackle tasks AI cannot yet handle autonomously."
+        },
+        {
+          "id": "2133392876956704898",
+          "text": "Another possible name for this: tech deflation",
+          "url": "https://x.com/bcherny/status/2133392876956704898",
+          "likes": 256,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "kind": "opinion",
+      "headline_zh": "AI 实验室正争取复制 Claude Code 的假期爆红时刻",
+      "headline_en": "AI labs are chasing a Claude Code-style holiday breakout",
+      "points": [
+        {
+          "zh": "他认为 OpenAI、Anthropic、Google 等公司正争取让新产品像去年假期的 Claude Code 一样迅速普及，因此近期发布节奏不会放缓。",
+          "en": "He thinks OpenAI, Anthropic, Google, and perhaps Meta are racing for the kind of holiday adoption surge Claude Code saw last year, so releases are unlikely to slow soon.",
+          "tweet_id": "2133382542690857284",
+          "url": "https://x.com/petergyang/status/2133382542690857284"
+        }
+      ],
+      "summary_en": "AI labs are chasing a Claude Code-style holiday breakout",
+      "summary_zh": "AI 实验室正争取复制 Claude Code 的假期爆红时刻",
+      "slang": [
+        {
+          "term": "Claude Code moment",
+          "definition_en": "A sudden surge in adoption after users discover a product's value",
+          "definition_zh": "用户发现产品价值后迅速掀起使用热潮的时刻"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "Claude Code moment",
+          "ipa": "",
+          "definition_zh": "借 Claude Code 的经历指一款产品突然被广泛认可并迎来用户爆发式增长的时刻。",
+          "example_zh": "他认为各大 AI 实验室都希望在今年假期重现 Claude Code 去年的爆红经历。"
+        },
+        {
+          "phrase": "adoption",
+          "ipa": "/əˈdɑːpʃən/",
+          "definition_zh": "用户开始接受并实际使用某项技术或产品的过程。",
+          "example_zh": "去年假期，越来越多人意识到 Claude Code 的价值，实际使用它的人数随之迅速增长。"
+        },
+        {
+          "phrase": "shipping",
+          "ipa": "/ˈʃɪpɪŋ/",
+          "definition_zh": "科技行业中指将产品、新功能或更新正式发布给用户。",
+          "example_zh": "他预计各家实验室为了争夺假期的产品爆发机会，短期内仍会保持密集的发布节奏。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2133382542690857284",
+          "text": "Last year during holiday break we had a Claude Code moment where people realized how great it was and adoption massively took off. \n\nThis year I think all the labs - OpenAI, Anthropic, Google, and maybe Meta? - are racing to have a similar moment.\n\nSo I don't think the shipping is slowly down anytime soon.",
+          "url": "https://x.com/petergyang/status/2133382542690857284",
+          "likes": 75,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Madhu Guru",
+      "handle": "realmadhuguru",
+      "kind": "chatter",
+      "headline_zh": "用一句双关语回应 Muse 相关动态",
+      "headline_en": "A playful one-line reaction to Muse",
+      "points": [],
+      "summary_en": "A playful one-line reaction to Muse",
+      "summary_zh": "用一句双关语回应 Muse 相关动态",
+      "slang": [],
+      "keywords": [],
+      "tweets": [
+        {
+          "id": "2133238866358485022",
+          "text": "kabhi muse-y kabhi gham https://t.co/sKm6fX0Bes",
+          "url": "https://x.com/realmadhuguru/status/2133238866358485022",
+          "likes": 24,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Thariq",
+      "handle": "trq212",
+      "kind": "opinion",
+      "headline_zh": "Codex 代理应帮助创作者开辟新的制作流程",
+      "headline_en": "Codex agents should enable new creative workflows",
+      "points": [
+        {
+          "zh": "他主张让代理接手草图、动作捕捉素材、设计文件、视频片段或节拍，在创作者自己的工具中继续制作音乐、图像和视频，从而更快做出原创作品。",
+          "en": "He argues that agents should work with creators' sketches, motion capture, design files, clips, beats, and existing tools to help them produce original music, art, and video faster.",
+          "tweet_id": "2133367730829152601",
+          "url": "https://x.com/trq212/status/2133367730829152601"
+        }
+      ],
+      "summary_en": "Codex agents should enable new creative workflows",
+      "summary_zh": "Codex 代理应帮助创作者开辟新的制作流程",
+      "slang": [
+        {
+          "term": "slop",
+          "definition_en": "Low-quality, mass-produced AI content",
+          "definition_zh": "粗制滥造的 AI 批量内容"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "slop",
+          "ipa": "/slɑːp/",
+          "definition_zh": "AI 圈常用的贬义俚语，指粗制滥造、缺乏创意的生成内容。",
+          "example_zh": "他强调使用 AI 进行创作也能避免产出低质内容，创作者可以带着自己的原创素材与智能体合作。"
+        },
+        {
+          "phrase": "mocap footage",
+          "ipa": "",
+          "definition_zh": "通过动作捕捉技术记录的人体或物体运动素材。",
+          "example_zh": "他建议动画创作者把已有的动作捕捉素材交给智能体，在这些素材的基础上继续创作。"
+        },
+        {
+          "phrase": "agents",
+          "ipa": "/ˈeɪdʒənts/",
+          "definition_zh": "能够根据目标自主规划步骤并调用工具执行任务的 AI 智能体。",
+          "example_zh": "他希望智能体能够配合创作者现有的工具和素材，开拓音乐、动画及视频制作的新流程。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2133367730829152601",
+          "text": "the goal of agents shouldn't be to automate creativity, but to enable entirely new creative processes\n\nyou can see this starting with the twitch streamers, but it's not just games. you can also make and edit music, 2d art, animation, videos, etc\n\nit doesn't have to be slop, bring your own sketches, mocap footage, psd files, video clips, beats, and build on them, you can use your own tools and the agents will work with them\n\ncodex will enable people to make truly original art faster and better",
+          "url": "https://x.com/trq212/status/2133367730829152601",
+          "likes": 1683,
+          "summary_en": "AI agents should enable entirely new creative workflows, helping people build on their own sketches, footage, music and other assets with familiar tools to produce original work faster."
+        }
+      ]
+    },
+    {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "kind": "launch",
+      "headline_zh": "Cline 团队加入 Replit，面向专业开发者扩展工作区",
+      "headline_en": "Cline joins Replit to expand its workspace for professional developers",
+      "points": [
+        {
+          "zh": "Cline 团队加入 Replit。Replit 希望把 Cline 的编程代理能力带进同一工作区，服务专业开发者。",
+          "en": "The Cline team is joining Replit. Replit aims to bring Cline's coding agent capabilities into its workspace for professional developers.",
+          "tweet_id": "2133238550019653859",
+          "url": "https://x.com/amasad/status/2133238550019653859"
+        },
+        {
+          "zh": "他还提到了代码审查功能。",
+          "en": "He also highlighted code reviews.",
+          "tweet_id": "2133349175890940399",
+          "url": "https://x.com/amasad/status/2133349175890940399"
+        }
+      ],
+      "summary_en": "Cline joins Replit to expand its workspace for professional developers",
+      "summary_zh": "Cline 团队加入 Replit，面向专业开发者扩展工作区",
+      "slang": [
+        {
+          "term": "coding agent",
+          "definition_en": "An AI agent that can carry out software development tasks",
+          "definition_zh": "能执行软件开发任务的 AI 代理"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "coding agents",
+          "ipa": "",
+          "definition_zh": "能够自主执行代码编写、修改和调试等开发任务的 AI 智能体。",
+          "example_zh": "他称赞 Cline 团队很早就向外界展示了编程智能体能够完成哪些工作。"
+        },
+        {
+          "phrase": "in the open",
+          "ipa": "",
+          "definition_zh": "公开透明地开展工作，让外界能够观察或参与其中。",
+          "example_zh": "他特别欣赏 Cline 团队公开开展产品开发和技术探索的方式。"
+        },
+        {
+          "phrase": "Code Reviews",
+          "ipa": "",
+          "definition_zh": "对代码变更进行检查，以发现问题并提升代码质量的工程实践。",
+          "example_zh": "他在另一条推文中单独强调了代码审查这一专业开发环节。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2133238550019653859",
+          "text": "I always admired what @sdrzn and team built at Cline. They were one of the first to show the world what coding agents could do, and did it all in the open.\n\nWe’ve been focused on bringing software dev to everyone in the enterprise. With Cline, we bring professional developers into the same workspace.\n\nWelcome to Replit!",
+          "url": "https://x.com/amasad/status/2133238550019653859",
+          "likes": 178,
+          "summary_en": null
+        },
+        {
+          "id": "2133349175890940399",
+          "text": "Code Reviews! https://t.co/oThJthMLUB",
+          "url": "https://x.com/amasad/status/2133349175890940399",
+          "likes": 70,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "kind": "launch",
+      "headline_zh": "Vercel 任命前 AWS 法务负责人 Mark Mildenberger",
+      "headline_en": "Vercel names former AWS counsel Mark Mildenberger its chief legal officer",
+      "points": [
+        {
+          "zh": "Mark Mildenberger 加入 Vercel 担任首席法务官；他此前曾任 AWS 首席法律顾问。",
+          "en": "Mark Mildenberger is joining Vercel as chief legal officer after serving as AWS's chief counsel.",
+          "tweet_id": "2133355992280887723",
+          "url": "https://x.com/rauchg/status/2133355992280887723"
+        },
+        {
+          "zh": "Vercel 分享了排查部署基础设施问题、修补并向 Linux 内核提交修复的过程。",
+          "en": "Vercel shared how it diagnosed an issue in its deployment infrastructure, patched it, and contributed a fix to the Linux kernel.",
+          "tweet_id": "2133314906212745528",
+          "url": "https://x.com/rauchg/status/2133314906212745528"
+        },
+        {
+          "zh": "Vercel 正扩大与系统集成公司的合作，推进代理扩展能力的开放标准。",
+          "en": "Vercel is expanding its work with systems integration firms on an open standard for agent extensions.",
+          "tweet_id": "2133315860152631532",
+          "url": "https://x.com/rauchg/status/2133315860152631532"
+        }
+      ],
+      "summary_en": "Vercel names former AWS counsel Mark Mildenberger its chief legal officer",
+      "summary_zh": "Vercel 任命前 AWS 法务负责人 Mark Mildenberger",
+      "slang": [
+        {
+          "term": "SI",
+          "definition_en": "Systems integrator, a company that combines technology into client solutions",
+          "definition_zh": "系统集成商，为客户整合技术方案的公司"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "Chief Legal Officer",
+          "ipa": "",
+          "definition_zh": "统筹企业法律事务、合规和法律风险管理的首席法务官。",
+          "example_zh": "他宣布 Mark Mildenberger 将加入 Vercel，担任公司最高级别的法务负责人。"
+        },
+        {
+          "phrase": "Chief Counsel",
+          "ipa": "",
+          "definition_zh": "负责领导法律顾问团队并提供核心法律意见的首席法律顾问。",
+          "example_zh": "他介绍了 Mark 此前在 AWS 担任首席法律顾问的经历，突出其陪伴大型科技业务增长的经验。"
+        },
+        {
+          "phrase": "agent extensibility",
+          "ipa": "",
+          "definition_zh": "通过接入新工具、插件或外部服务来扩展 AI 智能体能力的特性。",
+          "example_zh": "他提到 Vercel 正与领先的系统集成商扩大合作，共同推进智能体扩展能力的开放标准。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2133355992280887723",
+          "text": "I feel privileged to announce that Mark Mildenberger is joining Vercel as Chief Legal Officer.\n\nAs former Chief Counsel at AWS, he saw quarterly revenue grow from under $1B to $46B over 14 years.\n\nExcited to build the next chapter of Vercel together\nhttps://t.co/Ls52XWNwcL",
+          "url": "https://x.com/rauchg/status/2133355992280887723",
+          "likes": 274,
+          "summary_en": null
+        },
+        {
+          "id": "2133314906212745528",
+          "text": "Making the fastest deployment infrastructure in the world pushes us to improve the entire stack. Here's our writeup on diagnosing, patching and contributing a fix to the Linux kernel https://t.co/QczapET6jV",
+          "url": "https://x.com/rauchg/status/2133314906212745528",
+          "likes": 178,
+          "summary_en": null
+        },
+        {
+          "id": "2133315860152631532",
+          "text": "We're expanding our collaboration with the leading SI companies on the open standard for agent extensibility https://t.co/evoFtsmxjX",
+          "url": "https://x.com/rauchg/status/2133315860152631532",
+          "likes": 174,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Garry Tan",
+      "handle": "garrytan",
+      "kind": "opinion",
+      "headline_zh": "不同 AI 模型正被他分配到不同工作角色",
+      "headline_en": "He assigns different AI models to distinct work roles",
+      "points": [
+        {
+          "zh": "他把 Astra 6.3 比作 CEO 和科研人员，把 Gemini Neon 比作软件工程师，把 Opus 5.5 比作爱唱反调的工程经理；这是他的个人使用判断。",
+          "en": "In his personal assessment, Astra 6.3 fits executive and research work, Gemini Neon fits software engineering, and Opus 5.5 plays a skeptical engineering manager.",
+          "tweet_id": "2133403410716312054",
+          "url": "https://x.com/garrytan/status/2133403410716312054"
+        },
+        {
+          "zh": "他把 Gemini Decisions 2 API 接入 AI 代理处理语音消息，觉得交互越来越像电影《Her》中的电脑。",
+          "en": "He connected the Gemini Decisions 2 API to an AI agent for voice messages and said the interaction felt increasingly like the computer in Her.",
+          "tweet_id": "2133334907284070621",
+          "url": "https://x.com/garrytan/status/2133334907284070621"
+        },
+        {
+          "zh": "他认为 AI 的影响已超出软件领域，并以历史研究为例。",
+          "en": "He argues that AI's impact extends beyond software, citing historical research as an example.",
+          "tweet_id": "2133234439698416061",
+          "url": "https://x.com/garrytan/status/2133234439698416061"
+        }
+      ],
+      "summary_en": "He assigns different AI models to distinct work roles",
+      "summary_zh": "不同 AI 模型正被他分配到不同工作角色",
+      "slang": [
+        {
+          "term": "model meta",
+          "definition_en": "A person's current view of which AI models work best for which tasks",
+          "definition_zh": "对当前各模型适用任务的判断"
+        },
+        {
+          "term": "AGI",
+          "definition_en": "Artificial general intelligence",
+          "definition_zh": "通用人工智能"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "model meta",
+          "ipa": "",
+          "definition_zh": "借用游戏圈术语，指当前不同 AI 模型的优势分布及流行使用策略。",
+          "example_zh": "他用这个说法概括自己眼下的模型分工方案，让不同模型分别扮演 CEO、研究员和工程师等角色。"
+        },
+        {
+          "phrase": "adversarial",
+          "ipa": "/ˌædvərˈseriəl/",
+          "definition_zh": "采取对抗性立场，主动质疑观点并寻找漏洞的。",
+          "example_zh": "他把 Opus 5.5 安排在专门挑错和提出反对意见的角色上，借此检验其他模型的工作。"
+        },
+        {
+          "phrase": "neckbeard",
+          "ipa": "/ˈnekbɪrd/",
+          "definition_zh": "带有嘲讽意味的网络俚语，常指自以为是、爱抬杠的技术宅。",
+          "example_zh": "他戏称 Opus 5.5 像一个喜欢抬杠的技术宅，调侃它适合扮演苛刻的技术审查者。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2133403410716312054",
+          "text": "Current model meta IMO\n\nAstra 6.3 CEO and science researcher \nGemini Neon software engineer\nOpus 5.5 curdmudgeon engineering manager and adversarial neckbeard",
+          "url": "https://x.com/garrytan/status/2133403410716312054",
+          "likes": 868,
+          "summary_en": null
+        },
+        {
+          "id": "2133334907284070621",
+          "text": "Adding Gemini Decisions 2 API to your AI agent to process your voice messages is very fun and interesting. \n\nSome days I literally feel like I'm building the computer in Her. This is one of those days. https://t.co/PvZH3KBAPd",
+          "url": "https://x.com/garrytan/status/2133334907284070621",
+          "likes": 298,
+          "summary_en": null
+        },
+        {
+          "id": "2133234439698416061",
+          "text": "AGI is already having an incredible impact on all fields not just software. \n\nLook at the strides in history by @ResObscura https://t.co/gLSyYolzWu",
+          "url": "https://x.com/garrytan/status/2133234439698416061",
+          "likes": 95,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "kind": "chatter",
+      "headline_zh": "发布了一段八分钟的制作教程",
+      "headline_en": "Published an eight-minute creation tutorial",
+      "points": [
+        {
+          "zh": "她制作了一段八分钟的分步教程，介绍自己的制作过程。",
+          "en": "She made an eight-minute step-by-step tutorial showing her creation process.",
+          "tweet_id": "2133355046574461414",
+          "url": "https://x.com/zarazhangrui/status/2133355046574461414"
+        }
+      ],
+      "summary_en": "Published an eight-minute creation tutorial",
+      "summary_zh": "发布了一段八分钟的制作教程",
+      "slang": [],
+      "keywords": [],
+      "tweets": [
+        {
+          "id": "2133355046574461414",
+          "text": "Made a 8-min step-by-step tutorial on how I made this \n\n(YouTube link below) https://t.co/lKm9W41AYu https://t.co/OAvkfP73TP",
+          "url": "https://x.com/zarazhangrui/status/2133355046574461414",
+          "likes": 110,
+          "summary_en": null
+        },
+        {
+          "id": "2133354502103482399",
+          "text": "so cool! https://t.co/gLPweNwVTq",
+          "url": "https://x.com/zarazhangrui/status/2133354502103482399",
+          "likes": 7,
+          "summary_en": null
+        },
+        {
+          "id": "2133355262811771375",
+          "text": "Watch on YouTube: https://t.co/Tzc6TiPE6S",
+          "url": "https://x.com/zarazhangrui/status/2133355262811771375",
+          "likes": 6,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "kind": "chatter",
+      "headline_zh": "完成一笔 A 轮投资",
+      "headline_en": "Closed a Series A investment",
+      "points": [
+        {
+          "zh": "他表示资金已汇出，一笔 A 轮投资已完成，并期待被投团队明年的进展。",
+          "en": "He said the funds were wired and a Series A investment had closed, and he looks forward to the team's progress next year.",
+          "tweet_id": "2133348631482859976",
+          "url": "https://x.com/nikunj/status/2133348631482859976"
+        }
+      ],
+      "summary_en": "Closed a Series A investment",
+      "summary_zh": "完成一笔 A 轮投资",
+      "slang": [
+        {
+          "term": "Series A",
+          "definition_en": "An early institutional funding round for a startup",
+          "definition_zh": "初创公司的早期机构融资轮次"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "Wire sent",
+          "ipa": "",
+          "definition_zh": "投资交易中表示已经通过银行电汇发出投资款。",
+          "example_zh": "他用简短的「款已汇出」宣布自己已经完成这笔投资的打款操作。"
+        },
+        {
+          "phrase": "Series A closed",
+          "ipa": "",
+          "definition_zh": "表示一家创业公司的 A 轮融资已正式完成交割。",
+          "example_zh": "他透露这笔 A 轮融资已经完成，并为自己能在年底投资这支团队感到兴奋。"
+        },
+        {
+          "phrase": "crush in silence",
+          "ipa": "",
+          "definition_zh": "低调行事、不事张扬，却持续取得出色成绩。",
+          "example_zh": "他调侃这支团队习惯闷声做大事，因此即使明年取得显著进展，外界也未必会听到消息。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2133348631482859976",
+          "text": "Wire sent, Series A closed, thrilled to back some exceptional humans - perfect end to this year. \n\nExpect to hear about their work in the upcoming year.. or maybe not since they largely crush in silence 🫡 https://t.co/aQX0MLxNIi",
+          "url": "https://x.com/nikunj/status/2133348631482859976",
+          "likes": 75,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "kind": "opinion",
+      "headline_zh": "Astra 6.3 的 Persistent 模式让长期任务更实用",
+      "headline_en": "Astra 6.3's Persistent mode makes long-running tasks more useful",
+      "points": [
+        {
+          "zh": "Every 团队起初没有转用 Astra 6.3，但他认为 Persistent（持续运行）模式已让模型能承担新的任务，比如连续工作六小时。",
+          "en": "The Every team initially did not switch to Astra 6.3, but he says its Persistent mode now enables new tasks, such as working on an assignment for six hours.",
+          "tweet_id": "2133336668480421945",
+          "url": "https://x.com/danshipper/status/2133336668480421945"
+        }
+      ],
+      "summary_en": "Astra 6.3's Persistent mode makes long-running tasks more useful",
+      "summary_zh": "Astra 6.3 的 Persistent 模式让长期任务更实用",
+      "slang": [
+        {
+          "term": "vibe shift",
+          "definition_en": "A noticeable change in how people feel about a product or trend",
+          "definition_zh": "人们对产品或趋势的观感明显转变"
+        },
+        {
+          "term": "Persistent mode",
+          "definition_en": "A mode for keeping an AI agent working on a task over time",
+          "definition_zh": "让 AI 代理持续执行任务的模式"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "VIBE SHIFT",
+          "ipa": "",
+          "definition_zh": "网络流行语，指群体氛围、主流态度或整体感受出现明显转变。",
+          "example_zh": "团队起初认可 Astra 6.3 的能力却没人愿意切换过去，如今他们对它的态度开始发生变化。"
+        },
+        {
+          "phrase": "Persistent mode",
+          "ipa": "",
+          "definition_zh": "让 AI 能够持续执行长时间任务的运行模式。",
+          "example_zh": "开启这种模式后，用户可以让模型连续工作六小时，这种体验开始改变团队原有的工作习惯。"
+        },
+        {
+          "phrase": "melt our cold hearts",
+          "ipa": "",
+          "definition_zh": "用幽默的方式表示某事逐渐打动了原本冷淡或持怀疑态度的人。",
+          "example_zh": "他自嘲团队原本对切换模型不感兴趣，却逐渐被 Astra 6.3 的长时间自主工作能力打动。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2133336668480421945",
+          "text": "VIBE SHIFT:\n\nWhen Astra 6.3 came out we said it was a good model, but no one on our team @every had switched to it. \n\nbut Astra 6.3 in Persistent mode is starting to melt our cold hearts. you can do genuinely new things with it, and it's starting to feel weird not  being able to say \"go work on this for 6 hours\"",
+          "url": "https://x.com/danshipper/status/2133336668480421945",
+          "likes": 348,
+          "summary_en": null
+        },
+        {
+          "id": "2133331879571210580",
+          "text": "lfg https://t.co/DZGm4r8OIb",
+          "url": "https://x.com/danshipper/status/2133331879571210580",
+          "likes": 7,
+          "summary_en": null
+        },
+        {
+          "id": "2133336731294253358",
+          "text": "all this and much more in today's @every: https://t.co/kxIiiE3rDj",
+          "url": "https://x.com/danshipper/status/2133336731294253358",
+          "likes": 2,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Aditya Agarwal",
+      "handle": "adityaag",
+      "kind": "opinion",
+      "headline_zh": "SPC 将资源聚焦于前沿技术与市场探索",
+      "headline_en": "SPC focuses its resources on frontier technology and markets",
+      "points": [
+        {
+          "zh": "他认为 AI 让团队开发更快，也让相似创意扎堆；SPC 因此专注支持探索前沿技术和市场的创始人。他举 Goodfire 从操控 Llama 3.3 的内部特征起步、如今宣布融资 2 亿美元为例。",
+          "en": "He argues that AI speeds up building while crowding teams around similar ideas, so SPC is focusing on founders exploring frontier technologies and markets. He cites Goodfire's early experiment manipulating a Llama 3.3 feature and its newly announced $200 million raise.",
+          "tweet_id": "2133263628061049275",
+          "url": "https://x.com/adityaag/status/2133263628061049275"
+        },
+        {
+          "zh": "SPC 邀请在探索高风险想法的人于 1 月 10 日前联系团队，申请探索资金。",
+          "en": "SPC invites people pursuing ideas others consider impossible to get in touch by January 10 for exploration funding.",
+          "tweet_id": "2133263629969715230",
+          "url": "https://x.com/adityaag/status/2133263629969715230"
+        }
+      ],
+      "summary_en": "SPC focuses its resources on frontier technology and markets",
+      "summary_zh": "SPC 将资源聚焦于前沿技术与市场探索",
+      "slang": [
+        {
+          "term": "frontier technologies",
+          "definition_en": "Emerging technologies that push current technical limits",
+          "definition_zh": "突破现有技术边界的新兴技术"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "10x faster",
+          "ipa": "",
+          "definition_zh": "创业圈常用的表达，强调效率达到原来的十倍或实现数量级提升。",
+          "example_zh": "他经常听到团队宣称 AI 让开发速度提升十倍，但他更关心这些团队是否因此敢于挑战过去无法实现的想法。"
+        },
+        {
+          "phrase": "frontier technologies and markets",
+          "ipa": "",
+          "definition_zh": "处于创新最前沿、尚有大量未知空间的技术和市场。",
+          "example_zh": "他解释了 SPC 为何将资源集中投入探索前沿技术和新兴市场的创业者，即使这意味着错过部分优秀企业。"
+        },
+        {
+          "phrase": "wouldn’t have touched",
+          "ipa": "",
+          "definition_zh": "表示过去连尝试或涉足某件事的念头都不会有。",
+          "example_zh": "他想知道创业者今天愿意挑战哪些两年前根本不会考虑的项目，以判断 AI 是否真正拓宽了他们的探索范围。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2133263628061049275",
+          "text": "I keep hearing about teams building 10x faster with AI.\n\nYet so many of the smartest people I meet are building versions of the same idea.\n\nI’m much more interested in what you’re willing to attempt today that you wouldn’t have touched two years ago.\n\nThis is a big part of why we've refocused @spc exclusively on people working on frontier technologies and markets.\n\nWe’ll miss some extraordinary businesses built in the coming wave of AI adoption. I’m comfortable with that. I think this is a unique moment in technology and we want to commit our time and resources to the people who will fundamentally change what’s possible over the next decade.\n\nThis sort of frontier work often looks a little weird (or risky) at first.\n\nOne of @banburismus_ early demos at @GoodfireAI involved turning up a feature inside Llama 3.3 to make it talk like a pirate.\n\nBeneath that seemingly silly experiment was a profound insight. We could understand and directly manipulate the internal workings of AI models. This week, Goodfire announced a $200M raise to pursue that vision.\n\nIt’s easy to recognize ambition in hindsight. It’s much harder to believe it when all you’ve seen is a model talking like a pirate.\n\nBut if we believe this is a moment for founders to take big risks, we should be willing to take them too.\n\nThis is why we’re rethinking two things about what it takes to pursue frontier work:\n\n1/ The environment.\n\nWe’ve deliberately brought more researchers, scientists, roboticists, and open-source contributors into SPC. Many don’t think of themselves as founders. Some of the most interesting companies we’ve backed started precisely this way.\n\nThere’s something incredibly powerful about spending your days surrounded by people whose ambitions force you to reconsider your own.\n\nAmbition is infectious.\n\n2/ The resources.\n\nWe raised $575M to back people from their first experiment through scale. We’re developing more flexible ways to fund exploration and share technical risk with founders.\n\nWe’re also bringing compute online, starting with $500K in credits and expanding to dedicated clusters for our companies in 2027.\n\nWe'll have more to announce soon on both the environment and resources at SPC.",
+          "url": "https://x.com/adityaag/status/2133263628061049275",
+          "likes": 162,
+          "summary_en": "AI’s greatest opportunity lies in attempting previously unthinkable projects, beyond simply building familiar ideas faster. SPC is focusing exclusively on frontier technologies and markets, accepting the risk of backing unconventional experiments whose significance may only become clear later."
+        },
+        {
+          "id": "2133263629969715230",
+          "text": "If you’re working on something most of your friends think is impossible, come find your people at @spc.\n\nWe want to fund your exploration.\n\nGet in touch by January 10th to join us early in the new year.\n\nhttps://t.co/xWaXyqCFGR",
+          "url": "https://x.com/adityaag/status/2133263629969715230",
+          "likes": 28,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Sam Altman",
+      "handle": "sama",
+      "kind": "chatter",
+      "headline_zh": "用 Astra 6.3 造迷你飞行车开玩笑",
+      "headline_en": "Jokes about using Astra 6.3 to build a mini flying car",
+      "points": [
+        {
+          "zh": "他开玩笑说，用 140 字提示词就能让 Astra 6.3 帮人造一辆迷你飞行车。",
+          "en": "He jokes that a 140-character prompt can get Astra 6.3 to help build a mini flying car.",
+          "tweet_id": "2133338112294302061",
+          "url": "https://x.com/sama/status/2133338112294302061"
+        },
+        {
+          "zh": "他补充说，零件和电机还得花信用卡上的几百美元。",
+          "en": "He adds that parts and motors would still cost several hundred dollars.",
+          "tweet_id": "2133338224638742597",
+          "url": "https://x.com/sama/status/2133338224638742597"
+        }
+      ],
+      "summary_en": "Jokes about using Astra 6.3 to build a mini flying car",
+      "summary_zh": "用 Astra 6.3 造迷你飞行车开玩笑",
+      "slang": [
+        {
+          "term": "prompt",
+          "definition_en": "Instructions given to an AI model",
+          "definition_zh": "给 AI 模型的指令"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "We were promised flying cars",
+          "ipa": "",
+          "definition_zh": "科技圈常见的调侃，借飞行汽车表达对未来科技承诺尚未兑现的失望。",
+          "example_zh": "他借这个老梗开场，笑称 Astra 6.3 终于能帮人实现飞行汽车的梦想，尽管只是迷你版。"
+        },
+        {
+          "phrase": "prompt",
+          "ipa": "/prɑːmpt/",
+          "definition_zh": "向生成式 AI 提供的任务指令或输入内容。",
+          "example_zh": "他声称用户只需输入一段 140 个字符的提示词，就能让模型帮忙制作迷你飞行汽车。"
+        },
+        {
+          "phrase": "spend authorization",
+          "ipa": "",
+          "definition_zh": "允许他人或系统在指定额度内动用资金的消费授权。",
+          "example_zh": "他随后补充了笑点，除了提示词，用户还得授权使用信用卡花几百美元购买零件和电机。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2133329653511401622",
+          "text": "https://t.co/TS2shBlIne https://t.co/3OnD1EVRQe",
+          "url": "https://x.com/sama/status/2133329653511401622",
+          "likes": 15141,
+          "summary_en": null
+        },
+        {
+          "id": "2133338112294302061",
+          "text": "We were promised flying cars, so we made 6.3 astra which can make you a mini flying car from a 140 character prompt.",
+          "url": "https://x.com/sama/status/2133338112294302061",
+          "likes": 13592,
+          "summary_en": null
+        },
+        {
+          "id": "2133338224638742597",
+          "text": "(And several hundred dollars of spend authorization on your credit card for parts, motors, etc.)",
+          "url": "https://x.com/sama/status/2133338224638742597",
+          "likes": 1318,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Claude",
+      "handle": "claudeai",
+      "kind": "launch",
+      "headline_zh": "Claude for Outlook 向所有付费用户开放",
+      "headline_en": "Claude for Outlook becomes available on all paid plans",
+      "points": [
+        {
+          "zh": "Claude for Outlook 已向所有付费用户开放；Word 增加了修订标记能力，PowerPoint 制作演示文稿的速度也得到提升。",
+          "en": "Claude for Outlook is now available on all paid plans. Claude also added redlining in Word and sped up presentation creation in PowerPoint.",
+          "tweet_id": "2133249367868092649",
+          "url": "https://x.com/claudeai/status/2133249367868092649"
+        },
+        {
+          "zh": "Claude 分享了 Radical Health 的案例：这家公司为美国癌症患者提供专家治疗意见和全天候护理支持。",
+          "en": "Claude highlighted Radical Health, which offers US cancer patients expert treatment opinions and round-the-clock nursing support.",
+          "tweet_id": "2133299265791316265",
+          "url": "https://x.com/claudeai/status/2133299265791316265"
+        }
+      ],
+      "summary_en": "Claude for Outlook becomes available on all paid plans",
+      "summary_zh": "Claude for Outlook 向所有付费用户开放",
+      "slang": [
+        {
+          "term": "redlining",
+          "definition_en": "Showing proposed document edits for review",
+          "definition_zh": "标示文档修订内容供人审阅"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "generally available",
+          "ipa": "",
+          "definition_zh": "软件产品已进入正式发布阶段，向符合条件的用户全面开放。",
+          "example_zh": "Claude for Outlook 已向所有付费方案的用户正式开放，与其他 Office 应用中的 Claude 功能一起提供。"
+        },
+        {
+          "phrase": "redlining",
+          "ipa": "/ˈredlaɪnɪŋ/",
+          "definition_zh": "在文档中标记增删和修改内容，以便各方审阅和协商的操作。",
+          "example_zh": "Claude 在 Word 中新增了修订标记功能，方便用户查看和审核文档中的具体改动。"
+        },
+        {
+          "phrase": "deck building",
+          "ipa": "",
+          "definition_zh": "商务和创业语境中指制作整套演示文稿。",
+          "example_zh": "Claude 提升了在 PowerPoint 中制作幻灯片的速度，这里的「deck」指一整套演示文稿。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2133249367868092649",
+          "text": "Claude for Outlook is now generally available, joining Claude for Excel, PowerPoint, and Word on all paid plans.\n\nWe've also added new redlining capabilities in Word, and faster deck building in PowerPoint.\n\nRead more: https://t.co/999PMASk8V https://t.co/ImLAd00tmA",
+          "url": "https://x.com/claudeai/status/2133249367868092649",
+          "likes": 8409,
+          "summary_en": null
+        },
+        {
+          "id": "2133299265791316265",
+          "text": "Radical Health gives cancer patients anywhere in the US an expert opinion on what their treatment would look like with the world’s top oncologists, plus 24/7 nursing support.\n\nFounder and CEO Simone Korsgaard Jensen on building it with Claude. https://t.co/Lz9dQJYUGR",
+          "url": "https://x.com/claudeai/status/2133299265791316265",
+          "likes": 3419,
+          "summary_en": null
+        }
+      ]
+    }
+  ],
+  "podcasts": [
+    {
+      "name": "Latent Space",
+      "title": "🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics",
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "summary_en": "The discussion frames protein design as a search for the right sequence of roughly 700 amino acids to address brain disease. Testing candidate sequences one by one would be impractical, so the work depends on a more efficient experimental approach.",
+      "summary_zh": "这期讨论将蛋白质设计描述为寻找约 700 个氨基酸的有效排列，以探索脑部疾病疗法。逐个测试候选序列并不现实，因此需要更高效的实验方法。"
+    }
+  ],
+  "blogs": [],
+  "vocab": [
+    {
+      "word": "immersive",
+      "ipa": "/ɪˈmɜːrsɪv/",
+      "pos": "adj",
+      "definition_en": "Making you feel completely surrounded by or involved in an experience.",
+      "definition_zh": "沉浸式的，让人产生身临其境之感的。",
+      "synonyms": [
+        "engrossing",
+        "absorbing",
+        "engaging"
+      ],
+      "example_en": "The new audio format creates an immersive experience with music and sound effects.",
+      "example_zh": "新的音频形式通过音乐和音效营造出沉浸式体验。"
+    },
+    {
+      "word": "defer",
+      "ipa": "/dɪˈfɜːr/",
+      "pos": "verb",
+      "definition_en": "To deliberately delay an action or decision until a later time.",
+      "definition_zh": "推迟，延后，指有意将行动或决定留到以后。",
+      "synonyms": [
+        "postpone",
+        "delay",
+        "put off"
+      ],
+      "example_en": "The team decided to defer the project until more capable AI models became available.",
+      "example_zh": "团队决定推迟这个项目，等能力更强的 AI 模型推出后再做。"
+    },
+    {
+      "word": "punt",
+      "ipa": "/pʌnt/",
+      "pos": "verb",
+      "definition_en": "To put off dealing with a problem or making a decision, often to avoid immediate difficulty.",
+      "definition_zh": "暂时搁置，把问题或决定往后拖，常带有回避眼前困难的意味。",
+      "synonyms": [
+        "defer",
+        "shelve",
+        "put off"
+      ],
+      "example_en": "We could punt this feature to next quarter and focus on improving reliability.",
+      "example_zh": "我们可以把这个功能推到下个季度，先集中精力提高系统的可靠性。"
+    },
+    {
+      "word": "overhang",
+      "ipa": "/ˈoʊvərhæŋ/",
+      "pos": "noun",
+      "definition_en": "An accumulated amount of something that remains unused, unresolved, or unrealized.",
+      "definition_zh": "积压量，尚未消化或释放的存量，在科技语境中可指尚未转化为实际应用的能力。",
+      "synonyms": [
+        "backlog",
+        "surplus",
+        "accumulation"
+      ],
+      "example_en": "There is a large overhang of AI capabilities that developers have yet to turn into useful products.",
+      "example_zh": "AI 已经积累了大量能力，开发者还没有将其转化为实用的产品。"
+    },
+    {
+      "word": "autonomously",
+      "ipa": "/ɔːˈtɑːnəməsli/",
+      "pos": "adv",
+      "definition_en": "Independently, without requiring continuous external control or supervision.",
+      "definition_zh": "自主地，独立地，无需持续的外部控制或监督。",
+      "synonyms": [
+        "independently",
+        "self-sufficiently",
+        "without supervision"
+      ],
+      "example_en": "The coding agent can autonomously identify bugs and propose fixes.",
+      "example_zh": "这个编程智能体可以自主识别程序缺陷并提出修复方案。"
+    },
+    {
+      "word": "deflation",
+      "ipa": "/diːˈfleɪʃən/",
+      "pos": "noun",
+      "definition_en": "A general decline in prices, or by analogy, a decrease in the cost of accomplishing something.",
+      "definition_zh": "通货紧缩，也可引申为完成某件事所需成本的持续下降。",
+      "synonyms": [
+        "price decline",
+        "cost reduction",
+        "decrease"
+      ],
+      "example_en": "Rapid improvements in AI could lead to deflation in the cost of software development.",
+      "example_zh": "AI 的快速进步可能使软件开发成本持续下降。"
+    },
+    {
+      "word": "adoption",
+      "ipa": "/əˈdɑːpʃən/",
+      "pos": "noun",
+      "definition_en": "The process of beginning to use a new technology, product, or practice.",
+      "definition_zh": "采用，普及，指用户开始使用新技术、产品或方法的过程。",
+      "synonyms": [
+        "uptake",
+        "acceptance",
+        "implementation"
+      ],
+      "example_en": "The adoption of AI coding tools accelerated after developers saw how much time they could save.",
+      "example_zh": "开发者看到 AI 编程工具能节省多少时间后，这类工具的普及速度加快了。"
+    },
+    {
+      "word": "phenomenon",
+      "ipa": "/fəˈnɑːmɪnən/",
+      "pos": "noun",
+      "definition_en": "An observable event, fact, or pattern that is interesting or worth explaining.",
+      "definition_zh": "现象，指可以观察到且值得关注或解释的事件、事实或规律。",
+      "synonyms": [
+        "occurrence",
+        "development",
+        "observable pattern"
+      ],
+      "example_en": "Engineers delaying work in anticipation of better AI models is an interesting phenomenon.",
+      "example_zh": "工程师因为期待更好的 AI 模型而推迟工作，是一个有趣的现象。"
+    }
+  ],
+  "quote": {
+    "text_en": "The best way to predict the future is to invent it.",
+    "text_zh": "预测未来最好的方式，就是创造未来。",
+    "author": "Alan Kay"
+  },
+  "slang_glossary": [
+    {
+      "term": "prompt",
+      "definition_en": "An instruction or input given to an AI model to guide its response.",
+      "definition_zh": "提示词，提供给 AI 模型并引导其生成回答的指令或输入。"
+    },
+    {
+      "term": "Tech Credit",
+      "definition_en": "A coined term for deliberately postponing technical work in anticipation of future tools making it easier and cheaper.",
+      "definition_zh": "技术信用，作者自创的说法，指主动推迟技术工作，预期未来更强的工具能以更低成本完成它。"
+    },
+    {
+      "term": "product overhang",
+      "definition_en": "The gap between what existing technology can already do and what available products actually deliver.",
+      "definition_zh": "产品应用滞后，指现有技术已经具备的能力与实际产品已实现的功能之间的差距。"
+    },
+    {
+      "term": "Claude Code moment",
+      "definition_en": "A tipping point when many users suddenly recognize a tool's usefulness and adoption accelerates.",
+      "definition_zh": "Claude Code 式爆发时刻，指大量用户突然意识到某款工具的价值，推动其迅速普及的转折点。"
+    },
+    {
+      "term": "slop",
+      "definition_en": "A dismissive term for low-quality, mass-produced content, especially content generated by AI.",
+      "definition_zh": "粗制滥造的内容，尤其指批量生成、缺乏价值的 AI 内容，带有贬义。"
+    },
+    {
+      "term": "coding agent",
+      "definition_en": "An AI system that can perform programming tasks with some degree of independence.",
+      "definition_zh": "编程智能体，能够在一定程度上自主完成编写代码、测试和调试等任务的 AI 系统。"
+    },
+    {
+      "term": "SI",
+      "definition_en": "In AI discussions, often short for superintelligence, a hypothetical intelligence that surpasses human abilities across a broad range of tasks.",
+      "definition_zh": "在 AI 讨论中通常指超级智能，即一种在广泛任务上超越人类能力的假想智能。"
+    },
+    {
+      "term": "model meta",
+      "definition_en": "The currently favored strategies, model choices, and workflows for getting the best results from AI models.",
+      "definition_zh": "当前主流的模型使用套路，包括模型选择、使用策略和工作流，借用了游戏圈中「版本主流玩法」的说法。"
+    },
+    {
+      "term": "AGI",
+      "definition_en": "Artificial general intelligence, a proposed form of AI capable of performing a broad range of intellectual tasks at roughly human level or beyond.",
+      "definition_zh": "通用人工智能，指能够在广泛的智力任务上达到或超越人类水平的 AI，其具体定义尚无统一标准。"
+    },
+    {
+      "term": "Series A",
+      "definition_en": "An early round of startup financing, typically following seed funding, used to develop the business and support growth.",
+      "definition_zh": "A 轮融资，通常在种子轮之后进行，用于完善业务并支持公司增长。"
+    },
+    {
+      "term": "vibe shift",
+      "definition_en": "A noticeable change in the collective mood, attitudes, or cultural atmosphere.",
+      "definition_zh": "风向转变，指群体情绪、态度或文化氛围发生明显变化。"
+    },
+    {
+      "term": "Persistent mode",
+      "definition_en": "A feature mode that allows a system to retain state or continue operating over time, with exact behavior depending on the product.",
+      "definition_zh": "持久模式，允许系统持续运行或保留状态的功能模式，具体行为取决于产品设计。"
+    },
+    {
+      "term": "frontier technologies",
+      "definition_en": "Advanced, emerging technologies that push the boundaries of current capabilities.",
+      "definition_zh": "前沿技术，指正在拓展现有能力边界的先进新兴技术。"
+    },
+    {
+      "term": "redlining",
+      "definition_en": "In performance-related slang, operating at or near maximum capacity, like an engine reaching the red zone on its gauge.",
+      "definition_zh": "在性能相关的口语中指接近极限运转，源自发动机转速表进入红色警戒区的比喻。"
+    },
+    {
+      "term": "bot account",
+      "definition_en": "An online account operated partly or entirely by automated software.",
+      "definition_zh": "机器人账号，部分或完全由自动化程序操控的网络账号。"
+    },
+    {
+      "term": "leak a prompt",
+      "definition_en": "To accidentally or deliberately reveal instructions that were intended to remain hidden from users.",
+      "definition_zh": "泄露提示词，指意外或主动暴露原本不打算向用户展示的 AI 指令。"
+    },
+    {
+      "term": "roll out",
+      "definition_en": "To introduce a new product or feature to users, often gradually.",
+      "definition_zh": "上线、逐步推送，常指分批向用户开放新产品或新功能。"
+    },
+    {
+      "term": "AI agent",
+      "definition_en": "An AI system that can plan and take actions to accomplish a goal.",
+      "definition_zh": "AI 智能体，能够围绕目标进行规划并采取行动的人工智能系统。"
+    },
+    {
+      "term": "set as default",
+      "definition_en": "To make an option the automatic choice unless the user selects another one.",
+      "definition_zh": "设为默认选项，在用户没有另行选择时自动使用该选项。"
+    },
+    {
+      "term": "punt it",
+      "definition_en": "To postpone dealing with something, especially a difficult task or decision.",
+      "definition_zh": "先搁着、往后推，尤其指暂时不处理棘手的任务或决定。"
+    },
+    {
+      "term": "opportunity cost",
+      "definition_en": "The value of the best alternative forgone when making a choice.",
+      "definition_zh": "机会成本，指做出某项选择时所放弃的最佳替代方案的价值。"
+    },
+    {
+      "term": "ship",
+      "definition_en": "In software development, to release a product, feature, or update to users.",
+      "definition_zh": "在软件开发中指发布、交付或上线产品、功能及更新。"
+    },
+    {
+      "term": "make quick work of",
+      "definition_en": "To finish a task quickly and with little difficulty.",
+      "definition_zh": "迅速而轻松地搞定某项任务。"
+    },
+    {
+      "term": "allergic to",
+      "definition_en": "A figurative way to describe a strong dislike of or reluctance to do something.",
+      "definition_zh": "对某事「过敏」，比喻非常排斥或不愿意做某件事。"
+    },
+    {
+      "term": "tech debt",
+      "definition_en": "Short for technical debt, the future cost of taking shortcuts in software development today.",
+      "definition_zh": "技术债，指为了眼前的开发速度而采取简化方案，导致未来需要付出的额外维护或重构成本。"
+    },
+    {
+      "term": "tech deflation",
+      "definition_en": "An informal term for the declining cost of accomplishing technical tasks as tools improve.",
+      "definition_zh": "技术通缩，一种非正式说法，指随着工具进步，完成同类技术任务所需的成本不断下降。"
+    },
+    {
+      "term": "take off",
+      "definition_en": "To suddenly become successful, popular, or widely adopted.",
+      "definition_zh": "迅速走红、爆发式增长，形容产品或趋势突然获得广泛认可。"
+    },
+    {
+      "term": "AI labs",
+      "definition_en": "Organizations or research groups that develop and study artificial intelligence models and systems.",
+      "definition_zh": "AI 实验室，行业中常用来统称研发人工智能模型和系统的机构或研究团队。"
+    }
+  ],
+  "stats": {
+    "builders": 15,
+    "podcasts": 1,
+    "blogs": 0,
+    "totalTweets": 31,
+    "feedGeneratedAt": "2026-12-17T06:27:19.914Z"
+  }
+}
