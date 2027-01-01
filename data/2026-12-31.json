@@ -1,0 +1,903 @@
+{
+  "date": "2026-12-31",
+  "builders": [
+    {
+      "name": "Swyx",
+      "handle": "swyx",
+      "kind": "opinion",
+      "headline_zh": "swyx质疑Pangram逐句识别AI写作的可信度",
+      "headline_en": "swyx questions Pangram's sentence-level AI writing detection",
+      "points": [
+        {
+          "zh": "swyx认为，Pangram逐句判断文字是否由AI生成，容易误判；不该仅凭检测结果指责作者。",
+          "en": "swyx argues that Pangram's sentence-level AI writing detector can produce false positives and should not be used alone to accuse an author.",
+          "tweet_id": "2138456364330443216",
+          "url": "https://x.com/swyx/status/2138456364330443216"
+        },
+        {
+          "zh": "AI Engineer伦敦大会公布2027年首场活动的议题，包括模型评测、安全和产品工程；演讲提案征集即将截止。",
+          "en": "The first AI Engineer event of 2027 in London has set tracks including model evaluations, security, and product engineering; its call for talks is about to close.",
+          "tweet_id": "2138431656059109403",
+          "url": "https://x.com/swyx/status/2138431656059109403"
+        }
+      ],
+      "summary_en": "swyx questions Pangram's sentence-level AI writing detection",
+      "summary_zh": "swyx质疑Pangram逐句识别AI写作的可信度",
+      "slang": [
+        {
+          "term": "SOTA",
+          "definition_en": "State of the art; the best reported performance in a field.",
+          "definition_zh": "当前领域内的领先水平。"
+        },
+        {
+          "term": "evals",
+          "definition_en": "Tests used to assess AI model or system performance.",
+          "definition_zh": "评估AI模型或系统表现的测试。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "false positive rate",
+          "ipa": "",
+          "definition_zh": "假阳性率，指实际为阴性的样本被错误判定为阳性的比例。",
+          "example_zh": "swyx 质疑 Pangram 的误报率过高，把许多人类原创的文字错误地判定为 AI 生成。"
+        },
+        {
+          "phrase": "sentence level detection",
+          "ipa": "",
+          "definition_zh": "句子级检测，指以单个句子为单位进行识别或判断。",
+          "example_zh": "Pangram 宣称能逐句判断文字是否由 AI 生成，swyx 对这种检测精度表示强烈怀疑。"
+        },
+        {
+          "phrase": "entropy",
+          "ipa": "/ˈɛntrəpi/",
+          "definition_zh": "信息熵，衡量随机变量不确定性的指标。",
+          "example_zh": "swyx 借用信息熵的概念，质疑短短一句话能否提供足够的统计信息，让检测工具百分之百确定作者是 AI。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2138456364330443216",
+          "text": "guys, Pangram has a shockingly high false positive rate. They're advertising sentence level detection!??! do you know how much entropy you need to accumulate to have a \"100%\" confidence its written by ai*?\n\ni can't believe you guys want to believe so hard that you buy that bullshit and bully this poor man into submission over a faulty** tool. Have you considered that some people write so much that AI SOUNDS LIKE THEM rather than other way around?\n\nyes, there's ways to Write Like A Human, which I have taught in my writing retreat. but many don't, and thats fine. Back the fuck off and address the actual harms done, don't nitpick messaging like a bunch of peanut gallerians.\n\n*and that's IF you know the model in advance\n\n**it's probably a good business as a16z thinks, and it may even be SOTA. but you guys are buying the marketing way way too much man",
+          "url": "https://x.com/swyx/status/2138456364330443216",
+          "likes": 211,
+          "summary_en": "Pangram’s sentence-level AI detection is too prone to false positives to justify public accusations. Critics should focus on actual harms and recognize that AI can mimic prolific human writers."
+        },
+        {
+          "id": "2138431656059109403",
+          "text": "track themes for the first @AIE of 2027 (https://t.co/DyS71jdVe3) have been finalized, covering:\n\n• Evals\n• Graphs\n• Security\n• Frontier AI\n• Sovereign AI\n• Context (MCP)\n• Outcome Engines\n• Verifiable Systems\n• System One models\n• Product Engineering\n• Technical Leadership\n\nCFP closes TOMORROW.\nlast min discounts for subscribers within\n\nsee you in London!",
+          "url": "https://x.com/swyx/status/2138431656059109403",
+          "likes": 75,
+          "summary_en": null
+        },
+        {
+          "id": "2138376846370885756",
+          "text": "@Coding_Career @AIE @Anthropic @vercel @cognition @FireworksAI_HQ @temporal on @latentspace has full slides and the talk at aie sydney https://t.co/mi7xHpHYij",
+          "url": "https://x.com/swyx/status/2138376846370885756",
+          "likes": 5,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Thibault Sottiaux",
+      "handle": "thsottiaux",
+      "kind": "chatter",
+      "headline_zh": "thsottiaux用夸张道歉文调侃密集发布与额度重置",
+      "headline_en": "thsottiaux jokes about a release spree and rate-limit resets",
+      "points": [
+        {
+          "zh": "这篇戏仿道歉文罗列密集发布的AI产品，随后称自己多次手动重置使用额度，结尾又预告明天再重置一次。",
+          "en": "A satirical apology lists a burst of AI releases, claims repeated manual usage-limit resets, then ends by promising another reset tomorrow.",
+          "tweet_id": "2138488687654748540",
+          "url": "https://x.com/thsottiaux/status/2138488687654748540"
+        }
+      ],
+      "summary_en": "thsottiaux jokes about a release spree and rate-limit resets",
+      "summary_zh": "thsottiaux用夸张道歉文调侃密集发布与额度重置",
+      "slang": [
+        {
+          "term": "shipped",
+          "definition_en": "Released a product or feature to users.",
+          "definition_zh": "将产品或功能发布给用户。"
+        },
+        {
+          "term": "rate limit",
+          "definition_en": "A cap on how much of a service someone can use in a period.",
+          "definition_zh": "一段时间内的服务使用额度上限。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "shipped",
+          "ipa": "/ʃɪpt/",
+          "definition_zh": "科技圈常用语，指将产品或功能正式发布给用户。",
+          "example_zh": "作者用假装道歉的口吻，调侃团队在十二月密集上线了大量新产品和功能。"
+        },
+        {
+          "phrase": "native audio and video understanding",
+          "ipa": "",
+          "definition_zh": "原生音视频理解能力，指模型能直接处理和理解音频及视频内容。",
+          "example_zh": "作者将原生音视频理解列为团队短短几周内发布的多项能力之一。"
+        },
+        {
+          "phrase": "Persistent mode",
+          "ipa": "",
+          "definition_zh": "持久模式，通常指能够持续运行或保留任务状态的工作模式。",
+          "example_zh": "作者将 Codex 的「持久模式」列入十二月密集发布的功能清单，但没有具体解释其运行机制。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2138488687654748540",
+          "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
+          "url": "https://x.com/thsottiaux/status/2138488687654748540",
+          "likes": 28781,
+          "summary_en": "A tongue-in-cheek apology for December’s flood of AI releases and repeated Astra usage-limit resets reveals that another reset was already scheduled when the supposed final one was announced."
+        }
+      ]
+    },
+    {
+      "name": "Peter Yang",
+      "handle": "petergyang",
+      "kind": "opinion",
+      "headline_zh": "petergyang认为多数用户更看重AI性格，而非极致智能",
+      "headline_en": "petergyang says most users may value AI personality over maximum intelligence",
+      "points": [
+        {
+          "zh": "他认为，对多数普通用户来说，智能足够好且性格讨喜的AI，可能比一味追求更高智能的模型更有吸引力。",
+          "en": "He argues that most people may prefer an AI with adequate intelligence and a compelling personality over one optimized chiefly for intelligence.",
+          "tweet_id": "2138443332359700723",
+          "url": "https://x.com/petergyang/status/2138443332359700723"
+        },
+        {
+          "zh": "他预测HBO版《哈利·波特》完结后的人气会超过《权力的游戏》，理由之一是原著已有结局。",
+          "en": "He predicts HBO's Harry Potter series will ultimately surpass Game of Thrones in popularity, partly because its source story already has an ending.",
+          "tweet_id": "2138460521330598397",
+          "url": "https://x.com/petergyang/status/2138460521330598397"
+        }
+      ],
+      "summary_en": "petergyang says most users may value AI personality over maximum intelligence",
+      "summary_zh": "petergyang认为多数用户更看重AI性格，而非极致智能",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "model attribute",
+          "ipa": "",
+          "definition_zh": "模型属性，指用于描述或评价 AI 模型的某一项特征。",
+          "example_zh": "Peter 将智能水平视为模型的众多属性之一，并质疑人们是否高估了它对普通用户的重要性。"
+        },
+        {
+          "phrase": "good enough intelligence",
+          "ipa": "",
+          "definition_zh": "足以满足实际需求的智能水平，强调达到可用门槛即可。",
+          "example_zh": "Peter 认为，大多数用户可能更喜欢一个智力够用、个性又讨喜的 AI，即使它的智能水平没有达到最高。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2138460521330598397",
+          "text": "I predict that the new Harry Potter on HBO will be more popular than Game of Thrones when it's all finished (and they can't screw up the ending either since it's written already).\n\nIt's also great to have an HBO show that I can watch with my kids.",
+          "url": "https://x.com/petergyang/status/2138460521330598397",
+          "likes": 1287,
+          "summary_en": null
+        },
+        {
+          "id": "2138443332359700723",
+          "text": "For most normal people, I don't think intelligence is actually as important a model attribute as folks think. \n\nI think most people prefer an AI with good enough intelligence and an amazing personality.",
+          "url": "https://x.com/petergyang/status/2138443332359700723",
+          "likes": 80,
+          "summary_en": null
+        },
+        {
+          "id": "2138490568531669016",
+          "text": "If you enjoyed this, sign up for free to my newsletter to get my best AI and product guides.\n\nJoin 110,000+ subscribers here:\nhttps://t.co/yz9xcsfrhF",
+          "url": "https://x.com/petergyang/status/2138490568531669016",
+          "likes": 1,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Madhu Guru",
+      "handle": "realmadhuguru",
+      "kind": "opinion",
+      "headline_zh": "患者向医生提问的质量，或是AI医疗影响的早期信号",
+      "headline_en": "Better patient questions may be an early signal of AI's healthcare impact",
+      "points": [
+        {
+          "zh": "realmadhuguru认为，AI可能先改善患者的病情研究、问诊和诊断探索，再逐渐反映在健康结果上。其个人经历是，两位医生认可了AI辅助研究提出的部分假设与检查建议。",
+          "en": "realmadhuguru suggests AI's early healthcare impact may appear in patient research and doctor conversations before health outcomes. In a personal example, two doctors found some AI-assisted hypotheses and test ideas plausible.",
+          "tweet_id": "2138414517575107061",
+          "url": "https://x.com/realmadhuguru/status/2138414517575107061"
+        }
+      ],
+      "summary_en": "Better patient questions may be an early signal of AI's healthcare impact",
+      "summary_zh": "患者向医生提问的质量，或是AI医疗影响的早期信号",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "leading indicator",
+          "ipa": "",
+          "definition_zh": "先行指标，指能够提前反映未来变化趋势的信号。",
+          "example_zh": "作者提出，患者借助 AI 研究病情后向医生提出的问题质量，可能是观察 AI 如何影响医疗行业的早期指标。"
+        },
+        {
+          "phrase": "hard to pin down",
+          "ipa": "",
+          "definition_zh": "难以明确界定、准确识别或确定。",
+          "example_zh": "这里指那些病因或诊断难以明确的健康问题，作者好奇 AI 是否让相关医患讨论变得更加深入。"
+        },
+        {
+          "phrase": "plausible",
+          "ipa": "/ˈplɔːzəbəl/",
+          "definition_zh": "有一定道理、具备可信度，但尚未得到证实。",
+          "example_zh": "两位医生认为 AI 辅助研究提出的一些意外假设值得考虑，但这并不意味着这些假设已经得到医学验证。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2138414517575107061",
+          "text": "A leading indicator of AI's impact on healthcare might be the quality of questions patients bring to their doctors after researching their conditions with AI.\n\nI wonder if doctors are already noticing an increase in the depth, breadth and rigor of these conversations - esp around hard to pin down health conditions.\n\nOn appointments with two different doctors recently, I brought my AI research and they found some unexpected hypotheses plausible and appreciated the creativity of the suggested tests. Both asked me to share my detailed notes and followed up on them.\n\nGiven how early we are in AI adoption, much of its impact is probably still playing out in the earlier stages of the healthcare journey - patient research, doctor conversations and diagnostic exploration. \n\nThe scaled impact on health outcomes will take longer to measure.\n\nCurious if anyone has seen data on this or if physicians are observing this broadly in their practice.",
+          "url": "https://x.com/realmadhuguru/status/2138414517575107061",
+          "likes": 8,
+          "summary_en": "The quality of questions patients bring to doctors after researching with AI could be an early indicator of AI’s healthcare impact. Two doctors followed up on AI-generated diagnostic hypotheses, though broader evidence remains unclear."
+        }
+      ]
+    },
+    {
+      "name": "Amjad Masad",
+      "handle": "amasad",
+      "kind": "opinion",
+      "headline_zh": "amasad支持Jensen Huang主张由人掌控AI",
+      "headline_en": "amasad backs Jensen Huang's vision of human-controlled AI",
+      "points": [
+        {
+          "zh": "amasad支持Jensen Huang将AI视为人人可用、受人控制的工具，并认为AI安全问题可以通过技术解决；他同时批评部分AI从业者和政治力量。",
+          "en": "amasad supports Jensen Huang's view of AI as an accessible tool under human control and argues that AI safety is technically solvable, while criticizing parts of the AI field and political establishment.",
+          "tweet_id": "2138187559565971732",
+          "url": "https://x.com/amasad/status/2138187559565971732"
+        }
+      ],
+      "summary_en": "amasad backs Jensen Huang's vision of human-controlled AI",
+      "summary_zh": "amasad支持Jensen Huang主张由人掌控AI",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "AI safety",
+          "ipa": "",
+          "definition_zh": "人工智能安全，研究如何确保 AI 系统可靠、可控并避免造成危害的领域。",
+          "example_zh": "作者支持他所理解的黄仁勋的观点，即 AI 安全是一个可以通过技术手段解决的问题。"
+        },
+        {
+          "phrase": "misanthropic",
+          "ipa": "/ˌmɪsənˈθrɑːpɪk/",
+          "definition_zh": "厌恶人类的，对人性或人类整体抱有强烈敌意的。",
+          "example_zh": "作者用这个带有强烈贬义的词批评部分 AI 从业者，表达他对这些人价值观的主观看法。"
+        },
+        {
+          "phrase": "scapegoated",
+          "ipa": "/ˈskeɪpɡoʊtɪd/",
+          "definition_zh": "被当作替罪羊，受到本应由他人或集体承担的指责。",
+          "example_zh": "作者认为黄仁勋被政治建制派推出来承担不公平的指责。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2138187559565971732",
+          "text": "It shouldn’t be any surprise that many working on AI are expressly misanthropic and want to destroy everything you hold dear.\n\nThis is partly why I came to the defense of Jensen Huang. Strikes me as one of the few leaders that believes that AI can and should be a tool under human control, accessible to everyone. And that AI safety is a solvable technical problem. Especially if you didn’t wake up a loser.\n\nIt’s also no surprise that he’s the one who was scapegoated because the political establishment is also misanthropically aligned.",
+          "url": "https://x.com/amasad/status/2138187559565971732",
+          "likes": 2597,
+          "summary_en": "Jensen Huang deserves defending for advocating universally accessible, human-controlled AI and treating safety as a solvable technical problem. The criticism he faces is attributed to perceived anti-human attitudes in AI and politics."
+        }
+      ]
+    },
+    {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "kind": "opinion",
+      "headline_zh": "rauchg预计软件开发在2027年会继续提速",
+      "headline_en": "rauchg expects software development to accelerate again in 2027",
+      "points": [
+        {
+          "zh": "rauchg用合并的PR（代码变更请求）数量描绘2026年的开发提速，并预测2027年会更快。",
+          "en": "rauchg uses merged PRs, or code-change requests, to illustrate faster development in 2026 and predicts further acceleration in 2027.",
+          "tweet_id": "2138451554386813098",
+          "url": "https://x.com/rauchg/status/2138451554386813098"
+        },
+        {
+          "zh": "他更新了相关指南，称P-256和Ed25519两种数字签名算法现已正式弃用。",
+          "en": "He says updated guidance now officially deprecates the P-256 and Ed25519 digital-signature algorithms.",
+          "tweet_id": "2138481898263556439",
+          "url": "https://x.com/rauchg/status/2138481898263556439"
+        }
+      ],
+      "summary_en": "rauchg expects software development to accelerate again in 2027",
+      "summary_zh": "rauchg预计软件开发在2027年会继续提速",
+      "slang": [
+        {
+          "term": "PR",
+          "definition_en": "Pull request; a proposed code change submitted for review and merging.",
+          "definition_zh": "拉取请求，提交审核并合并的代码变更。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "merged PR",
+          "ipa": "",
+          "definition_zh": "已合并的拉取请求，指其中的代码改动已被整合进目标分支。",
+          "example_zh": "Guillermo 用每一粒沙子代表一次已合并的代码变更，直观展示软件开发活动在 2026 年的加速。"
+        },
+        {
+          "phrase": "deprecated",
+          "ipa": "/ˈdɛprəkeɪtɪd/",
+          "definition_zh": "已弃用，指某项技术仍可能可用，但官方已不再推荐使用。",
+          "example_zh": "作者在更新技术指南时表示，P-256 和 Ed25519 在该指南中已被正式标记为弃用。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2138454083388518872",
+          "text": "Vercel’s got your back 🔒 https://t.co/iJljdYiky5",
+          "url": "https://x.com/rauchg/status/2138454083388518872",
+          "likes": 294,
+          "summary_en": null
+        },
+        {
+          "id": "2138451554386813098",
+          "text": "Each grain of sand is a merged PR.\n2026 saw a massive acceleration.\n2027 will be even faster. https://t.co/iB97ZKO3Ls",
+          "url": "https://x.com/rauchg/status/2138451554386813098",
+          "likes": 201,
+          "summary_en": null
+        },
+        {
+          "id": "2138481898263556439",
+          "text": "Updated https://t.co/HGcPB1iDyM with the latest guidance. P-256/Ed25519 now officially deprecated.",
+          "url": "https://x.com/rauchg/status/2138481898263556439",
+          "likes": 14,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Aaron Levie",
+      "handle": "levie",
+      "kind": "opinion",
+      "headline_zh": "levie认为AI让程序员把更多时间花在有价值的问题上",
+      "headline_en": "levie says AI lets programmers spend more time on valuable problems",
+      "points": [
+        {
+          "zh": "levie认为，AI减少了编程中的繁琐工作，让开发者更快把软件交给客户；原本以月计的反馈周期，如今可能缩至数天。他认为其他文书性工作较多的职业也可能受益。",
+          "en": "levie argues that AI reduces tedious coding work and gets software to customers faster, potentially shrinking feedback cycles from months to days. He sees possible benefits for other professions with substantial routine work.",
+          "tweet_id": "2138161568659677228",
+          "url": "https://x.com/levie/status/2138161568659677228"
+        }
+      ],
+      "summary_en": "levie says AI lets programmers spend more time on valuable problems",
+      "summary_zh": "levie认为AI让程序员把更多时间花在有价值的问题上",
+      "slang": [],
+      "keywords": [
+        {
+          "phrase": "direct value",
+          "ipa": "",
+          "definition_zh": "直接价值，指用户能够直接感知或获得的实际收益。",
+          "example_zh": "Aaron 指出，过去程序员的大量时间花在繁琐却必要的工作上，而客户从中直接获得的价值很有限。"
+        },
+        {
+          "phrase": "inverted",
+          "ipa": "/ɪnˈvɝːtɪd/",
+          "definition_zh": "颠倒或反转，指原有的顺序、关系或占比发生逆转。",
+          "example_zh": "作者用这个词描述 AI 带来的时间分配变化，程序员如今可以把更多精力投入有趣且有价值的问题。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2138161568659677228",
+          "text": "It’s not immediately obvious which professions have this same type of experience, but coding is one area where it’s hard to find a lot of experts that want to go back to the way things were. \n\nThe majority of the time you spend coding is not on the glamorous parts that are about solving interesting problems, but often tedious yet necessary work that the customer eventually gets very little direct value from.\n\nThe time now is almost entirely inverted and you get to spend a much larger chunk of energy on then fun parts, plus you get to actually get software to customers far faster so you see the value of your work quicker. The feedback loop that used to be measured in months can now be days.\n\nAgain not every job category will have these same benefits. But anecdotally I’ve heard of plenty of similar stories from doctors, architects, lawyers, and other jobs that have tons of rote and long tail work that isn’t why you get into the profession.",
+          "url": "https://x.com/levie/status/2138161568659677228",
+          "likes": 450,
+          "summary_en": "AI is shifting coding time from tedious implementation toward creative problem-solving, shortening customer feedback cycles from months to days. Other professions with substantial routine work may see similar benefits."
+        }
+      ]
+    },
+    {
+      "name": "Matt Turck",
+      "handle": "mattturck",
+      "kind": "opinion",
+      "headline_zh": "名校与顶级机构的声誉，可能靠筛选既有赢家自我强化",
+      "headline_en": "Elite institutions may reinforce their reputations by selecting likely winners",
+      "points": [
+        {
+          "zh": "mattturck认为，名校、顶级风投和投行倾向选择已显露成功迹象的人或公司；随后取得的成绩又强化这些机构的品牌。",
+          "en": "mattturck argues that elite schools, venture firms, and banks select people or companies already likely to succeed, then gain reputational credit for their later success.",
+          "tweet_id": "2138332816811450601",
+          "url": "https://x.com/mattturck/status/2138332816811450601"
+        }
+      ],
+      "summary_en": "Elite institutions may reinforce their reputations by selecting likely winners",
+      "summary_zh": "名校与顶级机构的声誉，可能靠筛选既有赢家自我强化",
+      "slang": [
+        {
+          "term": "VC",
+          "definition_en": "Venture capital; investment in young, high-growth companies.",
+          "definition_zh": "风险投资，通常投资于有增长潜力的初创公司。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "self-reinforcing loop",
+          "ipa": "",
+          "definition_zh": "自我强化循环，指某个过程产生的结果反过来强化其初始条件。",
+          "example_zh": "顶尖机构凭借声誉吸引并筛选高潜力对象，这些对象后来的成功又进一步巩固了机构的声誉。"
+        },
+        {
+          "phrase": "pre-validated",
+          "ipa": "/ˌpriːˈvælɪdeɪtɪd/",
+          "definition_zh": "事先已获得外部认可或通过其他筛选的。",
+          "example_zh": "作者用这个词形容藤校偏好的学生，他们在入学前就已通过成绩、履历等证明了自己的能力。"
+        },
+        {
+          "phrase": "legible founders",
+          "ipa": "",
+          "definition_zh": "背景、能力和成功潜力容易被投资人理解和评估的创始人。",
+          "example_zh": "作者暗示顶级风投偏爱拥有熟悉履历和明确能力信号的创始人，因为这类人更容易被现有投资标准识别。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2138332816811450601",
+          "text": "The self-reinforcing loop of top institutions:\n\n* Ivy league schools admit the most pre-validated kids\n\n* Top VCs pick the most legible founders\n\n* Top investment banks select the companies most likely to be acquired\n\nPre-ordained success reinforces the brand\n\nRinse &amp; repeat",
+          "url": "https://x.com/mattturck/status/2138332816811450601",
+          "likes": 41,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Zara Zhang",
+      "handle": "zarazhangrui",
+      "kind": "chatter",
+      "headline_zh": "zarazhangrui分享2027年日历和圣诞网站改版",
+      "headline_en": "zarazhangrui shares 2027 calendars and holiday website redesigns",
+      "points": [
+        {
+          "zh": "她说团队在48小时内为20多人重新设计了网站，作为圣诞礼物。",
+          "en": "She says her team redesigned websites for more than 20 people within 48 hours as a Christmas gift.",
+          "tweet_id": "2138455042109985173",
+          "url": "https://x.com/zarazhangrui/status/2138455042109985173"
+        },
+        {
+          "zh": "她制作了可打印的2027年日历。",
+          "en": "She made printable calendars for 2027.",
+          "tweet_id": "2138401350375633297",
+          "url": "https://x.com/zarazhangrui/status/2138401350375633297"
+        }
+      ],
+      "summary_en": "zarazhangrui shares 2027 calendars and holiday website redesigns",
+      "summary_zh": "zarazhangrui分享2027年日历和圣诞网站改版",
+      "slang": [],
+      "keywords": [],
+      "tweets": [
+        {
+          "id": "2138401350375633297",
+          "text": "Made some cute printable calendars for 2027! https://t.co/GKXQEaC0iN",
+          "url": "https://x.com/zarazhangrui/status/2138401350375633297",
+          "likes": 42,
+          "summary_en": null
+        },
+        {
+          "id": "2138455042109985173",
+          "text": "We redesigned 20+ people's website as a Christmas gift! All were done in just 48 hours https://t.co/JGlHMfD2kq",
+          "url": "https://x.com/zarazhangrui/status/2138455042109985173",
+          "likes": 27,
+          "summary_en": null
+        },
+        {
+          "id": "2138401420961546547",
+          "text": "Link: https://t.co/YrV83bWo1K",
+          "url": "https://x.com/zarazhangrui/status/2138401420961546547",
+          "likes": 3,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Nikunj Kothari",
+      "handle": "nikunj",
+      "kind": "chatter",
+      "headline_zh": "nikunj告别乌代浦，纪念四代同堂",
+      "headline_en": "nikunj leaves Udaipur grateful for a four-generation gathering",
+      "points": [
+        {
+          "zh": "nikunj告别乌代浦，并感谢有机会与家中四代人相聚。",
+          "en": "nikunj says goodbye to Udaipur and reflects on a gathering of four generations of family.",
+          "tweet_id": "2138301538154291267",
+          "url": "https://x.com/nikunj/status/2138301538154291267"
+        }
+      ],
+      "summary_en": "nikunj leaves Udaipur grateful for a four-generation gathering",
+      "summary_zh": "nikunj告别乌代浦，纪念四代同堂",
+      "slang": [],
+      "keywords": [],
+      "tweets": [
+        {
+          "id": "2138301538154291267",
+          "text": "See you next time Udaipur. Thankful to get the chance to have the four generations together  👋 https://t.co/zbgFGA1UGT",
+          "url": "https://x.com/nikunj/status/2138301538154291267",
+          "likes": 226,
+          "summary_en": null
+        }
+      ]
+    },
+    {
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "kind": "opinion",
+      "headline_zh": "danshipper复盘2026年AI预测的对错",
+      "headline_en": "danshipper reviews which of his 2026 AI predictions held up",
+      "points": [
+        {
+          "zh": "他回顾一年前的AI预测，讨论以智能体为核心的软件、AI订阅、知识工作方式，以及AI会增加工作还是造成大规模失业。",
+          "en": "He revisits his AI predictions on agent-centered software, subscriptions, knowledge work, and whether AI creates more work or mass unemployment.",
+          "tweet_id": "2138273921585774879",
+          "url": "https://x.com/danshipper/status/2138273921585774879"
+        }
+      ],
+      "summary_en": "danshipper reviews which of his 2026 AI predictions held up",
+      "summary_zh": "danshipper复盘2026年AI预测的对错",
+      "slang": [
+        {
+          "term": "agent-native",
+          "definition_en": "Software designed around AI agents taking actions.",
+          "definition_zh": "以能执行任务的AI智能体为核心设计的软件。"
+        }
+      ],
+      "keywords": [
+        {
+          "phrase": "agent-native software",
+          "ipa": "",
+          "definition_zh": "智能体原生软件，指从设计之初就围绕 AI 智能体的能力和工作方式构建的软件。",
+          "example_zh": "Dan 回顾了自己为何曾预测 2026 年会成为智能体原生软件兴起的一年。"
+        },
+        {
+          "phrase": "benchmark",
+          "ipa": "/ˈbɛntʃmɑːrk/",
+          "definition_zh": "基准测试或评价标准，用于衡量和比较系统的表现。",
+          "example_zh": "节目回顾了 Proof 如何在爆红和崩溃之后，成为 Every 用于评估表现的一项基准。"
+        },
+        {
+          "phrase": "two-slice team",
+          "ipa": "",
+          "definition_zh": "一种将团队划分为两类互补角色的组织模式。",
+          "example_zh": "Dan 用「一个海盗加一个架构师」来概括这种团队组合，暗示快速探索与系统化设计之间的分工。"
+        }
+      ],
+      "tweets": [
+        {
+          "id": "2138273921585774879",
+          "text": "One year ago, I made a bunch of predictions for 2026 in AI. \n\nWe graded what I got right and what I got wrong:\n\n0:00 Introduction\n1:32 Dan's case for 2026 as the year of agent-native software\n9:22 AI subscriptions as the new phone data plan\n11:24 The Cursor prediction Dan got wrong\n15:49 Knowledge workers leave the terminal behind\n22:33 Proof goes viral, crashes, and becomes an Every benchmark\n30:09 The two-slice team: one pirate and one architect\n34:13 One company agent beats a personal agent for everyone\n38:54 AI creates more work, not mass unemployment\n44:06 The occasions where Dan would rather read AI writing",
+          "url": "https://x.com/danshipper/status/2138273921585774879",
+          "likes": 46,
+          "summary_en": "A retrospective grades 2026 AI predictions covering agent-native software, subscription pricing, Cursor, team structures, company-wide agents, employment and AI writing."
+        }
+      ]
+    }
+  ],
+  "podcasts": [
+    {
+      "name": "Latent Space",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "summary_en": "The excerpt describes a healthcare payment dispute: a payer could promise one amount in a contract but pay less, leaving the provider to discover the gap and fight for the balance.",
+      "summary_zh": "医疗服务付款可能低于合同承诺，服务方得自行发现差额，再耗费精力追讨。"
+    }
+  ],
+  "blogs": [],
+  "vocab": [
+    {
+      "word": "entropy",
+      "ipa": "/ˈɛntrəpi/",
+      "pos": "noun",
+      "definition_en": "A measure of uncertainty or unpredictability in a probability distribution.",
+      "definition_zh": "熵，信息论中衡量概率分布不确定性或不可预测性的指标。",
+      "synonyms": [
+        "uncertainty",
+        "unpredictability"
+      ],
+      "example_en": "A language model assigns higher entropy to situations where many different words are equally plausible.",
+      "example_zh": "当许多不同的词都有同样的可能性出现时，语言模型给出的预测分布具有更高的熵。"
+    },
+    {
+      "word": "accumulate",
+      "ipa": "/əˈkjuːmjəleɪt/",
+      "pos": "verb",
+      "definition_en": "To gradually collect or increase in quantity over time.",
+      "definition_zh": "逐渐积累、累积，常用于描述数据、证据、财富或经验的增加。",
+      "synonyms": [
+        "amass",
+        "gather",
+        "build up"
+      ],
+      "example_en": "Researchers need to accumulate more evidence before drawing a reliable conclusion.",
+      "example_zh": "研究人员需要积累更多证据，才能得出可靠的结论。"
+    },
+    {
+      "word": "submission",
+      "ipa": "/səbˈmɪʃən/",
+      "pos": "noun",
+      "definition_en": "The act of giving in to someone else's authority, demands, or pressure.",
+      "definition_zh": "屈服、顺从，尤指在权威、要求或压力下妥协。",
+      "synonyms": [
+        "surrender",
+        "compliance",
+        "capitulation"
+      ],
+      "example_en": "Public criticism should encourage discussion rather than intimidate people into submission.",
+      "example_zh": "公开批评应该促进讨论，而不应通过恐吓迫使他人屈服。"
+    },
+    {
+      "word": "nitpick",
+      "ipa": "/ˈnɪtpɪk/",
+      "pos": "verb",
+      "definition_en": "To criticize small or insignificant details, especially while overlooking more important issues.",
+      "definition_zh": "吹毛求疵，过分挑剔无关紧要的细节，尤其指忽略了更重要的问题。",
+      "synonyms": [
+        "quibble",
+        "find fault",
+        "split hairs"
+      ],
+      "example_en": "It's easy to nitpick the wording of a proposal and miss its central argument.",
+      "example_zh": "人们很容易对提案的措辞吹毛求疵，却忽略了它的核心论点。"
+    },
+    {
+      "word": "sovereign",
+      "ipa": "/ˈsɑːvrən/",
+      "pos": "adj",
+      "definition_en": "Having independent authority and control over one's own affairs.",
+      "definition_zh": "拥有主权的、自主的，在技术领域常指能够独立掌控自身的数据和基础设施。",
+      "synonyms": [
+        "autonomous",
+        "independent",
+        "self-governing"
+      ],
+      "example_en": "The government is investing in sovereign AI infrastructure to retain control over sensitive data.",
+      "example_zh": "政府正在投资建设自主可控的人工智能基础设施，以保留对敏感数据的控制权。"
+    },
+    {
+      "word": "verifiable",
+      "ipa": "/ˈvɛrəfaɪəbəl/",
+      "pos": "adj",
+      "definition_en": "Capable of being checked and confirmed as accurate or true.",
+      "definition_zh": "可验证的，能够通过检查或证据确认其真实性或准确性。",
+      "synonyms": [
+        "checkable",
+        "confirmable",
+        "demonstrable"
+      ],
+      "example_en": "AI-generated reports should include verifiable sources for every major claim.",
+      "example_zh": "人工智能生成的报告应该为每一项重要论断提供可核实的来源。"
+    },
+    {
+      "word": "intervene",
+      "ipa": "/ˌɪntərˈviːn/",
+      "pos": "verb",
+      "definition_en": "To become involved in a situation in order to influence its outcome or prevent a problem.",
+      "definition_zh": "干预、介入，指主动参与某种局面以改变结果或防止问题发生。",
+      "synonyms": [
+        "step in",
+        "intercede",
+        "mediate"
+      ],
+      "example_en": "The engineering team had to intervene when the automated system started rejecting valid requests.",
+      "example_zh": "当自动化系统开始拒绝有效请求时，工程团队不得不介入处理。"
+    },
+    {
+      "word": "excessive",
+      "ipa": "/ɪkˈsɛsɪv/",
+      "pos": "adj",
+      "definition_en": "Greater than what is necessary, reasonable, or appropriate.",
+      "definition_zh": "过度的、过量的，超出必要、合理或适当的程度。",
+      "synonyms": [
+        "undue",
+        "extreme",
+        "over-the-top"
+      ],
+      "example_en": "An excessive number of product updates can overwhelm even experienced developers.",
+      "example_zh": "过于频繁的产品更新甚至会让经验丰富的开发者应接不暇。"
+    }
+  ],
+  "quote": {
+    "text_en": "The first principle is that you must not fool yourself—and you are the easiest person to fool.",
+    "text_zh": "第一条原则是，你绝不能欺骗自己，而你恰恰是最容易被自己欺骗的人。",
+    "author": "Richard Feynman"
+  },
+  "slang_glossary": [
+    {
+      "term": "SOTA",
+      "definition_en": "State of the art. The most advanced performance or technology currently available in a particular field.",
+      "definition_zh": "State of the Art 的缩写，指某个领域当前最先进的技术或最佳表现。"
+    },
+    {
+      "term": "evals",
+      "definition_en": "Short for evaluations. Tests and methods used to measure an AI system's capabilities, reliability, or safety.",
+      "definition_zh": "Evaluations 的简称，指衡量人工智能系统能力、可靠性或安全性的评测。"
+    },
+    {
+      "term": "shipped",
+      "definition_en": "Released a product, feature, or update to users.",
+      "definition_zh": "科技行业口语，指正式发布产品、上线功能或推出更新。"
+    },
+    {
+      "term": "rate limit",
+      "definition_en": "A restriction on how many requests or operations a user can make within a given period.",
+      "definition_zh": "限流，指限制用户在特定时间内可以发起的请求或操作次数。"
+    },
+    {
+      "term": "PR",
+      "definition_en": "Usually pull request in software development, a proposal to merge code changes. It can also mean public relations in business.",
+      "definition_zh": "在软件开发中通常指代码合并请求，在商业语境中也可以指公共关系或公关。"
+    },
+    {
+      "term": "VC",
+      "definition_en": "Venture capital or venture capitalist. Funding for high-growth startups or an investor who provides it.",
+      "definition_zh": "风险投资或风险投资人，通常指为高增长潜力的初创公司提供资金的资本或投资者。"
+    },
+    {
+      "term": "agent-native",
+      "definition_en": "Designed from the outset for AI agents to operate, interact with, or perform tasks within a system.",
+      "definition_zh": "智能体原生，指从设计之初就考虑让 AI 智能体操作、交互或执行任务。"
+    },
+    {
+      "term": "false positive rate",
+      "definition_en": "The proportion of actual negative cases that a system incorrectly classifies as positive.",
+      "definition_zh": "假阳性率，又称误报率。例如在所有人类撰写的文本中，被错误判定为 AI 生成的比例。"
+    },
+    {
+      "term": "sentence-level detection",
+      "definition_en": "Analyzing individual sentences to classify or identify characteristics such as possible AI authorship.",
+      "definition_zh": "句子级检测，以单个句子为单位进行分析，例如判断某句话是否可能由 AI 生成。"
+    },
+    {
+      "term": "entropy",
+      "definition_en": "An information-theory measure of uncertainty in a probability distribution.",
+      "definition_zh": "信息熵，用于衡量概率分布中不确定性的指标。"
+    },
+    {
+      "term": "buy that bullshit",
+      "definition_en": "A vulgar expression meaning to believe something the speaker considers obviously false or misleading.",
+      "definition_zh": "粗俗口语，指竟然相信那些被说话者视为胡扯或骗人的说法。"
+    },
+    {
+      "term": "bully someone into submission",
+      "definition_en": "To use intimidation or relentless pressure to force someone to give in.",
+      "definition_zh": "通过霸凌、威胁或持续施压迫使某人屈服。"
+    },
+    {
+      "term": "back the fuck off",
+      "definition_en": "A forceful and vulgar demand for someone to stop interfering, criticizing, or applying pressure.",
+      "definition_zh": "语气强烈且粗俗的表达，意思是「别再纠缠了」或「给我滚远点」。"
+    },
+    {
+      "term": "nitpick",
+      "definition_en": "To focus excessively on minor faults or details.",
+      "definition_zh": "吹毛求疵，揪着无关紧要的小问题不放。"
+    },
+    {
+      "term": "messaging",
+      "definition_en": "The language and framing used to communicate a product, brand, or position to an audience.",
+      "definition_zh": "传播话术或信息表达策略，指如何向受众传达产品、品牌或立场。"
+    },
+    {
+      "term": "peanut gallerians",
+      "definition_en": "A humorous, nonstandard variation of peanut gallery, referring to bystanders who offer unsolicited or uninformed criticism.",
+      "definition_zh": "由「peanut gallery」衍生出的戏谑说法，指在一旁起哄、随意指点或发表外行批评的人。"
+    },
+    {
+      "term": "a16z",
+      "definition_en": "A numeronym for Andreessen Horowitz, a venture capital firm. The number represents the 16 letters between the first and last letters.",
+      "definition_zh": "风险投资机构 Andreessen Horowitz 的数字缩写，16 代表首字母 a 和末字母 z 之间的字母数量。"
+    },
+    {
+      "term": "buy the marketing",
+      "definition_en": "To accept promotional claims as true, often without enough skepticism.",
+      "definition_zh": "轻信营销宣传，往往暗示没有充分质疑宣传中的说法。"
+    },
+    {
+      "term": "track",
+      "definition_en": "A themed series of talks or sessions within a conference.",
+      "definition_zh": "会议中的主题分会场或专题板块，由一系列相关演讲或活动组成。"
+    },
+    {
+      "term": "AIE",
+      "definition_en": "Short for AI Engineer in this context, referring to the AI engineering conference series.",
+      "definition_zh": "此处是 AI Engineer 的简称，指面向人工智能工程师的系列技术大会。"
+    },
+    {
+      "term": "graphs",
+      "definition_en": "Data structures consisting of nodes and edges that represent entities and their relationships.",
+      "definition_zh": "图结构，通过节点和边表示实体及其关系，常用于知识图谱、网络分析和工作流建模。"
+    },
+    {
+      "term": "frontier AI",
+      "definition_en": "AI systems operating near the leading edge of current technological capabilities.",
+      "definition_zh": "前沿人工智能，指能力处于当前技术前沿的 AI 系统。"
+    },
+    {
+      "term": "sovereign AI",
+      "definition_en": "A country's ability to develop and operate AI using infrastructure, data, and capabilities under its own control.",
+      "definition_zh": "主权 AI，指一个国家依靠自主掌控的基础设施、数据和技术能力开发及运行人工智能的能力。"
+    },
+    {
+      "term": "context",
+      "definition_en": "Information available to an AI model when generating a response, including instructions, conversation history, and external data.",
+      "definition_zh": "上下文，指 AI 模型生成回答时能够使用的信息，包括指令、对话历史和外部数据。"
+    },
+    {
+      "term": "MCP",
+      "definition_en": "Model Context Protocol. An open protocol for connecting AI applications to external tools and data sources.",
+      "definition_zh": "模型上下文协议，一种让 AI 应用连接外部工具和数据源的开放协议。"
+    },
+    {
+      "term": "outcome engines",
+      "definition_en": "A loosely defined industry term for systems designed to deliver specific results by coordinating tasks and actions.",
+      "definition_zh": "结果导向型引擎，泛指通过协调任务和行动来实现特定目标的系统，尚无统一的行业定义。"
+    },
+    {
+      "term": "verifiable systems",
+      "definition_en": "Systems whose behavior, outputs, or correctness can be checked against defined criteria.",
+      "definition_zh": "可验证系统，指能够依据明确标准检验其行为、输出或正确性的系统。"
+    },
+    {
+      "term": "System One models",
+      "definition_en": "An informal label for AI models emphasizing fast, intuitive responses with little explicit deliberation, inspired by the System 1 concept in psychology.",
+      "definition_zh": "系统一模型，借用心理学中的「系统一」概念，泛指强调快速、直觉式响应且较少进行显式推理的 AI 模型。"
+    },
+    {
+      "term": "product engineering",
+      "definition_en": "An engineering discipline that combines software development with product thinking and attention to user needs.",
+      "definition_zh": "产品工程，将软件开发、产品思维和用户需求结合起来的工程实践。"
+    },
+    {
+      "term": "technical leadership",
+      "definition_en": "Guiding engineering teams through technical decisions, architecture, mentoring, and strategy.",
+      "definition_zh": "技术领导力，通过技术决策、架构设计、人才培养和战略规划引导工程团队。"
+    },
+    {
+      "term": "CFP",
+      "definition_en": "Call for Proposals or Call for Papers. An invitation to submit talks, presentations, or research to a conference.",
+      "definition_zh": "会议征稿或演讲提案征集，邀请参与者提交演讲主题、展示方案或研究论文。"
+    },
+    {
+      "term": "last min",
+      "definition_en": "An informal abbreviation of last-minute, meaning shortly before a deadline or event.",
+      "definition_zh": "Last-minute 的非正式缩写，指临近截止时间或活动开始前的最后时刻。"
+    },
+    {
+      "term": "native audio and video understanding",
+      "definition_en": "The built-in ability of an AI model to process and interpret audio and video directly.",
+      "definition_zh": "原生音视频理解能力，指 AI 模型自身具备直接处理和理解音频、视频的能力。"
+    },
+    {
+      "term": "persistent mode",
+      "definition_en": "A software mode that allows state, activity, or information to continue beyond a single interaction or session.",
+      "definition_zh": "持久模式，指允许状态、任务或信息在单次交互或会话结束后继续保留或运行的功能模式。"
+    },
+    {
+      "term": "3X",
+      "definition_en": "Three times the original amount, commonly used in technology and business to describe a multiplier.",
+      "definition_zh": "原来的三倍，科技和商业领域常用来表示数量、额度或性能的倍数。"
+    },
+    {
+      "term": "usage",
+      "definition_en": "In subscription software, the amount of a service consumed or the allowance available to a user.",
+      "definition_zh": "在订阅制软件中，指服务的实际使用量或用户可用的使用额度。"
+    }
+  ],
+  "stats": {
+    "builders": 11,
+    "podcasts": 1,
+    "blogs": 0,
+    "totalTweets": 19,
+    "feedGeneratedAt": "2026-12-31T06:29:52.738Z"
+  }
+}
